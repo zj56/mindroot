@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)" />
+    <title>Mindroot：快速、键盘优先的思维导图</title>
+    <meta name="description" content="Mindroot 是一款快速、键盘优先的思维导图应用。除非开启同步，你的导图始终保存在你的设备上。免费且开源。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mindroot" />
+    <meta property="og:title" content="Mindroot：快速、键盘优先的思维导图" />
+    <meta property="og:description" content="本地优先的思维导图，支持 Markdown 笔记、六种布局、从右到左排版和 Git 同步。免费且开源。" />
+    <meta property="og:url" content="https://mindroot.app/" />
+    <meta property="og:image" content="https://mindroot.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://mindroot.app/" />
+    <!-- A plain-text description of the app for language models (llmstxt.org). -->
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Mindroot：面向语言模型" />
+    <!-- Structured data for search engines. It is data, not code: the browser does not run it. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Mindroot",
+        "description": "一款面向桌面和浏览器的免费开源思维导图应用。本地优先、键盘优先：导图是磁盘上的普通文件，无需账号。可使用你自己的 Git 仓库同步，或使用可选的云同步。",
+        "url": "https://mindroot.app/",
+        "image": "https://mindroot.app/og.png",
+        "applicationCategory": "ProductivityApplication",
+        "applicationSubCategory": "Mind mapping",
+        "operatingSystem": "macOS, Windows, Linux, Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "downloadUrl": "https://github.com/falhad/mindroot/releases/latest",
+        "sameAs": ["https://github.com/falhad/mindroot"],
+        "author": { "@type": "Person", "name": "Farhad", "url": "https://github.com/falhad" },
+        "featureList": [
+          "键盘优先的编辑",
+          "本地优先：普通文件，无需账号，可离线使用",
+          "用你自己的 Git 仓库同步，逐条合并想法",
+          "六种布局：思维导图、树状图、组织架构图、放射图",
+          "支持代码和 LaTeX 的 Markdown 笔记",
+          "支持波斯语、阿拉伯语和希伯来语的从右到左导图",
+          "使用你自己的 API 密钥的 AI 助手",
+          "从 XMind、FreeMind、OPML、Markdown 和 Obsidian canvas 导入",
+          "导出为 PNG、SVG、PDF、Markdown、OPML 和单文件网页",
+          "大纲视图、专注模式和演示模式",
+          "插件"
+        ]
+      }
+    </script>
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- For readers that do not run JavaScript: search engines, AI assistants, text browsers. -->
+    <noscript>
+      <main style="max-width: 44rem; margin: 3rem auto; padding: 0 1rem; font: 16px/1.6 system-ui, sans-serif">
+        <h1>Mindroot：快速、键盘优先的思维导图</h1>
+        <p>
+          Mindroot 是一款面向 macOS、Windows、Linux 和浏览器的免费开源思维导图应用。它本地优先：你的导图是磁盘上的普通文件，无需账号。它键盘优先：Tab 添加子节点，Enter 添加同级节点，无需鼠标即可构建完整的导图。
+        </p>
+        <p><strong>本页面就是应用本身，它需要 JavaScript。</strong>请开启 JavaScript 以在浏览器中使用 Mindroot，或安装桌面应用。</p>
+        <ul>
+          <li><a href="https://github.com/falhad/mindroot/releases/latest">下载 macOS、Windows 和 Linux 版本</a></li>
+          <li><a href="https://github.com/falhad/mindroot">GitHub 上的源代码（MIT 许可证）</a></li>
+          <li><a href="/llms-full.txt">完整说明：功能、安装步骤与常见问题</a></li>
+        </ul>
+        <h2>功能</h2>
+        <ul>
+          <li>六种布局：思维导图、右向树、左向树、向下与向上组织架构图、放射图。</li>
+          <li>支持代码和 LaTeX 的 Markdown 笔记。每个节点可添加标签、任务、截止日期、文件和链接。</li>
+          <li>用你自己的 Git 仓库在多台计算机之间同步。更改会逐节点合并。</li>
+          <li>支持波斯语、阿拉伯语和希伯来语的从右到左导图。</li>
+          <li>可选的 AI 助手，使用你自己的 API 密钥，可根据主题或粘贴的文本生成导图。</li>
+          <li>从 XMind、FreeMind、OPML、Markdown 和 Obsidian canvas 导入。导出为 PNG、SVG、PDF、Markdown 和 OPML。</li>
+          <li>大纲视图、专注模式、演示模式、实时协作和插件。</li>
+        </ul>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
