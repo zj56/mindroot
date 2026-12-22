@@ -30,7 +30,8 @@ export function startPwa(): void {
   if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     // After load, so the worker's first download does not slow the first screen.
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch((err) => console.warn('service worker:', err))
+      const base = import.meta.env.BASE_URL
+      navigator.serviceWorker.register(`${base}sw.js`, { scope: base }).catch((err) => console.warn('service worker:', err))
     }, { once: true })
   }
 }

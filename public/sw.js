@@ -9,8 +9,9 @@
 
 const BUILD = '__BUILD__'
 const PRECACHE = /*__PRECACHE__*/ []
+const BASE = /*__BASE__*/ '/'
 const CACHE = `mindroot-${BUILD}`
-const APP_PAGE = '/app/'
+const APP_PAGE = `${BASE}app/`
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -35,10 +36,10 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.startsWith('/api/')) return
 
   if (req.mode === 'navigate') {
-    if (url.pathname === '/app' || url.pathname.startsWith(APP_PAGE)) event.respondWith(appPage(req))
+    if (url.pathname === `${BASE}app` || url.pathname.startsWith(APP_PAGE)) event.respondWith(appPage(req))
     return
   }
-  if (url.pathname.startsWith('/assets/')) event.respondWith(cacheFirst(req))
+  if (url.pathname.startsWith(`${BASE}assets/`)) event.respondWith(cacheFirst(req))
   else event.respondWith(staleWhileRevalidate(req))
 })
 

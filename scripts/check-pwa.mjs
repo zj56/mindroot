@@ -6,6 +6,7 @@
 import { chromium } from '@playwright/test'
 
 const base = (process.argv[2] ?? 'http://localhost:4173').replace(/\/$/, '')
+const basePath = new URL(`${base}/`).pathname
 const failures = []
 const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) failures.push(what) }
 
@@ -25,8 +26,9 @@ try {
   check(kept.names.length === 1, `one cache (${kept.names.join(', ') || 'none'})`)
   check(kept.count > 20, `${kept.count} files kept`)
 
-  const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json())
-  check(manifest.display === 'standalone' && manifest.start_url === '/app/', 'the manifest starts the app at /app/ in its own window')
+  const manifest = await page.evaluate(async (url) => (await fetch(url)).json(), `${basePath}manifest.webmanifest`)
+  const startUrl = new URL(manifest.start_url, `${basePath}manifest.webmanifest`).pathname
+  check(manifest.display === 'standalone' && startUrl === `${basePath}app/`, `the manifest starts the app at ${basePath}app/ in its own window`)
 
   await ctx.setOffline(true)
   await page.reload()

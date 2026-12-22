@@ -8,6 +8,13 @@ const version: string = JSON.parse(readFileSync(new URL('./package.json', import
 
 const host = process.env.TAURI_DEV_HOST
 
+// GitHub Pages serves a project site under /<repo>/, so the build can take a base path.
+// `pnpm build:web` with BASE_PATH=/mindroot/ writes every asset address under /mindroot/.
+const base = (() => {
+  const trimmed = (process.env.BASE_PATH ?? '').replace(/^\/+|\/+$/g, '')
+  return trimmed ? `/${trimmed}/` : '/'
+})()
+
 // On the website the landing page is at / and the app is at /app/ (scripts/web-layout.mjs). In development the
 // app is at / and the landing page at /site/, so the landing page's links to /app/ go to the app.
 const appAlias: Plugin = {
@@ -26,6 +33,7 @@ const appAlias: Plugin = {
 
 // `vite build --mode web` also builds the landing page (site/index.html). The desktop app does not need it.
 export default defineConfig(({ mode }) => ({
+  base,
   plugins: [react(), tailwindcss(), appAlias],
   // The web version uses it for the download links when GitHub does not answer (src/io/release.ts).
   define: { __APP_VERSION__: JSON.stringify(version) },
