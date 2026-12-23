@@ -1,0 +1,328 @@
+{"t":"map","v":3,"meta":{"id":"mno928b1xfg7","title":"申论","createdAt":1797990602920,"updatedAt":1797990602920,"nodeCount":327,"tags":[]},"root":"nndkjo28b","layout":"right","edge":"curve","themeId":"mint","bg":"dots"}
+{"t":"node","id":"nndkjo28b","parentId":null,"children":["nnevqkrys","no0e6u6c3","nojkecicq","noltk2jpt","nr2huu3u4"],"text":"申论"}
+{"t":"node","id":"nnevqkrys","parentId":"nndkjo28b","children":["nnfft8oau","nnmq3t3k3","nnpgco3yl","nnsz05egd","nnvby6r75"],"text":"归纳概括","side":"right"}
+{"t":"node","id":"nnfft8oau","parentId":"nnevqkrys","children":["nngxmq6oh","nni46ugc9","nnksmfkwk"],"text":"概括对策"}
+{"t":"node","id":"nngxmq6oh","parentId":"nnfft8oau","children":["nnhtkkxmy"],"text":"","collapsed":true,"image":{"asset":"f4f23d72a6d31606e48a37c30b3186769ee83a84d2d9cc10ade2828b79b6098a.png","w":200,"h":27}}
+{"t":"node","id":"nnhtkkxmy","parentId":"nngxmq6oh","children":[],"text":"","image":{"asset":"5a579f1de07f28a424e9fbf8c0b7f4481b58f12c7980bff19bf6bc01c07456e3.png","w":200,"h":79}}
+{"t":"node","id":"nni46ugc9","parentId":"nnfft8oau","children":["nnjg65ws5"],"text":"","collapsed":true,"image":{"asset":"980fbc70648d5f90255fcee9cea62a2a0f80bd536325382dea811aeb402adf96.png","w":200,"h":28}}
+{"t":"node","id":"nnjg65ws5","parentId":"nni46ugc9","children":[],"text":"","image":{"asset":"0131578504386ffb7089818f40c6051f128282ff3add1a37b58335b5db45fe98.png","w":200,"h":151}}
+{"t":"node","id":"nnksmfkwk","parentId":"nnfft8oau","children":["nnlbjm6b9"],"text":"","collapsed":true,"image":{"asset":"dbaa073aff87d87b94c582317898f727b52683334f596e20f71b259ce1557c94.png","w":200,"h":34}}
+{"t":"node","id":"nnlbjm6b9","parentId":"nnksmfkwk","children":[],"text":"","image":{"asset":"4fb1bb8cf5aba9f91953344768411b959b46bd0fd165a297bf9aafa4069327f4.png","w":200,"h":142}}
+{"t":"node","id":"nnmq3t3k3","parentId":"nnevqkrys","children":["nnn8m9yrq"],"text":"概括原因"}
+{"t":"node","id":"nnn8m9yrq","parentId":"nnmq3t3k3","children":["nno4gedfr"],"text":"","collapsed":true,"image":{"asset":"0b2641bc75eb552c5c2f2110188c4c7d05b383809033118b8c2904b98d5f78f9.png","w":200,"h":62}}
+{"t":"node","id":"nno4gedfr","parentId":"nnn8m9yrq","children":[],"text":"","image":{"asset":"67017d7dc8e350109be7893f72da5a6b30ce8cf51db942e36dba722b02eb7b76.png","w":200,"h":147}}
+{"t":"node","id":"nnpgco3yl","parentId":"nnevqkrys","children":["nnq97pi9a"],"text":"概括问题"}
+{"t":"node","id":"nnq97pi9a","parentId":"nnpgco3yl","children":["nnrge6fgm"],"text":"","collapsed":true,"image":{"asset":"5b36ca3c686332afb2f412b1786a3d3c69fff0f3bf3f8c471941a6dca5a05f16.png","w":200,"h":39}}
+{"t":"node","id":"nnrge6fgm","parentId":"nnq97pi9a","children":[],"text":"","image":{"asset":"f35fb34f8deefea7ca9e32d88564f5592991fd2e6256fdf64cab46cb8d3dd8aa.png","w":200,"h":130}}
+{"t":"node","id":"nnsz05egd","parentId":"nnevqkrys","children":["nntkmp2dt"],"text":"概括作用"}
+{"t":"node","id":"nntkmp2dt","parentId":"nnsz05egd","children":["nnuxox3ta"],"text":"","collapsed":true,"image":{"asset":"c57a6f2adaa37214ca45d848f32a62b938d58e09e31c90d74452814a52c98bcd.png","w":200,"h":36}}
+{"t":"node","id":"nnuxox3ta","parentId":"nntkmp2dt","children":[],"text":"","image":{"asset":"9c51b4904f8c22a9c0267fac8e588eaf457c466484db00191669db5ffb7f0b06.png","w":200,"h":135}}
+{"t":"node","id":"nnvby6r75","parentId":"nnevqkrys","children":["nnwchufjh","nny84ufmw"],"text":"概括综合"}
+{"t":"node","id":"nnwchufjh","parentId":"nnvby6r75","children":["nnxodsaba"],"text":"","collapsed":true,"image":{"asset":"192e728cd30350caf65ee90438fa9b5585985e75143e7338a1368bbd44b036e7.png","w":200,"h":41}}
+{"t":"node","id":"nnxodsaba","parentId":"nnwchufjh","children":[],"text":"","image":{"asset":"098444ef0b57acb37279a3b432fc079e5a842edd7486677b0ae4789813d851ed.png","w":200,"h":135}}
+{"t":"node","id":"nny84ufmw","parentId":"nnvby6r75","children":["nnz92a22d"],"text":"","collapsed":true,"image":{"asset":"170a5e35ecefcdd7db0fd07d010e610ff96a6c783c07655bc1de8fa9805af708.png","w":200,"h":41}}
+{"t":"node","id":"nnz92a22d","parentId":"nny84ufmw","children":[],"text":"","image":{"asset":"b7639642b120ddc743d4bbc705c96dbedb5586b2b0ab377fcf08798334aea551.png","w":200,"h":107}}
+{"t":"node","id":"no0e6u6c3","parentId":"nndkjo28b","children":["no1b2p6t6","no6qfer8u","no9oebmpj","nocqndweq"],"text":"综合分析","side":"right"}
+{"t":"node","id":"no1b2p6t6","parentId":"no0e6u6c3","children":["no2pjoegb","no4vkk9g8"],"text":"词句理解"}
+{"t":"node","id":"no2pjoegb","parentId":"no1b2p6t6","children":["no311393a"],"text":"","collapsed":true,"image":{"asset":"6ab2f0d09491a89504abfb0922f159995f3e21925fa0fee2ae25326e0f2d29ad.png","w":200,"h":40}}
+{"t":"node","id":"no311393a","parentId":"no2pjoegb","children":[],"text":"","image":{"asset":"3734363e5623e934b86734713ef16b65fe6927a378ffd6a6153d28edf0bf7590.png","w":200,"h":154}}
+{"t":"node","id":"no4vkk9g8","parentId":"no1b2p6t6","children":["no5yidmuj"],"text":"","collapsed":true,"image":{"asset":"037537aa3ddc80cc09d66c74328a72b395ed27a0ca5069dbeff38d1676542511.png","w":200,"h":39}}
+{"t":"node","id":"no5yidmuj","parentId":"no4vkk9g8","children":[],"text":"","image":{"asset":"4d2d3258899dc21504d42dd849d3edf65b93d94229e321be29014c51bbd0f5c4.png","w":200,"h":171}}
+{"t":"node","id":"no6qfer8u","parentId":"no0e6u6c3","children":["no7kj5l05"],"text":"启示分析"}
+{"t":"node","id":"no7kj5l05","parentId":"no6qfer8u","children":["no8isbfqa"],"text":"","collapsed":true,"image":{"asset":"a1e697ae6eff05ed9e20e3b3c2c76122b6625760e0f0462cdb9de1bf834ab715.png","w":200,"h":31}}
+{"t":"node","id":"no8isbfqa","parentId":"no7kj5l05","children":[],"text":"","image":{"asset":"4e4e539faee100c2838369f0632c4a2987a9d517e7cb308f95a743ee40a96f96.png","w":200,"h":196}}
+{"t":"node","id":"no9oebmpj","parentId":"no0e6u6c3","children":["noa2gzmfx"],"text":"变化分析"}
+{"t":"node","id":"noa2gzmfx","parentId":"no9oebmpj","children":["nob0jutwd"],"text":"","collapsed":true,"image":{"asset":"35534ce801f14b04c5466ca6dd4aeebc737244489c3395cfdd86a513f04e32cb.png","w":200,"h":42}}
+{"t":"node","id":"nob0jutwd","parentId":"noa2gzmfx","children":[],"text":"","image":{"asset":"8b219553f5c201bcdc92fe8d9f0c0aa49191ccdd52cbe8ce6254e806e85c40b4.png","w":197,"h":200}}
+{"t":"node","id":"nocqndweq","parentId":"no0e6u6c3","children":["nodjd7jva","nof8ullje","nohj1hu6i"],"text":"复合对策"}
+{"t":"node","id":"nodjd7jva","parentId":"nocqndweq","children":["noe6jbz4a"],"text":"","collapsed":true,"image":{"asset":"ca0859f7a89e8617ba06839bce95de56d5bcb3b56e8797de6a9d6db5743c4948.png","w":200,"h":26}}
+{"t":"node","id":"noe6jbz4a","parentId":"nodjd7jva","children":[],"text":"","image":{"asset":"8b5138807d103ff0234670ca2b14fa754d5990e411be3b8e7d9bf17c7beb14b8.png","w":198,"h":200}}
+{"t":"node","id":"nof8ullje","parentId":"nocqndweq","children":["nogdmiqg1"],"text":"","collapsed":true,"image":{"asset":"6b0fd97e53112eb0ee64adc49d98bb050a671a7737f4d03dfd3032083f0d699e.png","w":200,"h":74}}
+{"t":"node","id":"nogdmiqg1","parentId":"nof8ullje","children":[],"text":"","image":{"asset":"89af968b601137b70dbc3a96fb726d8985a26fd3c46d2c6ae3b47e49c909c4b6.png","w":200,"h":184}}
+{"t":"node","id":"nohj1hu6i","parentId":"nocqndweq","children":["noia2740d"],"text":"","collapsed":true,"image":{"asset":"2e1bfc71c32177caa46191eecb421194887ca2ffa3db529505607a6c534ea7fa.png","w":200,"h":74}}
+{"t":"node","id":"noia2740d","parentId":"nohj1hu6i","children":[],"text":"","image":{"asset":"e56546ebc1f9180cad68169f9b4c6ca5ef91aa57a818877808027c2c3808d896.png","w":178,"h":200}}
+{"t":"node","id":"nojkecicq","parentId":"nndkjo28b","children":["nokypth4x"],"text":"提出对策","side":"right"}
+{"t":"node","id":"nokypth4x","parentId":"nojkecicq","children":[],"text":"复合对策"}
+{"t":"node","id":"noltk2jpt","parentId":"nndkjo28b","children":["nompe5d49","noq05kahc","notqh8ile","nowrx5tb4","nozergfou","np2qh1ns6","np5xzgqzt","np8aomo2y","npbrcmjdd","npmvcik8e","npxvy5gid","nq8p1s9i6","nqfwrp5z1","nqm98bm37","nqupergfy"],"text":"贯彻执行","side":"right"}
+{"t":"node","id":"nompe5d49","parentId":"noltk2jpt","children":["nonhdb60i","noo135u71","nopa2mboy"],"text":"格式要求"}
+{"t":"node","id":"nonhdb60i","parentId":"nompe5d49","children":[],"text":"","image":{"asset":"36109de66eb86b6e52279bb3abfbc794d3998feec916bfbca1446007118a3f33.png","w":200,"h":103}}
+{"t":"node","id":"noo135u71","parentId":"nompe5d49","children":[],"text":"","image":{"asset":"5677589bece8fb552dec325a9876105e8c668de1bcf5b558ff1363f9d2b5d4f0.png","w":200,"h":115}}
+{"t":"node","id":"nopa2mboy","parentId":"nompe5d49","children":[],"text":"","image":{"asset":"cc38e93ff9880c442676d7c967c48f13fc806cbd658147dc12a9640ad72a8697.png","w":200,"h":74}}
+{"t":"node","id":"noq05kahc","parentId":"noltk2jpt","children":["norz3nfnv","nosk3malo"],"text":"措施内容"}
+{"t":"node","id":"norz3nfnv","parentId":"noq05kahc","children":[],"text":"","image":{"asset":"5625b2cb56bebe0947a48d9375835701f80ac277c42c24dab084c1835b520ff0.png","w":200,"h":34}}
+{"t":"node","id":"nosk3malo","parentId":"noq05kahc","children":[],"text":"","image":{"asset":"feb52b6464007bad74f8e07e88f1740dc9981220b17c9194742fb362d716b19a.png","w":152,"h":200}}
+{"t":"node","id":"notqh8ile","parentId":"noltk2jpt","children":["nouqpf9j0","novix5jgd"],"text":"案例摘要"}
+{"t":"node","id":"nouqpf9j0","parentId":"notqh8ile","children":[],"text":"","image":{"asset":"89a7168bec7f7683a9f57eecb0051e18ecf96ea2713c374d2239777f00a66da6.png","w":200,"h":21}}
+{"t":"node","id":"novix5jgd","parentId":"notqh8ile","children":[],"text":"","image":{"asset":"60edf0ce2bc6d4a44c3b5674479695fb719c6560d648bbf1a955b20efc2f8a72.png","w":167,"h":200}}
+{"t":"node","id":"nowrx5tb4","parentId":"noltk2jpt","children":["nox4xydas","noytmdgfv"],"text":"推荐材料"}
+{"t":"node","id":"nox4xydas","parentId":"nowrx5tb4","children":[],"text":"","image":{"asset":"923fe6946ca91a9d8bdabf06bc8aa93e4ea7c3a7992e7b90422df405a4a7f9f7.png","w":200,"h":24}}
+{"t":"node","id":"noytmdgfv","parentId":"nowrx5tb4","children":[],"text":"","image":{"asset":"1c725651316dc7ca6154b6160e08ab8154ea259c7c306618bdc52508c526d0aa.png","w":154,"h":200}}
+{"t":"node","id":"nozergfou","parentId":"noltk2jpt","children":["np0yj5c2h","np1w0bzbf"],"text":"汇报提纲"}
+{"t":"node","id":"np0yj5c2h","parentId":"nozergfou","children":[],"text":"","image":{"asset":"cf9c11fe51bf9fa552648a58adf205678ebf736d224fbc43208929d9dee27b8a.png","w":200,"h":22}}
+{"t":"node","id":"np1w0bzbf","parentId":"nozergfou","children":[],"text":"","image":{"asset":"878e66c3628e10d2631b18a47fd40cba501b294eab3d5ed4473e3a232eae6446.png","w":152,"h":200}}
+{"t":"node","id":"np2qh1ns6","parentId":"noltk2jpt","children":["np3oorh68","np48p4xzk"],"text":"简报"}
+{"t":"node","id":"np3oorh68","parentId":"np2qh1ns6","children":[],"text":"","image":{"asset":"f1ba85fdddd4c5b50f1b4d36ea84e9e1f95c5b7196ae87e33a8d42fe73285b67.png","w":200,"h":32}}
+{"t":"node","id":"np48p4xzk","parentId":"np2qh1ns6","children":[],"text":"","image":{"asset":"18b57d4f20cfbad85caddeb6ad51116f2b940e8abbc2703e4b05e7a21d910584.png","w":160,"h":200}}
+{"t":"node","id":"np5xzgqzt","parentId":"noltk2jpt","children":["np684cimi","np7omo2um"],"text":"发布词"}
+{"t":"node","id":"np684cimi","parentId":"np5xzgqzt","children":[],"text":"","image":{"asset":"163bd8a538f570135e1ad8b094f35802cd9b86b6851696e60a0c4ddf5eec2b31.png","w":200,"h":34}}
+{"t":"node","id":"np7omo2um","parentId":"np5xzgqzt","children":[],"text":"","image":{"asset":"f55e3c3ddc91b5d9277b66a3bb6d9adf3287b9786de1826030b9ee7a23aacc85.png","w":170,"h":200}}
+{"t":"node","id":"np8aomo2y","parentId":"noltk2jpt","children":["np99x0gj1","npae6hp0a"],"text":"宣传稿"}
+{"t":"node","id":"np99x0gj1","parentId":"np8aomo2y","children":[],"text":"","image":{"asset":"989d8bfd59ef87d6af6091e491b64283846fe9e02e9a4a62d352179e43ce20e0.png","w":200,"h":36}}
+{"t":"node","id":"npae6hp0a","parentId":"np8aomo2y","children":[],"text":"","image":{"asset":"0d58430ac55fae50da525d829b47f2ac19760418fbaa593f14530d8c632aba00.png","w":152,"h":200}}
+{"t":"node","id":"npbrcmjdd","parentId":"noltk2jpt","children":["npcfcxwfr","npen5qvlj","npgaisdzj","npirxx3rv","npktx0e0b"],"text":"宣传提倡类"}
+{"t":"node","id":"npcfcxwfr","parentId":"npbrcmjdd","children":["npdmuqam4"],"text":"倡议书"}
+{"t":"node","id":"npdmuqam4","parentId":"npcfcxwfr","children":[],"text":"# 关于积极参与垃圾分类的倡议书\n\n广大市民朋友们：\n\n垃圾分类是改善人居环境、推动绿色发展的重要举措，也是建设文明城市的具体行动。为营造整洁优美、绿色低碳的城市环境，现向广大市民发出如下倡议：\n\n一、争做垃圾分类的践行者。主动学习垃圾分类知识，准确区分可回收物、有害垃圾、厨余垃圾和其他垃圾，做到分类投放、规范处理。\n\n二、争做绿色生活的倡导者。坚持节约资源，减少一次性用品使用，积极践行绿色消费、低碳出行等生活方式。\n\n三、争做文明风尚的传播者。主动向家人、朋友宣传垃圾分类知识，带动身边群众共同参与，营造人人支持、人人参与的良好氛围。\n\n垃圾分类，人人有责；美好环境，你我共建。让我们立即行动起来，从自身做起、从点滴做起，共同建设整洁、文明、美丽的家园！\n\nXX市城市管理局  \n2026年12月4日"}
+{"t":"node","id":"npen5qvlj","parentId":"npbrcmjdd","children":["npfgk88me"],"text":"宣传稿"}
+{"t":"node","id":"npfgk88me","parentId":"npen5qvlj","children":[],"text":"# 垃圾分类进社区 绿色生活入人心\n\n为进一步提高居民垃圾分类意识，营造绿色文明的社区环境，近日，XX市开展垃圾分类宣传进社区活动，通过知识讲解、现场演示、互动问答等形式，引导居民养成垃圾分类的良好习惯。\n\n活动现场，工作人员围绕垃圾分类标准、常见误区及投放要求进行详细讲解，并结合日常生活中的典型案例，帮助居民准确掌握分类方法。同时，志愿者深入社区发放宣传资料，现场解答居民疑问，指导居民正确使用分类垃圾桶。\n\n此次活动将政策宣传与群众生活紧密结合，有效增强了居民的环保意识和参与积极性。下一步，XX市将持续开展形式多样的宣传活动，推动垃圾分类知识走进千家万户，让绿色低碳成为生活新风尚。"}
+{"t":"node","id":"npgaisdzj","parentId":"npbrcmjdd","children":["nph3g6mdi"],"text":"公开信"}
+{"t":"node","id":"nph3g6mdi","parentId":"npgaisdzj","children":[],"text":"# 致全市居民的一封公开信\n\n全市居民朋友们：\n\n近年来，随着城市建设不断发展，部分老旧小区存在公共设施老化、环境卫生较差、停车秩序混乱等问题，影响了居民生活质量。改善居住环境，需要政府积极作为，更需要广大居民共同参与。\n\n为此，我们倡议：\n\n一是积极参与社区环境整治，自觉维护楼道、绿地及公共区域卫生，不乱堆乱放、不乱停乱放。\n\n二是主动参与社区协商议事，积极反映意见建议，共同研究解决社区治理中的实际问题。\n\n三是自觉遵守公共秩序，爱护公共设施，主动劝阻破坏公共环境的行为。\n\n社区是我家，建设靠大家。希望广大居民积极支持、主动参与，与我们携手打造环境优美、秩序井然、邻里和谐的幸福家园。\n\nXX市人民政府  \n2026年12月4日"}
+{"t":"node","id":"npirxx3rv","parentId":"npbrcmjdd","children":["npj20kzbk"],"text":"宣传文章"}
+{"t":"node","id":"npj20kzbk","parentId":"npirxx3rv","children":[],"text":"# 让绿色低碳成为城市生活新风尚\n\n城市文明，体现在街头巷尾的整洁有序，也体现在每个人的日常选择中。垃圾分类、节约用水、绿色出行，看似是生活中的小事，却是推动城市绿色发展的重要力量。\n\n绿色生活，需要从日常习惯做起。减少一次性用品使用，做好生活垃圾分类，合理利用水电资源，让节约理念融入衣食住行。\n\n绿色生活，需要全民共同参与。社区应加强宣传引导，学校应开展环保教育，企业应落实绿色生产责任，形成政府引导、社会协同、公众参与的良好格局。\n\n绿色生活，更需要长效机制保障。完善垃圾分类设施，健全回收利用体系，创新社区宣传方式，推动环保理念转化为实际行动。\n\n绿色发展没有旁观者。让我们从身边小事做起，以点滴行动汇聚生态文明建设的强大力量，共同建设宜居、宜业、宜游的美丽城市。"}
+{"t":"node","id":"npktx0e0b","parentId":"npbrcmjdd","children":["nplye2l68"],"text":"号召书"}
+{"t":"node","id":"nplye2l68","parentId":"npktx0e0b","children":[],"text":"# 关于号召全市志愿者积极参与防汛工作的号召书\n\n全市广大志愿者：\n\n当前，我市已进入汛期，强降雨天气可能对群众生命财产安全造成影响。为进一步做好防汛救灾工作，保障人民群众生命财产安全，现号召广大志愿者积极投身防汛工作。\n\n一、主动参与隐患排查。协助社区排查低洼地带、地下车库、老旧房屋等重点区域，及时报告安全隐患。\n\n二、积极开展宣传提醒。通过入户宣传、线上通知等方式，提醒居民关注天气预警，做好防灾避险准备。\n\n三、协助做好群众服务。根据统一安排，参与物资发放、人员转移引导和应急服务等工作。\n\n四、严格遵守工作纪律。服从统一调度，做好个人防护，不擅自进入危险区域，不盲目开展救援。\n\n风雨面前显担当，志愿服务暖人心。让我们迅速行动起来，以实际行动筑牢防汛安全防线！\n\nXX市志愿服务联合会  \n2026年12月4日"}
+{"t":"node","id":"npmvcik8e","parentId":"noltk2jpt","children":["npn97fe1c","npp30541c","nprj3qw3k","npteccrep","npvhd9yiw"],"text":"工作部署类"}
+{"t":"node","id":"npn97fe1c","parentId":"npmvcik8e","children":["npoen4xxo"],"text":"通知"}
+{"t":"node","id":"npoen4xxo","parentId":"npn97fe1c","children":[],"text":"# XX市人民政府办公室关于开展社区环境卫生专项整治工作的通知\n\n各区人民政府，市政府各有关部门：\n\n为进一步改善城市人居环境，提升城市精细化管理水平，经研究，决定在全市范围内开展社区环境卫生专项整治工作。现将有关事项通知如下：\n\n一、明确整治重点。重点整治社区卫生死角、生活垃圾乱堆乱放、楼道杂物堆积、公共设施破损等问题。\n\n二、全面排查整改。各区要组织街道、社区开展拉网式排查，建立问题台账，明确整改责任和完成时限，实行销号管理。\n\n三、强化协同配合。城管、住建、生态环境等部门要加强协调联动，形成齐抓共管的工作格局。\n\n四、健全长效机制。坚持集中整治与日常管理相结合，完善巡查检查制度，防止问题反弹。\n\n请各区、各部门高度重视，认真组织实施，并于12月20日前将工作开展情况报送市城市管理局。\n\nXX市人民政府办公室  \n2026年12月4日"}
+{"t":"node","id":"npp30541c","parentId":"npmvcik8e","children":["npqm4zlkh"],"text":"工作方案"}
+{"t":"node","id":"npqm4zlkh","parentId":"npp30541c","children":[],"text":"# XX市社区环境卫生综合整治工作方案\n\n为进一步改善社区环境卫生状况，提升基层治理水平，结合我市实际，制定本方案。\n\n一、工作目标\n\n坚持问题导向、群众参与、综合治理，集中整治社区环境卫生突出问题，建立健全长效管理机制，营造干净整洁、文明有序的居住环境。\n\n二、主要任务\n\n（一）开展环境卫生整治。重点清理卫生死角、生活垃圾和楼道杂物，规范公共区域管理。\n\n（二）完善基础设施。检查维护垃圾分类设施、公共照明、排水设施等，及时修复破损设施。\n\n（三）加强宣传引导。通过宣传栏、居民微信群、入户宣传等方式，普及环境卫生知识。\n\n（四）健全管理机制。建立社区巡查、问题反馈、限期整改和跟踪督办制度。\n\n三、实施步骤\n\n（一）动员部署阶段（12月5日至12月8日）：明确任务分工，全面安排部署。\n\n（二）集中整治阶段（12月9日至12月20日）：组织力量开展专项整治，逐项落实整改任务。\n\n（三）巩固提升阶段（12月21日至12月31日）：开展检查评估，总结经验，完善长效机制。\n\n四、保障措施\n\n强化组织领导，明确部门责任；加强资金和人员保障；建立督导检查机制；畅通群众监督渠道，确保整治工作取得实效。\n\nXX市城市管理局  \n2026年12月4日"}
+{"t":"node","id":"nprj3qw3k","parentId":"npmvcik8e","children":["npsd1ijl7"],"text":"实施方案"}
+{"t":"node","id":"npsd1ijl7","parentId":"nprj3qw3k","children":[],"text":"# XX市老旧小区公共设施改造实施方案\n\n为解决老旧小区公共设施老化、配套功能不足等问题，改善居民居住条件，根据我市老旧小区改造工作部署，制定本实施方案。\n\n一、实施目标\n\n2027年上半年，完成全市20个老旧小区公共设施改造，重点解决道路破损、照明不足、排水不畅等突出问题。\n\n二、实施范围\n\n全市建成年限较长、基础设施老化、居民改造需求较为集中的老旧住宅小区。\n\n三、实施内容\n\n（一）道路设施改造。修复破损路面，完善道路标识和无障碍通道。\n\n（二）排水设施改造。疏通雨污管网，修复老化管道，提升排水能力。\n\n（三）照明设施改造。更换老旧照明设备，补充公共区域照明设施。\n\n（四）公共空间改造。整治绿化区域，合理规划停车空间，完善公共活动场所。\n\n四、实施步骤\n\n（一）前期准备阶段：开展入户调查，征求居民意见，确定改造清单。\n\n（二）组织实施阶段：依法依规确定施工单位，分批开展改造施工。\n\n（三）验收移交阶段：组织工程验收，听取居民意见，完成设施移交。\n\n五、责任分工\n\n市住建局负责统筹协调和技术指导；各区政府负责组织实施；街道和社区负责居民沟通、现场协调及后续管理。\n\n六、工作要求\n\n严格工程质量管理，强化施工安全监管，做好施工信息公开，最大限度减少对居民正常生活的影响，确保改造工作按期完成。\n\nXX市住房和建设局  \n2026年12月4日"}
+{"t":"node","id":"npteccrep","parentId":"npmvcik8e","children":["npufflhn2"],"text":"工作意见"}
+{"t":"node","id":"npufflhn2","parentId":"npteccrep","children":[],"text":"# XX市人民政府关于进一步加强社区基层治理工作的意见\n\n为进一步提升社区治理能力和服务水平，推动基层治理体系和治理能力现代化，结合我市实际，提出如下意见。\n\n一、总体要求\n\n坚持以人民为中心的发展思想，以解决群众急难愁盼问题为出发点，以提升基层治理效能为目标，推动社区治理更加精细、高效、便民。\n\n二、基本原则\n\n（一）坚持党建引领，发挥基层党组织统筹协调作用。\n\n（二）坚持群众主体，充分调动居民参与社区治理的积极性。\n\n（三）坚持问题导向，聚焦基层治理中的突出问题精准施策。\n\n（四）坚持共建共享，推动政府、社会组织和居民协同参与。\n\n三、重点任务\n\n（一）完善社区服务体系。整合公共服务资源，优化便民服务设施布局。\n\n（二）创新基层治理方式。推广网格化管理，健全矛盾纠纷排查化解机制。\n\n（三）强化数字赋能。推进社区数据资源整合，提升基层治理智能化水平。\n\n（四）壮大基层治理力量。培育社区社会组织，发挥志愿服务队伍作用。\n\n四、保障措施\n\n加强组织领导，完善经费保障，强化队伍建设，健全考核评价机制，推动各项任务落地落实。\n\nXX市人民政府  \n2026年12月4日"}
+{"t":"node","id":"npvhd9yiw","parentId":"npmvcik8e","children":["npwvgu4qt"],"text":"工作计划"}
+{"t":"node","id":"npwvgu4qt","parentId":"npvhd9yiw","children":[],"text":"# XX市2027年社区志愿服务工作计划\n\n为进一步发挥志愿服务在基层治理中的积极作用，提升社区服务水平，结合工作实际，制定本计划。\n\n一、工作目标\n\n围绕群众需求，完善志愿服务体系，壮大志愿者队伍，丰富服务项目，推动志愿服务常态化、制度化发展。\n\n二、重点工作\n\n（一）加强志愿者队伍建设。开展志愿者招募、登记和培训，提升志愿服务专业化水平。\n\n（二）丰富志愿服务活动。围绕扶老助残、环境保护、文明宣传、便民服务等领域开展志愿活动。\n\n（三）完善服务管理机制。建立志愿服务项目清单，健全服务记录、评价激励和保障机制。\n\n（四）打造特色服务品牌。结合社区实际，培育一批群众认可度高、示范带动作用强的志愿服务项目。\n\n三、时间安排\n\n第一季度：完成志愿者招募和业务培训。\n\n第二季度：集中开展环境保护和文明宣传活动。\n\n第三季度：开展扶老助残和暑期关爱服务。\n\n第四季度：总结年度工作，评选优秀志愿服务项目和个人。\n\n四、工作要求\n\n加强组织领导，明确工作责任；坚持需求导向，提高服务实效；加强宣传推广，营造全民参与志愿服务的良好氛围。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"npxvy5gid","parentId":"noltk2jpt","children":["npypgnv4f","nq0w7xhe5","nq25toqno","nq4gf0ct9","nq6wp7p9o"],"text":"汇报总结类"}
+{"t":"node","id":"npypgnv4f","parentId":"npxvy5gid","children":["npz0u1myi"],"text":"工作汇报"}
+{"t":"node","id":"npz0u1myi","parentId":"npypgnv4f","children":[],"text":"# XX市社区环境整治工作情况汇报\n\n尊敬的各位领导：\n\n按照市委、市政府关于改善城市人居环境的工作部署，我市积极开展社区环境综合整治工作，现将有关情况汇报如下：\n\n一、工作开展情况\n\n一是强化组织领导。成立专项工作小组，明确各部门职责，统筹推进环境整治工作。\n\n二是开展集中整治。组织街道、社区对卫生死角、楼道杂物、乱停乱放等问题进行全面排查和整改。\n\n三是加强宣传引导。通过社区宣传栏、居民微信群和志愿服务活动，提升群众环境保护意识。\n\n二、主要工作成效\n\n经过集中整治，社区环境卫生状况得到改善，公共设施管理进一步规范，居民参与社区治理的积极性不断提高。\n\n三、存在的主要问题\n\n部分老旧小区基础设施薄弱，环境整治长效机制尚不完善，部分居民文明意识仍需加强。\n\n四、下一步工作安排\n\n一是持续推进问题整改，巩固整治成果；二是完善社区日常巡查机制；三是加强宣传教育，推动居民共建共治共享。\n\n以上汇报，请予指导。\n\nXX市城市管理局  \n2026年12月4日"}
+{"t":"node","id":"nq0w7xhe5","parentId":"npxvy5gid","children":["nq1akd6g8"],"text":"工作总结"}
+{"t":"node","id":"nq1akd6g8","parentId":"nq0w7xhe5","children":[],"text":"# XX市2026年社区环境整治工作总结\n\n2026年以来，XX市坚持以改善群众生活环境为目标，持续推进社区环境综合整治，取得阶段性成效。现将工作总结如下：\n\n一、主要工作及成效\n\n（一）强化统筹协调，形成工作合力。建立部门协同、街道落实、社区参与的工作机制，推动各项整治任务有序开展。\n\n（二）聚焦突出问题，改善社区环境。围绕卫生死角、垃圾乱堆、楼道杂物等问题开展集中整治，社区环境面貌得到改善。\n\n（三）坚持宣传引导，提升居民意识。通过知识讲座、志愿服务、入户宣传等形式，增强居民环境保护意识。\n\n（四）健全长效机制，巩固整治成果。建立日常巡查和问题整改台账，推动环境管理常态化。\n\n二、存在的不足\n\n一是部分老旧小区基础设施仍较薄弱；二是居民参与程度存在差异；三是部门协同和长效管理机制仍需完善。\n\n三、下一步工作打算\n\n持续完善基础设施，健全社区环境管理机制；加大宣传引导力度，提升居民参与积极性；强化部门协同，推动社区环境治理提质增效。\n\nXX市城市管理局  \n2026年12月4日"}
+{"t":"node","id":"nq25toqno","parentId":"npxvy5gid","children":["nq3apv9iv"],"text":"情况报告"}
+{"t":"node","id":"nq3apv9iv","parentId":"nq25toqno","children":[],"text":"# XX市人民政府关于汛期城市内涝隐患排查整治情况的报告\n\n省人民政府：\n\n根据省政府关于做好汛期防灾减灾工作的部署，我市组织开展城市内涝隐患排查整治工作，现将有关情况报告如下：\n\n一、工作开展情况\n\n一是全面开展隐患排查。组织住建、城管、水务等部门对城市低洼路段、地下空间、排水管网等重点区域开展排查。\n\n二是加快推进隐患整改。针对排查发现的问题，逐项建立整改台账，明确责任单位和整改时限。\n\n三是完善应急处置机制。加强气象、水务、应急等部门信息共享，完善预警发布和应急联动机制。\n\n二、存在的主要问题\n\n部分老旧片区排水设施老化，局部区域排水能力不足，极端降雨天气下仍存在一定内涝风险。\n\n三、下一步工作安排\n\n持续推进排水设施改造，加强重点区域巡查，完善应急预案，强化应急物资储备，切实提升城市防汛减灾能力。\n\n特此报告。\n\nXX市人民政府  \n2026年12月4日"}
+{"t":"node","id":"nq4gf0ct9","parentId":"npxvy5gid","children":["nq5vh07eo"],"text":"调研报告"}
+{"t":"node","id":"nq5vh07eo","parentId":"nq4gf0ct9","children":[],"text":"# 关于老旧小区养老服务设施建设情况的调研报告\n\n为了解我市老旧小区养老服务设施建设情况，进一步完善社区养老服务体系，近期，XX市民政局通过实地走访、问卷调查、座谈交流等方式，对部分老旧小区开展专题调研。现将有关情况报告如下：\n\n一、基本情况\n\n调研发现，近年来我市持续推进社区养老服务设施建设，部分社区已建成日间照料中心、老年活动室等服务场所，为老年人提供生活照料、健康咨询和文化娱乐等服务。\n\n二、存在的问题\n\n（一）设施布局不够均衡。部分老旧小区养老服务设施不足，难以满足老年人就近服务需求。\n\n（二）服务内容相对单一。部分服务场所主要提供基础活动空间，专业照护和康复服务不足。\n\n（三）运营保障机制不够完善。部分设施存在专业人员不足、运营经费缺乏等问题。\n\n三、原因分析\n\n一是部分老旧小区空间资源有限；二是养老服务专业人才储备不足；三是多元化运营机制尚未健全。\n\n四、对策建议\n\n（一）优化设施布局。结合老年人口分布和实际需求，合理配置社区养老服务资源。\n\n（二）丰富服务内容。引入专业机构，拓展健康管理、康复护理和助餐助洁等服务。\n\n（三）完善运营机制。探索政府支持、社会参与、专业运营的多元化服务模式。\n\n（四）加强队伍建设。完善人才培训和激励机制，提升养老服务专业化水平。\n\n通过本次调研可以看出，完善老旧小区养老服务设施，既要补齐硬件短板，也要健全运营机制，推动养老服务更加精准、便捷、可持续。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"nq6wp7p9o","parentId":"npxvy5gid","children":["nq7b2r8r8"],"text":"经验材料"}
+{"t":"node","id":"nq7b2r8r8","parentId":"nq6wp7p9o","children":[],"text":"# 党建引领、多方联动、居民参与——XX社区基层治理经验材料\n\n近年来，XX社区坚持党建引领，积极探索多元主体参与的基层治理模式，有效破解社区治理力量不足、群众参与不够等问题。\n\n一、党建引领，建强治理组织体系\n\n发挥社区党组织统筹协调作用，整合社区工作者、党员志愿者和社会组织力量，构建上下联动的基层治理体系。\n\n二、多方联动，凝聚共建共治合力\n\n建立社区、物业、居民代表定期协商机制，围绕环境卫生、公共设施维护等问题共同研究解决办法，推动矛盾纠纷在基层化解。\n\n三、居民参与，激发自治内生动力\n\n通过居民议事会、志愿服务队等形式，鼓励居民主动参与社区事务，形成人人参与、共同治理的良好氛围。\n\n四、数字赋能，提升治理服务效能\n\n建立线上问题反馈渠道，推动群众诉求及时收集、分类处理和跟踪反馈，提高社区治理效率。\n\n通过以上举措，XX社区逐步形成了党组织领导、各方协同、居民参与的治理模式，为提升基层治理效能提供了有益经验。\n\nXX社区居民委员会  \n2026年12月4日"}
+{"t":"node","id":"nq8p1s9i6","parentId":"noltk2jpt","children":["nq95w5k95"],"text":"讲话发言类"}
+{"t":"node","id":"nq95w5k95","parentId":"nq8p1s9i6","children":["nqafghpmr","nqbhbwdsw","nqctp04u6","nqdnkcg7o","nqep8braw"],"text":"讲话稿、发言稿、演讲稿、致辞、主持词"}
+{"t":"node","id":"nqafghpmr","parentId":"nq95w5k95","children":[],"text":"# 在全市基层治理工作推进会上的讲话\n\n同志们：\n\n今天，我们召开全市基层治理工作推进会，主要任务是总结前期工作，分析当前形势，安排部署下一阶段重点任务，进一步推动基层治理提质增效。\n\n下面，我讲三点意见。\n\n一、提高认识，切实增强做好基层治理工作的责任感\n\n基层治理是国家治理的基础。各级各部门要充分认识基层治理的重要意义，坚持问题导向，主动回应群众关切，切实把基层治理工作抓实抓细。\n\n二、突出重点，全面提升基层治理工作水平\n\n一要强化党建引领，发挥基层党组织战斗堡垒作用。二要完善服务体系，解决群众身边的急难愁盼问题。三要加强部门协同，整合各类基层治理资源。四要推进数字赋能，提高基层治理智能化水平。\n\n三、强化保障，确保各项任务落地见效\n\n各级各部门要压实工作责任，明确任务分工，加强督促检查，及时总结推广典型经验，推动形成上下联动、齐抓共管的工作格局。\n\n同志们，基层治理事关群众切身利益，责任重大、使命光荣。希望大家以更加务实的作风、更加有力的举措，推动我市基层治理工作取得新成效。\n\n我就讲这些，谢谢大家！\n\nXX市人民政府分管领导  \n2026年12月4日"}
+{"t":"node","id":"nqbhbwdsw","parentId":"nq95w5k95","children":[],"text":"# 关于提升社区养老服务水平的发言稿\n\n尊敬的各位领导、各位同事：\n\n大家好！\n\n很荣幸能够参加今天的座谈交流。结合社区养老服务工作实际，我围绕如何提升养老服务水平，谈几点认识和建议。\n\n一、进一步摸清群众需求。建议通过入户走访、问卷调查等方式，全面了解老年人的生活照料、医疗护理和精神文化需求，做到服务供给更加精准。\n\n二、进一步完善服务设施。针对部分老旧小区养老设施不足的问题，建议整合社区闲置空间，合理布局日间照料中心、老年活动室等服务场所。\n\n三、进一步丰富服务内容。积极引入专业养老机构和社会组织，拓展助餐、助洁、康复护理等服务项目，满足老年人多样化需求。\n\n四、进一步健全长效机制。完善政府支持、社会参与、专业运营的工作机制，推动养老服务持续健康发展。\n\n以上是我的几点思考，不妥之处，请各位领导和同事批评指正。\n\n谢谢大家！\n\nXX社区工作人员  \n2026年12月4日"}
+{"t":"node","id":"nqctp04u6","parentId":"nq95w5k95","children":[],"text":"# 让志愿服务之花绽放在群众身边\n\n尊敬的各位领导、各位评委，亲爱的朋友们：\n\n大家好！今天我演讲的题目是《让志愿服务之花绽放在群众身边》。\n\n有人说，志愿服务是一束光，虽然微弱，却能照亮他人；有人说，志愿服务是一滴水，虽然平凡，却能汇聚成爱的海洋。\n\n在我们的身边，有这样一群人：他们走进社区，为独居老人送去温暖；他们穿梭街巷，维护公共环境；他们主动参与应急救援，为群众排忧解难。他们没有惊天动地的壮举，却用一次次平凡的行动，传递着城市的温度。\n\n志愿服务，贵在主动担当。只有主动发现群众需求，才能让服务真正落到群众心坎上。\n\n志愿服务，贵在久久为功。只有把热情转化为常态化行动，才能让志愿精神持续传承。\n\n志愿服务，贵在人人参与。每个人都可以成为志愿者，每一份善意都能汇聚成推动社会进步的力量。\n\n朋友们，让我们从身边小事做起，从点滴行动做起，让志愿精神融入日常生活，让文明之花开遍城市的每一个角落！\n\n我的演讲完毕，谢谢大家！"}
+{"t":"node","id":"nqdnkcg7o","parentId":"nq95w5k95","children":[],"text":"# 在全市社区志愿服务活动启动仪式上的致辞\n\n尊敬的各位领导、各位来宾，广大志愿者朋友们：\n\n大家上午好！\n\n在这充满活力的美好时节，我们齐聚一堂，共同启动全市社区志愿服务活动。在此，我谨代表XX市人民政府，向出席活动的各位来宾表示热烈欢迎！向长期以来关心支持志愿服务事业的社会各界人士表示衷心感谢！向广大志愿者致以诚挚的问候！\n\n志愿服务是社会文明进步的重要标志，也是推动基层治理、增进民生福祉的重要力量。近年来，我市志愿服务队伍不断壮大，服务领域持续拓展，为城市发展和群众生活作出了积极贡献。\n\n希望广大志愿者继续弘扬奉献、友爱、互助、进步的志愿精神，积极投身社区服务、扶老助残、环境保护等实践活动。希望各有关部门加强协同配合，完善志愿服务保障机制，推动志愿服务事业持续健康发展。\n\n最后，预祝本次活动取得圆满成功！祝各位领导、各位来宾身体健康、工作顺利！\n\n谢谢大家！"}
+{"t":"node","id":"nqep8braw","parentId":"nq95w5k95","children":[],"text":"# XX市社区基层治理工作推进会主持词\n\n同志们：\n\n现在开会。\n\n为深入推进基层治理体系和治理能力现代化，总结交流基层治理工作经验，研究部署下一阶段重点任务，今天我们召开全市社区基层治理工作推进会。\n\n出席今天会议的有：市政府有关领导，市直有关部门负责同志，各区政府及街道有关负责同志。\n\n今天的会议共有三项议程：\n\n首先，请市民政局负责同志汇报全市社区基层治理工作开展情况。\n\n……\n\n下面，请XX区作经验交流发言。\n\n……\n\n接下来，请市政府分管领导讲话，大家欢迎！\n\n……\n\n同志们，刚才我们听取了工作汇报，交流了经验做法，市领导对下一阶段工作作出了全面部署，提出了明确要求。各区、各部门要认真学习领会，抓好贯彻落实。\n\n今天的会议到此结束，散会。\n\nXX市人民政府办公室  \n2026年12月4日"}
+{"t":"node","id":"nqfwrp5z1","parentId":"noltk2jpt","children":["nqg796trz"],"text":"评论分析类"}
+{"t":"node","id":"nqg796trz","parentId":"nqfwrp5z1","children":["nqhac1t8c","nqih0p4x4","nqjhkumeq","nqkgkfiph","nql2wjts8"],"text":"短评、新闻评论、时评、编者按、评论文章"}
+{"t":"node","id":"nqhac1t8c","parentId":"nqg796trz","children":[],"text":"# 垃圾分类，贵在坚持\n\n垃圾分类看似是生活中的小事，却关系着资源循环利用和城市环境改善。近年来，不少社区积极推进垃圾分类，但仍存在分类意识不强、投放不规范等问题。\n\n垃圾分类不能只靠集中宣传，更要融入日常生活。社区要完善分类设施，做好分类指导；居民要主动学习分类知识，养成分类习惯；相关部门要加强监督管理，推动分类工作常态化。\n\n城市文明体现在细节之中。只有政府引导、社会协同、群众参与，才能让垃圾分类从“要我做”转变为“我要做”。"}
+{"t":"node","id":"nqih0p4x4","parentId":"nqg796trz","children":[],"text":"# 社区食堂开到家门口，托起老年人的幸福生活\n\n近日，XX市多个社区陆续建成老年助餐服务点，为辖区老年人提供便捷、实惠的餐饮服务。这一举措受到不少居民欢迎，也为解决老年人日常就餐问题提供了新思路。\n\n小小社区食堂，承载着大民生。对于独居、空巢和行动不便的老年人而言，就近就餐不仅能够解决实际困难，也能减少生活中的孤独感。社区食堂的建设，体现了公共服务向基层延伸、向群众身边延伸的积极探索。\n\n但也应看到，部分助餐点仍存在服务覆盖不足、运营成本较高、菜品供给单一等问题。要让社区食堂真正办得好、办得久，还需要进一步完善运营机制，丰富服务内容，合理配置资源。\n\n民生服务没有小事。只有坚持以群众需求为导向，不断完善社区养老服务体系，才能让更多老年人在家门口享受到有温度、有质量的服务。"}
+{"t":"node","id":"nqjhkumeq","parentId":"nqg796trz","children":[],"text":"# 让数字技术真正服务于基层治理\n\n随着数字技术快速发展，大数据、人工智能等技术不断应用于基层治理，为提升公共服务效率、优化资源配置提供了新的可能。然而，数字化建设并不意味着简单地增加平台和系统，真正的关键在于能否解决基层实际问题。\n\n数字技术赋能基层治理，首先要坚持需求导向。应围绕群众办事、社区管理、矛盾调解等实际需求，建设实用、便捷的数字化服务平台，避免盲目建设和重复开发。\n\n其次，要推动数据资源共享。打破部门之间的信息壁垒，完善数据共享机制，减少基层重复填报、多头报送等问题，让数据多跑路、群众少跑腿。\n\n再次，要注重数字技术与基层工作深度融合。既要发挥技术优势，也要保留必要的人工服务，避免数字化应用给老年人等群体带来新的服务障碍。\n\n数字化不是目的，提升治理效能才是关键。只有坚持技术赋能与群众需求相结合，才能让数字技术真正成为基层治理的有力支撑。"}
+{"t":"node","id":"nqkgkfiph","parentId":"nqg796trz","children":[],"text":"**编者按：**\n\n基层治理是国家治理的重要组成部分。近年来，XX社区坚持党建引领，积极探索居民议事、多方协同、数字赋能等基层治理新模式，在解决群众身边问题、提升社区服务效能方面取得了积极成效。\n\n该社区的实践表明，基层治理既需要制度机制创新，也离不开群众广泛参与。现将有关经验予以刊发，供各地学习借鉴。"}
+{"t":"node","id":"nql2wjts8","parentId":"nqg796trz","children":[],"text":"# 以共建共治共享推动基层治理提质增效\n\n基层治理是社会治理的基础环节，直接关系群众生活质量和社会和谐稳定。面对基层治理任务日益复杂的新形势，必须坚持系统思维，推动多元主体共同参与，不断提升基层治理效能。\n\n一、坚持党建引领，夯实基层治理组织基础\n\n基层党组织是基层治理的重要力量。要充分发挥基层党组织统筹协调作用，整合社区、物业、社会组织等各方资源，形成上下联动、协同推进的工作格局。\n\n二、坚持群众主体，激发基层治理内生动力\n\n群众既是基层治理的服务对象，也是基层治理的重要参与者。要健全居民议事协商机制，拓宽群众参与渠道，引导居民主动参与社区事务管理，实现从被动接受服务向主动参与治理转变。\n\n三、坚持科技赋能，提高基层治理工作效率\n\n要充分利用大数据、人工智能等技术手段，推动信息资源整合共享，提升风险预警、问题发现和服务响应能力。同时，要防止技术应用形式化，切实减轻基层负担。\n\n四、坚持机制创新，推动基层治理长效发展\n\n要完善部门协同、社会参与和群众监督机制，健全问题发现、协调处理、结果反馈的工作闭环，推动基层治理制度化、规范化、常态化。\n\n基层治理没有终点，服务群众永无止境。只有坚持党建引领、群众参与、科技赋能和机制创新，才能不断提升基层治理现代化水平，让群众拥有更多获得感、幸福感和安全感。"}
+{"t":"node","id":"nqm98bm37","parentId":"noltk2jpt","children":["nqn7rvfzo"],"text":"沟通回复类"}
+{"t":"node","id":"nqn7rvfzo","parentId":"nqm98bm37","children":["nqo4pbdi3","nqpm5finl","nqqppdxiu","nqr5at1lj","nqs83eepe","nqtf2lryj"],"text":"公开信、回信、感谢信、慰问信、邀请函、复函"}
+{"t":"node","id":"nqo4pbdi3","parentId":"nqn7rvfzo","children":[],"text":"# 致全市居民关于老旧小区改造工作的公开信\n\n全市居民朋友们：\n\n老旧小区改造关系居民切身利益，是改善居住环境、提升城市品质的重要民生工程。为切实做好我市老旧小区改造工作，现将有关事项向广大居民说明如下：\n\n一、改造范围。重点对建成年限较长、基础设施老化、公共服务设施不足的住宅小区实施改造。\n\n二、改造内容。主要包括道路修缮、排水管网改造、公共照明完善、绿化环境整治和公共服务设施提升等。\n\n三、意见征集。改造前将充分征求居民意见，合理确定改造内容和实施方案，切实保障居民知情权、参与权和监督权。\n\n四、施工管理。改造期间将严格落实安全管理要求，合理安排施工时间，最大限度减少对居民正常生活的影响。\n\n老旧小区改造需要政府和居民共同努力。希望广大居民积极理解、支持和参与改造工作，共同把家园建设得更加美好。\n\n如有意见建议，可向所在社区居民委员会反映。\n\nXX市住房和建设局  \n2026年12月4日"}
+{"t":"node","id":"nqpm5finl","parentId":"nqn7rvfzo","children":[],"text":"# 关于社区老年活动场所建设问题的回信\n\n尊敬的李阿姨：\n\n您好！\n\n您的来信已收悉。感谢您对社区建设工作的关心和支持。您在信中反映的社区老年活动场所不足、活动设施较为陈旧等问题，我们已认真研究。\n\n针对您提出的问题，社区已开展实地调查，并将老年活动场所改造纳入下一阶段社区公共服务设施提升计划。\n\n下一步，我们将重点做好以下工作：一是进一步摸清老年居民活动需求；二是结合社区现有空间，合理规划活动场所；三是积极争取相关资金，逐步完善健身器材、休息座椅等配套设施。\n\n您的意见对改进社区工作具有积极意义。欢迎您继续关注社区建设，并提出宝贵意见。\n\n祝您身体健康、生活愉快！\n\nXX社区居民委员会  \n2026年12月4日"}
+{"t":"node","id":"nqqppdxiu","parentId":"nqn7rvfzo","children":[],"text":"# 致全体防汛志愿者的感谢信\n\n全体防汛志愿者：\n\n近日，在全市防汛救灾工作中，广大志愿者积极响应号召，主动投身防汛一线，以实际行动守护人民群众生命财产安全。在此，谨向你们表示衷心的感谢和崇高的敬意！\n\n防汛期间，你们不畏困难、主动担当，积极参与隐患排查、物资运送、群众转移引导和应急服务等工作。有的同志连续奋战在抢险一线，有的同志深入社区开展安全宣传，有的同志主动为受灾群众提供生活帮助。你们的辛勤付出，为全市防汛救灾工作提供了有力支持。\n\n你们用实际行动诠释了奉献、友爱、互助、进步的志愿精神，展现了新时代志愿者的责任与担当。\n\n希望大家继续弘扬志愿精神，积极参与社会公益事业，为建设和谐文明城市贡献力量。\n\n再次向你们表示诚挚感谢！\n\nXX市志愿服务联合会  \n2026年12月4日"}
+{"t":"node","id":"nqr5at1lj","parentId":"nqn7rvfzo","children":[],"text":"# 致防汛一线工作人员的慰问信\n\n奋战在防汛一线的全体工作人员：\n\n近期，我市持续遭遇强降雨天气，防汛形势严峻。广大防汛工作人员坚守岗位、连续作战，全力开展隐患排查、应急抢险和群众转移等工作，为保障人民群众生命财产安全作出了积极贡献。\n\n你们不畏艰险、冲锋在前，充分展现了高度的责任意识和担当精神。你们的辛勤付出，广大群众看在眼里、记在心里。在此，谨向奋战在防汛一线的全体工作人员致以诚挚的慰问和崇高的敬意！\n\n当前，防汛工作仍处于关键阶段。希望大家继续发扬连续作战精神，严格落实防汛责任，科学组织应急处置，同时注意劳逸结合，加强自身安全防护。\n\n相信在大家的共同努力下，一定能够筑牢防汛安全防线，切实保障人民群众生命财产安全。\n\n祝大家工作顺利、平安健康！\n\nXX市人民政府  \n2026年12月4日"}
+{"t":"node","id":"nqs83eepe","parentId":"nqn7rvfzo","children":[],"text":"# 关于邀请参加全市社区基层治理经验交流会的邀请函\n\nXX区人民政府：\n\n为进一步总结推广基层治理先进经验，深化各地区交流合作，推动全市基层治理工作提质增效，我单位拟举办全市社区基层治理经验交流会。现诚挚邀请贵单位派员参加。\n\n一、会议时间\n\n2026年12月18日（星期五）上午9:00。\n\n二、会议地点\n\nXX市行政服务中心三楼会议室。\n\n三、会议内容\n\n（一）通报全市基层治理工作开展情况。\n\n（二）交流分享基层治理典型经验。\n\n（三）围绕社区治理难点问题开展专题研讨。\n\n四、参会人员\n\n请贵单位安排分管领导及相关业务负责同志参加。\n\n请于12月15日前将参会人员名单反馈至我单位。\n\n联系人：张某  \n联系电话：0755-XXXXXXX\n\n期待贵单位莅临指导，共同推动基层治理工作取得新成效。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"nqtf2lryj","parentId":"nqn7rvfzo","children":[],"text":"# XX市民政局关于协助开展社区养老服务调研工作的复函\n\nXX大学公共管理学院：\n\n贵院《关于商请协助开展社区养老服务调研工作的函》收悉。经研究，现函复如下：\n\n一、原则同意贵院开展社区养老服务专题调研，我局将积极配合有关工作。\n\n二、我局可协助提供公开的社区养老服务政策资料及相关工作情况，并协调有关街道、社区配合开展实地调研。\n\n三、请贵院提前提供调研时间、人员名单及具体需求，以便我局做好协调安排。\n\n希望双方加强沟通交流，共同推动社区养老服务研究与实践。\n\n特此函复。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"nqupergfy","parentId":"noltk2jpt","children":["nqvo9rkms"],"text":"提纲要点类"}
+{"t":"node","id":"nqvo9rkms","parentId":"nqupergfy","children":["nqwv8wgu8","nqxv7ljye","nqyyrpe24","nqzzjckp0","nr0cwml3f","nr1ok91tm"],"text":"发言提纲、汇报提纲、工作要点、讲话提纲、备询要点"}
+{"t":"node","id":"nqwv8wgu8","parentId":"nqvo9rkms","children":[],"text":"# 关于提升社区养老服务水平的发言提纲\n\n一、当前社区养老服务基本情况\n\n（一）养老服务设施逐步完善。\n\n（二）社区养老服务内容不断丰富。\n\n（三）社会力量参与程度逐步提高。\n\n二、当前存在的主要问题\n\n（一）部分老旧小区养老服务设施不足。\n\n（二）专业养老服务人才相对缺乏。\n\n（三）服务供给与老年人实际需求衔接不够紧密。\n\n三、下一步工作建议\n\n（一）完善设施布局。结合老年人口分布，合理配置养老服务设施。\n\n（二）丰富服务内容。拓展助餐、助洁、康复护理等服务。\n\n（三）加强队伍建设。引入专业服务机构，强化人员培训。\n\n（四）健全运营机制。探索政府支持、社会参与、多元运营的服务模式。\n\nXX社区工作人员  \n2026年12月4日"}
+{"t":"node","id":"nqxv7ljye","parentId":"nqvo9rkms","children":[],"text":"# XX市社区环境综合整治工作汇报提纲\n\n一、基本情况\n\n（一）专项整治工作启动情况。\n\n（二）组织机构及责任分工情况。\n\n（三）整治范围和重点任务。\n\n二、主要工作开展情况\n\n（一）开展社区环境卫生集中整治。\n\n（二）推进公共设施检查维护。\n\n（三）加强垃圾分类宣传引导。\n\n（四）建立问题排查和整改台账。\n\n三、取得的阶段性成效\n\n（一）社区环境卫生状况得到改善。\n\n（二）公共设施管理进一步规范。\n\n（三）居民环境保护意识有所增强。\n\n四、存在的主要问题\n\n（一）部分老旧小区基础设施薄弱。\n\n（二）居民参与程度存在差异。\n\n（三）长效管理机制仍需完善。\n\n五、下一步工作安排\n\n（一）持续推进突出问题整改。\n\n（二）完善日常巡查和监督机制。\n\n（三）加强部门协同和居民参与。\n\nXX市城市管理局  \n2026年12月4日"}
+{"t":"node","id":"nqyyrpe24","parentId":"nqvo9rkms","children":[],"text":"# XX市2027年社区基层治理工作要点\n\n2027年，全市社区基层治理工作坚持党建引领、群众参与、数字赋能，重点做好以下工作。\n\n一、强化党建引领\n\n（一）完善社区党组织领导下的基层治理体系。\n\n（二）加强社区工作者队伍建设。\n\n二、提升社区公共服务水平\n\n（一）完善养老、托育、医疗等便民服务设施。\n\n（二）优化社区公共服务资源配置。\n\n三、深化基层治理创新\n\n（一）健全居民议事协商机制。\n\n（二）完善矛盾纠纷排查化解机制。\n\n（三）推动多元主体共同参与社区治理。\n\n四、推进数字化建设\n\n（一）整合社区信息资源。\n\n（二）完善线上诉求受理和反馈机制。\n\n（三）提升基层治理数字化应用水平。\n\n五、强化工作保障\n\n（一）压实各级工作责任。\n\n（二）加强资金和人员保障。\n\n（三）完善监督检查和考核评价机制。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"nqzzjckp0","parentId":"nqvo9rkms","children":[],"text":"# 在全市防汛减灾工作会议上的讲话提纲\n\n一、提高政治站位，充分认识防汛减灾工作的重要性\n\n（一）防汛工作事关人民群众生命财产安全。\n\n（二）防汛工作事关城市安全运行和社会稳定。\n\n（三）必须始终坚持人民至上、生命至上。\n\n二、聚焦重点环节，全面落实防汛减灾各项任务\n\n（一）加强风险隐患排查，突出重点区域和薄弱环节。\n\n（二）完善监测预警机制，提高预警信息发布效率。\n\n（三）强化应急救援准备，完善人员、物资和设备保障。\n\n（四）加强部门协调联动，形成应急处置合力。\n\n三、压实工作责任，确保防汛措施落实到位\n\n（一）严格落实属地管理责任和部门监管责任。\n\n（二）强化值班值守和信息报送。\n\n（三）加强督导检查，确保问题及时整改。\n\n（四）加强工作人员安全防护，严防次生事故发生。\n\n四、强化底线思维，全力保障人民群众生命财产安全。\n\nXX市人民政府分管领导  \n2026年12月4日"}
+{"t":"node","id":"nr0cwml3f","parentId":"nqvo9rkms","children":[],"text":"# XX市2027年社区基层治理工作要点\n\n2027年，全市社区基层治理工作坚持党建引领、群众参与、数字赋能，重点做好以下工作。\n\n一、强化党建引领\n\n（一）完善社区党组织领导下的基层治理体系。\n\n（二）加强社区工作者队伍建设。\n\n二、提升社区公共服务水平\n\n（一）完善养老、托育、医疗等便民服务设施。\n\n（二）优化社区公共服务资源配置。\n\n三、深化基层治理创新\n\n（一）健全居民议事协商机制。\n\n（二）完善矛盾纠纷排查化解机制。\n\n（三）推动多元主体共同参与社区治理。\n\n四、推进数字化建设\n\n（一）整合社区信息资源。\n\n（二）完善线上诉求受理和反馈机制。\n\n（三）提升基层治理数字化应用水平。\n\n五、强化工作保障\n\n（一）压实各级工作责任。\n\n（二）加强资金和人员保障。\n\n（三）完善监督检查和考核评价机制。\n\nXX市民政局  \n2026年12月4日"}
+{"t":"node","id":"nr1ok91tm","parentId":"nqvo9rkms","children":[],"text":"# 在全市防汛减灾工作会议上的讲话提纲\n\n一、提高政治站位，充分认识防汛减灾工作的重要性\n\n（一）防汛工作事关人民群众生命财产安全。\n\n（二）防汛工作事关城市安全运行和社会稳定。\n\n（三）必须始终坚持人民至上、生命至上。\n\n二、聚焦重点环节，全面落实防汛减灾各项任务\n\n（一）加强风险隐患排查，突出重点区域和薄弱环节。\n\n（二）完善监测预警机制，提高预警信息发布效率。\n\n（三）强化应急救援准备，完善人员、物资和设备保障。\n\n（四）加强部门协调联动，形成应急处置合力。\n\n三、压实工作责任，确保防汛措施落实到位\n\n（一）严格落实属地管理责任和部门监管责任。\n\n（二）强化值班值守和信息报送。\n\n（三）加强督导检查，确保问题及时整改。\n\n（四）加强工作人员安全防护，严防次生事故发生。\n\n四、强化底线思维，全力保障人民群众生命财产安全。\n\nXX市人民政府分管领导  \n2026年12月4日"}
+{"t":"node","id":"nr2huu3u4","parentId":"nndkjo28b","children":["nr345zx6v","nrdn1iv7d","nsu2mbgnw","nv8nexzb6"],"text":"大作文","side":"right"}
+{"t":"node","id":"nr345zx6v","parentId":"nr2huu3u4","children":["nr4zpjcks","nr7s1trs6","nr9oxw9x4","nrbpz8os9"],"text":"副省级话题"}
+{"t":"node","id":"nr4zpjcks","parentId":"nr345zx6v","children":["nr5wwfb3p"],"text":"2022"}
+{"t":"node","id":"nr5wwfb3p","parentId":"nr4zpjcks","children":["nr64pfptg"],"text":"","image":{"asset":"0d89b4344c5e6bad9a0b3dcaa5296ce0a4c3900ba8e09c346d0f9dd912d0a9ab.png","w":200,"h":27}}
+{"t":"node","id":"nr64pfptg","parentId":"nr5wwfb3p","children":[],"text":"","image":{"asset":"e10fb4fe8a68fd583e33cca17155b84f5867bc8511ed4123245b285c875cac54.png","w":148,"h":200}}
+{"t":"node","id":"nr7s1trs6","parentId":"nr345zx6v","children":["nr8ixn5lo"],"text":"2023"}
+{"t":"node","id":"nr8ixn5lo","parentId":"nr7s1trs6","children":[],"text":"","image":{"asset":"1b3ece89d0395f3a52addb96cfb293c85109e582572a9ec84758fd52b1a39020.png","w":200,"h":50}}
+{"t":"node","id":"nr9oxw9x4","parentId":"nr345zx6v","children":["nrazzkqyr"],"text":"2024"}
+{"t":"node","id":"nrazzkqyr","parentId":"nr9oxw9x4","children":[],"text":"","image":{"asset":"e485ae75e8818c171ff3f6970d627aafa236f8c6bd8b5c7eae0de1c78d423c3e.png","w":200,"h":52}}
+{"t":"node","id":"nrbpz8os9","parentId":"nr345zx6v","children":["nrcu4rwu1"],"text":"2025"}
+{"t":"node","id":"nrcu4rwu1","parentId":"nrbpz8os9","children":[],"text":"","image":{"asset":"27726a1a88aaa88491526a44851de3b85b444cacab1126654c977c0acdca000e.png","w":200,"h":85}}
+{"t":"node","id":"nrdn1iv7d","parentId":"nr2huu3u4","children":["nreqjtrxf","nrf64u0s9","ns5l637wr","nsle352jv"],"text":"标题"}
+{"t":"node","id":"nreqjtrxf","parentId":"nrdn1iv7d","children":[],"text":"标题=总论点=对策+影响"}
+{"t":"node","id":"nrf64u0s9","parentId":"nrdn1iv7d","children":["nrgrz7axc","nrhi09577","nrim1a4l4","nrjrv9h88","nrkhglgdi","nrl2yvxl1","nrmqddoka","nrnuhfo70","nror67csp","nrphnx580","nrqgv5d52","nrrrucbel","nrst8w9qk","nrt5hcex0","nruf60obe","nrvr1s0an","nrwmfnft3","nrxhpg606","nryh51zg1","nrzcpy0wx","ns0n4vo8g","ns1zhz255","ns2ozrxju","ns37a3z8d","ns4i1623w"],"text":"单主体"}
+{"t":"node","id":"nrgrz7axc","parentId":"nrf64u0s9","children":[],"text":"事务的劣势在特定条件下可以转化为现状，这种转化往往有赖于人的主观能动性。\n发挥主观能动性，化劣势为优势"}
+{"t":"node","id":"nrhi09577","parentId":"nrf64u0s9","children":[],"text":"社保是我一生的事业，也是每个人一生的事业\n做好社保工作，增进民生福祉\n谱写发展新篇章\n推动高质量发展\n开创发展新局面"}
+{"t":"node","id":"nrim1a4l4","parentId":"nrf64u0s9","children":[],"text":"事务间的\"互补\"关系不是简单的拼合，而是互相作用，互相激发，互相促进的机制\n发挥互补优势，开创发展新局面"}
+{"t":"node","id":"nrjrv9h88","parentId":"nrf64u0s9","children":[],"text":"我们要用积极的态度对旧事物的价值进行最大挖掘，让他们重新换发生机\n积极挖掘价值，让旧事物换发新机"}
+{"t":"node","id":"nrkhglgdi","parentId":"nrf64u0s9","children":[],"text":"我们就是要把每件小事做好，让阳光照亮城市的每一个角落\n做好每件小事（办好民生小事），让阳光照亮城市"}
+{"t":"node","id":"nrl2yvxl1","parentId":"nrf64u0s9","children":[],"text":"围绕“”把广东制造业这份厚实家当做优做强“”主题\n做优做强制造业家底，赋能广东高质量发展"}
+{"t":"node","id":"nrmqddoka","parentId":"nrf64u0s9","children":[],"text":"给定材料中写道人工智能究竞是装满了灾难的潘多拉魔盒，还是一部通往更高级人类文明的电梯？唯可确定的是，盒子已经打开，电梯的按钮已经按下，已经没有人可以将这切停下来，清结合请结合背景材料，联系实际，围绕“人工智能”这一主题，自拟题目自选角度、写一篇文章。\n规范人工智能发展，创造人类美好未来"}
+{"t":"node","id":"nrnuhfo70","parentId":"nrf64u0s9","children":[],"text":"以“大凡治事 必需通观全局”为主题，自拟题目，写一篇文章。\n坚持通观全局，谋划事业新发展（谱写事业新篇章）"}
+{"t":"node","id":"nror67csp","parentId":"nrf64u0s9","children":[],"text":"结合资料，围绕“科技要服务社会，造福人民”这一主题，联系实际，自选角度，自拟题目，写一篇议论性文章。\n以科技服务社会，让人民共享福祉"}
+{"t":"node","id":"nrphnx580","parentId":"nrf64u0s9","children":[],"text":"参考给定资料，以“隐形冠军”为话题，联系实际，自选角度，自拟题目，写一篇议论文。\n培养“隐形冠军”，助推社会发展"}
+{"t":"node","id":"nrqgv5d52","parentId":"nrf64u0s9","children":[],"text":"根据给定材料，结合首都实际情况和发展定位，围绕“科学知识与科学精神”这\n一话题，自选角度、自拟题目，写一篇文章。\n普及科学知识，回归科学精神"}
+{"t":"node","id":"nrrrucbel","parentId":"nrf64u0s9","children":[],"text":"材料指出：“系统观念是具有基础性的思想和工作方法。”请你以“系统观念”为主题，联系实际，自选角度，自拟题目，写一篇文章。\n坚持系统观念，开创发展新局面"}
+{"t":"node","id":"nrst8w9qk","parentId":"nrf64u0s9","children":[],"text":"背景材料提到“只有把核心技关掌握在自己手中，才能真正掌握自己的命运，才\n能从根本上保证我们的经济发展、民生改善、国家安全和世界和平”，请根据你\n对这句话的理解，首选角度，自拟题目，写一篇文章。\n掌握核心技术，走稳复习之路"}
+{"t":"node","id":"nrt5hcex0","parentId":"nrf64u0s9","children":[],"text":"新春伊始，齐鲁大地动能澎湃，焕发蓬勃生机，结合给定资料，以“脉动的力量\n为主题，自拟标题）自选角度，撰写一篇文章。\n激发脉动力量，推动高质量发展"}
+{"t":"node","id":"nruf60obe","parentId":"nrf64u0s9","children":[],"text":"背景材料中提到“夜间经济成为消费领域的一个新的增长点，是城市发展的新引）请根据你的理解，联系社会生活实际，自选角度，自拟题目写一篇议论文。\n点亮城市夜经济，打造发展新引擎"}
+{"t":"node","id":"nrvr1s0an","parentId":"nrf64u0s9","children":[],"text":"材料指出：“不论经济发展到什么时候，实体经济都是我国经济发展、在国际经济竞争中赢得主动的根基。”请结合你对这句话的理解，参考背景材料，以“振兴实体经济”为主题，写一篇议论文。\n振兴实体经济，压舱发展航船"}
+{"t":"node","id":"nrwmfnft3","parentId":"nrf64u0s9","children":[],"text":"给定资料3中提到，材料中从历史维度、价值维度、实践维度寸逝信润题进行了深刻阐述，请任选其中一个维度，结合全部给定资料，围绕诚信问题来展开论述。\n彰显诚信价值，构建和谐社会"}
+{"t":"node","id":"nrxhpg606","parentId":"nrf64u0s9","children":[],"text":"关于就业 一方面，把收入 “舒适”“稳定”等因素作为评价工作好坏首要标\n准的大学生比例有所提高；另一方面，也有越来越多的大学毕业生选择去基层“吃苦”，而这些年轻人在谈感受时，多用“成就感”“开心“骄傲”“满足”“值得”这样的词。对此，你有怎样的思考？结合给定资料，联系实际，自选角度，自拟题目，写一篇议论性文章。\n树立正确就业观，成就人生价值"}
+{"t":"node","id":"nryh51zg1","parentId":"nrf64u0s9","children":[],"text":"“给定资料4”提到：“民声一键办’接听的是民意 解决的是民生， 体现的是民\n本，凝聚的是民心，提高的是我们服务人民的水平， 请深入思考这句话，参考给\n定资料，自选角度，自拟题目，写一篇文章。\n以\"一键办\"破题，答好为民答卷"}
+{"t":"node","id":"nrzcpy0wx","parentId":"nrf64u0s9","children":[],"text":"请参考“给定资料”中提到的“掌上四合院“”掌士医家”一 村（格）一警 智能工作平台等举措，围绕社区治理主题，自拟题目。\n科技赋能社区治理，营造良好生活空间"}
+{"t":"node","id":"ns0n4vo8g","parentId":"nrf64u0s9","children":[],"text":"“给定资料5”中提到“这一过程决非一日之功，但必须完成”请结合你对这句话的理解，参考“给定资料”，联系现实，自拟题目，一篇文章。\n坚持久久为功，下好转型升级先手棋"}
+{"t":"node","id":"ns1zhz255","parentId":"nrf64u0s9","children":[],"text":"请你结合对“给定资料6”中画线句子的理解，围绕“行政执法谋善消 臭性互动开新局”这一主题，联系实际，写一篇文章。\n以良性互动开创善治新局面"}
+{"t":"node","id":"ns2ozrxju","parentId":"nrf64u0s9","children":[],"text":"请结合你对“给定资料7”中“如何更好地在变局中开新局，成为政府部门执政能力与管理能力的试金石”这句话的理解，围绕“新时代潮淮新职金新业态呼唤新作为”这一主题 联系实际，写一篇对策性文章。\n加强政府新作为 助推新兴职业发展"}
+{"t":"node","id":"ns37a3z8d","parentId":"nrf64u0s9","children":[],"text":"以“大变局、大变革、大事件中困难与机遇同在、 挑战与希望并存”为话题，自选角度，自拟题目，写一篇议论性文章。\n战胜困难与挑战，迎接机遇与希望"}
+{"t":"node","id":"ns4i1623w","parentId":"nrf64u0s9","children":[],"text":"请围绕“民生 小事 和国家大事） 展开论述，自选角度，自拟题目，联系实际，写一篇文章。\n以民生小事，成就国家大事\n以民生小事为笔，绘国家大事长卷（新篇）"}
+{"t":"node","id":"ns5l637wr","parentId":"nrdn1iv7d","children":["ns6du2hhe","ns7h4trvb","ns841zqe2","ns9n7lm7n","nsarz72ll","nsb03094j","nscfiaemk","nsdrki2ap","nseajtvsq","nsf8vv10b","nsgbbcet9","nsh2ldl7o","nsi84raft","nsjmb8cfc","nskre7i1m"],"text":"双主题"}
+{"t":"node","id":"ns6du2hhe","parentId":"ns5l637wr","children":[],"text":"时代在动荡和变革，国内外格局在调整和重组。只有每一代人肩负起使 才能确保我们的事业不断取得新的胜利结合给定材料，围绕“使命’和“斗争”这两个关键词，写一篇文章。\n肩负时代使命，赢得斗争胜利"}
+{"t":"node","id":"ns7h4trvb","parentId":"ns5l637wr","children":[],"text":"围绕“群众路线和美好生活”这一主题，写一篇文章。\n坚持群众路线 筑就美好生活"}
+{"t":"node","id":"ns841zqe2","parentId":"ns5l637wr","children":[],"text":"请结合你对“给定资料7”中“用智慧给执法”加分” ，以创新促执法\"乘效””这句话的理解，联系实际，写一篇文章。\n智慧赋能 创新驱动 为行政执法提分增效\n以智慧与创新为笔 绘良法善治长卷\n以智慧与创新破题 绘行政执法新篇"}
+{"t":"node","id":"ns9n7lm7n","parentId":"ns5l637wr","children":[],"text":"根据“给定资料4”， “面子、 里子 为话题，联系实际，自选角度，自拟题目，写篇文章。\n做实“里子”扮靓“面子” 提升城市治理水平"}
+{"t":"node","id":"nsarz72ll","parentId":"ns5l637wr","children":[],"text":"“给定资料4”中，两处画线部分先后提到，“我们要以不变应万变”，“我们要以变应变”。请你深入思考这两句话之间的关系，参考给定资料，联系实际，自选角度，自拟题目，写一篇议论文。\n以变与不变之笔 绘文化发展长卷"}
+{"t":"node","id":"nsb03094j","parentId":"ns5l637wr","children":[],"text":"“给定资料5”提到： “有效的社会治理，需要“硬设施”和“软服务 ”的完美结合，离不开参与各方的相互成就。 ”请深入思考这句话，联系实原〉自选角度，自拟题目，写一篇文章。\n以硬设施和软服务破局 绘社会治理新格局"}
+{"t":"node","id":"nscfiaemk","parentId":"ns5l637wr","children":[],"text":"“给定资料4”中提到，“城市管理中， 便件也要 柔软 一些，如何平衡好，是对城市管理者的考验”。请深入理解这句话， 参专给定资料，联系实际，自选角度，自拟标题，写一篇文章。\n软硬兼施，提升城市治理精细化水平"}
+{"t":"node","id":"nsdrki2ap","parentId":"ns5l637wr","children":[],"text":"“给定资料4”中画线部分提到“创新是有风险的，但它又是规避风险的最好方式”。请深入思考这句话，联系实际，自选角度，自拟题目，写一篇议论性文章。\n创新与风险：并蒂莲开的双生子\n创新与风险：双向奔赴 共创未来"}
+{"t":"node","id":"nseajtvsq","parentId":"ns5l637wr","children":[],"text":"“给定资料4”提到：“文明之所以文明， 就是因为它既容纳了现代的行为方式，也包容了传统的生活习惯。）请深入思考这句话，参考给定资料，联系实际，自选角度，自拟题目，写一篇文章。\n以传统与现代之笔，绘文明发展新画卷"}
+{"t":"node","id":"nsf8vv10b","parentId":"ns5l637wr","children":[],"text":"“给定资料4”提到：“文明之所以文明， 就是因为它既容纳了现代的行为方式，也包容了传统的生活习惯。）请深入思考这句话，参考给定资料，联系实际，自选角度，自拟题目，写一篇文章。\n以传统与现代之笔，绘文明发展新画卷"}
+{"t":"node","id":"nsgbbcet9","parentId":"ns5l637wr","children":[],"text":"“给定资料4”中提到 文明的道路，有些是有形的，有些是无形的”记 请你深入思考这句话，联系实际，自选角度，自拟题目，写一篇文章。\n兼顾有形与无形 开拓文明发展道路"}
+{"t":"node","id":"nsh2ldl7o","parentId":"ns5l637wr","children":[],"text":"XXX指出： “我们要根据时代变化和实践发展，不断深化认识，不断总结经验，不断进行理论创新，坚持理论指导和实践深索辩证统一，实现理论创新和实践创新良性互动。”根据你对这句话的理解，合给定资料，自选角度，自拟题目，写一篇议论性文章。\n理论和实践 双向奔赴 共创未来\n推动理论与实践良性互动 谱写发展新篇章"}
+{"t":"node","id":"nsi84raft","parentId":"ns5l637wr","children":[],"text":"“给定资料5”中说“今天的思维和播种 决定了我们未来闲收获 ，请结合对这句话的理解，参考给定资料，联系实际，自选角度，自拟题目，写一篇文章。\n以思维与播种实现高质量发展"}
+{"t":"node","id":"nsjmb8cfc","parentId":"ns5l637wr","children":[],"text":"·结合给定资料，以“促进农民增收与农村消费提质的良性循环”为话题，自选角度自拟题目，写一篇论性文章。\n以增收与消费双轮驱动 绘就乡村振兴新图景\n构建农民增收与农村消费提质良性循环的新格局\n农民增收与农村提质消费 相互融合 双向奔赴"}
+{"t":"node","id":"nskre7i1m","parentId":"ns5l637wr","children":[],"text":"给定资料4中提到“现代让传统更亲切鲜活， 传统让现代更丰富厚重”，结合你对这句话的理解，和对给定资料的思考，自选角度，自拟题目，联系实际，写一篇议论性文章。\n传统现代 双向奔赴\n传统现代 相互融合 共创未来\n传统与现代碰撞 奏响新时代文化强音"}
+{"t":"node","id":"nsle352jv","parentId":"nrdn1iv7d","children":["nsmpc9oqb","nsngbovtm","nso8xj73e","nsp5226gd","nsq1127eh","nsrtq48ux","nss9uwrvl","nstbxl5gl"],"text":"多主题"}
+{"t":"node","id":"nsmpc9oqb","parentId":"nsle352jv","children":[],"text":"请结合“给定材料5”，围绕行政执法工作中的 “力”“理”“利”进行深入思考，联系实际，自拟题目，写一篇文章。\n以“力”“理”“利，提升行政执法水平"}
+{"t":"node","id":"nsngbovtm","parentId":"nsle352jv","children":[],"text":"四、深刻理解“给定资料4”，以“追求·努力·创新”为题目）联系实际，自选角度，写一篇文章。\n追求·努力·创新"}
+{"t":"node","id":"nso8xj73e","parentId":"nsle352jv","children":[],"text":"“给定资料4”中提到长的烦位总是在成长化解的”，发展难免会带来新问题，而新问题是新发展的契机。请耳 实际，自选集 自拟题目，写一篇文章。\n新问题 新契机 新发展（以成长之姿破成长之困）"}
+{"t":"node","id":"nsp5226gd","parentId":"nsle352jv","children":[],"text":"结合“给定资料4”，以“心路·辛路·新路” 为题，联系实际，自选角度，写一篇议论文。"}
+{"t":"node","id":"nsq1127eh","parentId":"nsle352jv","children":[],"text":"伟大事业都始于梦想伟大事业都基于创新，伟大事业都成于实王结合给定资料，以“梦想、创新、实干”为话题，自选角度，自拟题自，写一篇议论性文章。\n始于梦想 基于创新 成于实干"}
+{"t":"node","id":"nsrtq48ux","parentId":"nsle352jv","children":[],"text":"请根据背景材料，结合对句子“以法治“定分止争”，以德治“春风化雨”，以自治“内消矛盾””的理解，以“乡村善治”为主题，自拟题目，写一篇文章。\n法治·德治·自治"}
+{"t":"node","id":"nss9uwrvl","parentId":"nsle352jv","children":[],"text":"“给定资料5”提到，“在大变局的喧露中始终坚” 坚守佳‘本分’，切实增强好‘本领”，不断突破创新，推动高质量发展的步伐就能坚实稳健，我们就能走向广阔的未来。”请结合对这句话的理解，参考给定资料，联系实际，自选角度，自拟题目，写一篇文章。\n守本分 强本领 勇创新"}
+{"t":"node","id":"nstbxl5gl","parentId":"nsle352jv","children":[],"text":"请你对“给定资料5”中提到的“为群众办好事”“让群众感到好办事”“把群\n众的事办好”进行深入系统的思考，联系实际，自拟题目，写一篇文章。\n办好事 好办事 事办好"}
+{"t":"node","id":"nsu2mbgnw","parentId":"nr2huu3u4","children":["nsvv54nt7","nsxj8p545","nv7hohfxy"],"text":"开头"}
+{"t":"node","id":"nsvv54nt7","parentId":"nsu2mbgnw","children":["nsw3lvoqi"],"text":"标题"}
+{"t":"node","id":"nsw3lvoqi","parentId":"nsvv54nt7","children":[],"text":"促万物奔流不息，兴经济天下华章"}
+{"t":"node","id":"nsxj8p545","parentId":"nsu2mbgnw","children":["nsyvi88q1","nt079kiy5","nt7hk58t8","nurb92boe","nv4hmbhp6"],"text":"结构"}
+{"t":"node","id":"nsyvi88q1","parentId":"nsxj8p545","children":["nsz5em6v4"],"text":"名言警句（标题相关）或抄题目材料"}
+{"t":"node","id":"nsz5em6v4","parentId":"nsyvi88q1","children":[],"text":"\"万物奔流，经济天下\"，是对经济发展规律的精准凝练，更是对新时代发展格局的深刻擘画。"}
+{"t":"node","id":"nt079kiy5","parentId":"nsxj8p545","children":["nt1ppzits"],"text":"背景句**"}
+{"t":"node","id":"nt1ppzits","parentId":"nt079kiy5","children":["nt2rxcke7","nt37a7aqo","nt48yq9bk","nt5q5ireu","nt6wkd203"],"text":"背景句"}
+{"t":"node","id":"nt2rxcke7","parentId":"nt1ppzits","children":[],"text":"百年初心历久弥坚，百年征程波澜壮阔。时代大潮中，XX的宏伟蓝图已经磅礴展开"}
+{"t":"node","id":"nt37a7aqo","parentId":"nt1ppzits","children":[],"text":"当今世界正处于百年未有之大变局，中华民族伟大复兴进入关键时期，我国发展面临前所未有的挑战"}
+{"t":"node","id":"nt48yq9bk","parentId":"nt1ppzits","children":[],"text":"百年变局交织世纪疫情，面对风高浪急的国际环境和艰巨繁重的国内改革发展稳定任务"}
+{"t":"node","id":"nt5q5ireu","parentId":"nt1ppzits","children":[],"text":"当前，世界之变，时代之变，历史之变正以前所未有的方式展开。"}
+{"t":"node","id":"nt6wkd203","parentId":"nt1ppzits","children":[],"text":"当前，世界百年未有之大变局加速演进，全球产业链深度重构、科技革命浪潮奔涌、地缘格局深刻调整，我国正处于实现中华民族伟大复兴的关键时期，既面临“船到中流浪更急”的风险挑战，也迎来“登高望远天地宽”的战略机遇。"}
+{"t":"node","id":"nt7hk58t8","parentId":"nsxj8p545","children":["nt8flrqdh"],"text":"影响作用"}
+{"t":"node","id":"nt8flrqdh","parentId":"nt7hk58t8","children":["nt9fbg8r5","nthmlxsek","ntnj6drvd","ntus19qyh","nu4067rte","nubnzp5hm","nujsl4kb0"],"text":"开头影响"}
+{"t":"node","id":"nt9fbg8r5","parentId":"nt8flrqdh","children":["nta12ja4k","ntbsmdti5","ntci4tree","ntd4nxse9","ntel91zpk","ntfo53u8q","ntgk5qt4b"],"text":"经济发展"}
+{"t":"node","id":"nta12ja4k","parentId":"nt9fbg8r5","children":[],"text":"是推动经济健康发展的务实举措，是增进人民民生福祉的必由之路，是实现第二个百年奋斗目标的必然要求"}
+{"t":"node","id":"ntbsmdti5","parentId":"nt9fbg8r5","children":[],"text":"是畅通国内国际经济循环的强大动力，是稳固经济增长基本盘的战略支撑，是加快构建新发展格局的必由之路"}
+{"t":"node","id":"ntci4tree","parentId":"nt9fbg8r5","children":[],"text":"是推动高水平对外开放的强大动力，是深入融入全球经济体系的战略支撑，是提升国际合作竞争优势的必由之路"}
+{"t":"node","id":"ntd4nxse9","parentId":"nt9fbg8r5","children":[],"text":"是增强产业链供应链韧性安全的强大动力，是筑牢国家经济安全防线的战略支撑，是实现自主可控发展的必由之路"}
+{"t":"node","id":"ntel91zpk","parentId":"nt9fbg8r5","children":[],"text":"是促进区域经济协调协同发展的务实举措，是缩小区域发展差距的关键路径，是构建全域联动发展格局的必然要求。"}
+{"t":"node","id":"ntfo53u8q","parentId":"nt9fbg8r5","children":[],"text":"是培育壮大优质企业集群的务实举措，是做强市场中坚发展力量的关键路径，是提升国家经济整体实力的必然要求。"}
+{"t":"node","id":"ntgk5qt4b","parentId":"nt9fbg8r5","children":[],"text":"","image":{"asset":"a0deab83f0ffb917a43920cdea37dcdb389b0426c01287bad9e08962ce5b3035.png","w":200,"h":64}}
+{"t":"node","id":"nthmlxsek","parentId":"nt8flrqdh","children":["ntir5bt1v","ntj5ileor","ntk52ivjs","ntl2xup66","ntm5h90ko"],"text":"科技"}
+{"t":"node","id":"ntir5bt1v","parentId":"nthmlxsek","children":[],"text":"是推动要素驱动向创新驱动根本转变的核心动力，是实现人口红利向人才红利价值跃升的关键路径，是促进发展模式从速度规模向质量效益转型的必然要求。"}
+{"t":"node","id":"ntj5ileor","parentId":"nthmlxsek","children":[],"text":"是持续提升实验室创新策源能力的核心支撑，是深度构建产学研协同创新生态的务实举措，是充分释放科技人才队伍创新活力的制度保障。"}
+{"t":"node","id":"ntk52ivjs","parentId":"nthmlxsek","children":[],"text":"是推动数字技术与实体经济融合的强大动能，是提升智能产业迭代升级质效的关键抓手，是稳步增强数字经济核心竞争力的战略支撑。"}
+{"t":"node","id":"ntl2xup66","parentId":"nthmlxsek","children":[],"text":"是争夺全球科技话语权的战略抉择，是掌握未来产业规则制定权的必由之路，是支撑创新型国家建设的坚实根基"}
+{"t":"node","id":"ntm5h90ko","parentId":"nthmlxsek","children":[],"text":"是突破\"卡脖子\"技术、掌握战略主动的核心抓手，是培育新质生产力、积蓄发展动能的关键支撑，是抢占未来产业制高点、提升国家竞争力的根本保障。"}
+{"t":"node","id":"ntnj6drvd","parentId":"nt8flrqdh","children":["ntojdajfk","ntp3si2q3","ntq64x7eg","ntro5yxk1","nts5winkn","ntt1s0opp"],"text":"乡村振兴"}
+{"t":"node","id":"ntojdajfk","parentId":"ntnj6drvd","children":[],"text":"关系到社会主义新农村的建设成效，关系到农业农村的现代化进程，关系到巩固脱贫攻坚成果同乡村振兴的有效衔接。"}
+{"t":"node","id":"ntp3si2q3","parentId":"ntnj6drvd","children":[],"text":"是破解\"三农\"发展瓶颈的根本之策，是提升乡村基层治理效能的战略抓手，是巩固国家安全根基的重要支撑。"}
+{"t":"node","id":"ntq64x7eg","parentId":"ntnj6drvd","children":[],"text":"是推动巩固拓展脱贫攻坚成果同乡村振兴有效衔接的关键抓手，是缩小城乡发展差距的关键一招，是加快建设农业强国的必由之路。"}
+{"t":"node","id":"ntro5yxk1","parentId":"ntnj6drvd","children":[],"text":"是培育乡村发展新动能的战略选择，是打造宜居宜业和美乡村的核心抓手，是实现中华民族伟大复兴的基础工程。"}
+{"t":"node","id":"nts5winkn","parentId":"ntnj6drvd","children":[],"text":"关系到农村集体经济的发展壮大，关系到城乡融合发展的均衡协调推进，关系到全体人民共同富裕的实现进程。"}
+{"t":"node","id":"ntt1s0opp","parentId":"ntnj6drvd","children":[],"text":"","image":{"asset":"54ec3244df27397758b9f5858cc45567111f960764bac2416c1c8ba670cee8c1.png","w":200,"h":97}}
+{"t":"node","id":"ntus19qyh","parentId":"nt8flrqdh","children":["ntvqbh4jw","ntw78in21","ntx9yh3yh","nty5fvii4","ntzmhovee","nu0x2yc5t","nu1pu3lvj","nu2by3ec3","nu3xgvq9t"],"text":"基层治理、民生"}
+{"t":"node","id":"ntvqbh4jw","parentId":"ntus19qyh","children":[],"text":"事关人民群众的根本利益、事关政府治理能力和治理水平的提升、事关社会主义现代化建设事业的成败。"}
+{"t":"node","id":"ntw78in21","parentId":"ntus19qyh","children":[],"text":"是增进民生幸福感的长远之策，是破解基层治理难题的有效举措，是凝聚社会共建合力的重要纽带"}
+{"t":"node","id":"ntx9yh3yh","parentId":"ntus19qyh","children":[],"text":"既是改善民生福祉的核心要义，也是提升群众生活质量的关键之举，还是彰显社会公平正义的根本遵循。"}
+{"t":"node","id":"nty5fvii4","parentId":"ntus19qyh","children":[],"text":"是增进民生福祉的核心抓手，是凝聚民心民力的关键纽带，是夯实执政根基的重要工程。"}
+{"t":"node","id":"ntzmhovee","parentId":"ntus19qyh","children":[],"text":"事关民生政策的落地成效，事关民生服务的提质增效，事关民生改革的纵深推进。"}
+{"t":"node","id":"nu0x2yc5t","parentId":"ntus19qyh","children":[],"text":"","image":{"asset":"73bd89b1fc8a9209dfcce7210698dfd1a219f0d7c6b87818f4c1841a039ee950.png","w":200,"h":99}}
+{"t":"node","id":"nu1pu3lvj","parentId":"ntus19qyh","children":[],"text":"","image":{"asset":"6402bb9b3910c93f47cbc4da4baecb67242f745ca807f9e81ef16dc64bce4fad.png","w":200,"h":90}}
+{"t":"node","id":"nu2by3ec3","parentId":"ntus19qyh","children":[],"text":"","image":{"asset":"a36d1946182247f4ea036b547ab4ade3aa2615e5abe9b44448f28f594dfd5045.png","w":200,"h":99}}
+{"t":"node","id":"nu3xgvq9t","parentId":"ntus19qyh","children":[],"text":"","image":{"asset":"b0a67c51db4ae7e2731fbbe7b71bdc3cfc3b837202480ed89aef2db728a6acb6.png","w":200,"h":98}}
+{"t":"node","id":"nu4067rte","parentId":"nt8flrqdh","children":["nu5w0ztee","nu6g88fbt","nu7mic83x","nu8he5ftx","nu9e5k7hs","nua2n54a6"],"text":"生态环境"}
+{"t":"node","id":"nu5w0ztee","parentId":"nu4067rte","children":[],"text":"是推动从\"既要金山银山，也要绿水青山\"到\"绿水青山就是金山银山\"观念转变的关键之举，是转变经济发展方式的现实路径，是实现可持续发展实践的坚实保障。"}
+{"t":"node","id":"nu6g88fbt","parentId":"nu4067rte","children":[],"text":"事关践行生态优先的发展导向，事关落实绿色低碳的转型路径，事关实现生态惠民的价值追求。"}
+{"t":"node","id":"nu7mic83x","parentId":"nu4067rte","children":[],"text":"是打通\"绿水青山\"向\"金山银山\"转化路径的核心抓手，是激活生态产品价值实现机制的内生动力，是构建生态与经济协同发展格局的重要支撑。"}
+{"t":"node","id":"nu8he5ftx","parentId":"nu4067rte","children":[],"text":"事关践行\"山水林田湖草沙是生命共同体\"的系统理念、事关推进生态保护修复的实践成效，事关实现生态系统良性循环的长远目标。"}
+{"t":"node","id":"nu9e5k7hs","parentId":"nu4067rte","children":[],"text":"是坚守生态保护红线的底线要求，是筑牢环境质量安全的坚固防线，是夯实民族永续发展的生态根基。"}
+{"t":"node","id":"nua2n54a6","parentId":"nu4067rte","children":[],"text":"","image":{"asset":"7343d5f907c676a50dc5334c906cbfaec3300d3808193f8b3b98dc023fae5e9b.png","w":200,"h":86}}
+{"t":"node","id":"nubnzp5hm","parentId":"nt8flrqdh","children":["nuc7c0wyc","nudvxdw4r","nueh5y4pm","nufxgdhjh","nugmaxv78","nuh1ap6ht","nuithj3dp"],"text":"文化"}
+{"t":"node","id":"nuc7c0wyc","parentId":"nubnzp5hm","children":[],"text":"文化可以领引时代风尚、刻写民族希望、诏示国家未来。"}
+{"t":"node","id":"nudvxdw4r","parentId":"nubnzp5hm","children":[],"text":"文化是时代前进的号角、文化能代表一个时代的风貌、文化能领引一个时代的风气。"}
+{"t":"node","id":"nueh5y4pm","parentId":"nubnzp5hm","children":[],"text":"文化是一个国家一个民族的灵魂、是华夏民族积淀数千年的瑰宝、是中华民族最基本的基因。"}
+{"t":"node","id":"nufxgdhjh","parentId":"nubnzp5hm","children":[],"text":"文化塑造民族精神品格，凝聚时代奋进力量，托举国家复兴梦想。"}
+{"t":"node","id":"nugmaxv78","parentId":"nubnzp5hm","children":[],"text":"文化是文明传承的基因密码，是时代凝聚的核心纽带，是发展赋能的不竭源泉。"}
+{"t":"node","id":"nuh1ap6ht","parentId":"nubnzp5hm","children":[],"text":"","image":{"asset":"1ee8b237682a030a60bbdc5a1d30229739c4b47f93d7100c438a2bfa9db61a4b.png","w":200,"h":85}}
+{"t":"node","id":"nuithj3dp","parentId":"nubnzp5hm","children":[],"text":"","image":{"asset":"69469a2f39270e49cba2ea9eea2eed1657768da59beb46c1761ccc25a4f75950.png","w":200,"h":61}}
+{"t":"node","id":"nujsl4kb0","parentId":"nt8flrqdh","children":["nukfg0mkx","nulkscj2i","numksnla1","nun7r37pj","nuoqcqil7","nupdualwa","nuqlk982g"],"text":"行政执法"}
+{"t":"node","id":"nukfg0mkx","parentId":"nujsl4kb0","children":[],"text":"是涵养政治文明的客观要求，是推动经济繁荣的必要支撑，是维护社会和谐的重要保障，是建设社会主义现代化强国的核心内容。"}
+{"t":"node","id":"nulkscj2i","parentId":"nujsl4kb0","children":[],"text":"是推进国家治理现代化的重要保障，是适应经济发展新常态的现实需要，是守护人民幸福安康的内在要求。"}
+{"t":"node","id":"numksnla1","parentId":"nujsl4kb0","children":[],"text":"全面依法治国是国家治理领域一场广泛而深刻的革命，关乎党的执政兴国，关乎人民的幸福安康，关系党和国家的长治久安。"}
+{"t":"node","id":"nun7r37pj","parentId":"nujsl4kb0","children":[],"text":"是弘扬社会主义法治精神的实践载体，是厚植全社会法治信仰的关键路径，是凝聚法治中国建设磅礴力量的坚实支撑。"}
+{"t":"node","id":"nuoqcqil7","parentId":"nujsl4kb0","children":[],"text":"全面推进依法治国、建设社会主义法治国家，是社会发展的必然趋势，是社会主义社会的本质要求，是汲取历史经验教训后的科学抉择，是新时代培育和践行社会主义核心价值观的重要保障，也是中国共产党带领全国各族人民建设富强民主文明和谐美丽的社会主义现代化强国，实现中华民族伟大复兴中国梦的题中应有之义。"}
+{"t":"node","id":"nupdualwa","parentId":"nujsl4kb0","children":[],"text":"","image":{"asset":"824828c8e39348d13b5764f78f3631c0e9b043cca50ed81b24b371668e44c0e6.png","w":200,"h":84}}
+{"t":"node","id":"nuqlk982g","parentId":"nujsl4kb0","children":[],"text":"","image":{"asset":"3adb385e2572f916d4769debcfaeadb237fb2a944c96c0b75fe7aec04bf9efb7.png","w":200,"h":99}}
+{"t":"node","id":"nurb92boe","parentId":"nsxj8p545","children":["nus55qu75"],"text":"过渡句（名言警句）"}
+{"t":"node","id":"nus55qu75","parentId":"nurb92boe","children":["nut2f82cd","nuuvrgrf1","nuvehwbav","nuw9cai7y","nuxjajf0h","nuy1zwicv","nuzo7pu6z","nv0drehzw","nv1uiw743","nv250bcpf","nv331ecyi"],"text":"成功类"}
+{"t":"node","id":"nut2f82cd","parentId":"nus55qu75","children":[],"text":"冰心说过；成功的花，人们只惊羡她现时的明艳！然而当初她的芽儿，浸透了奋斗的泪泉，酒遍了牺牲的血雨。"}
+{"t":"node","id":"nuuvrgrf1","parentId":"nus55qu75","children":[],"text":"物转星移几度秋，雄心壮志两峥嵘。"}
+{"t":"node","id":"nuvehwbav","parentId":"nus55qu75","children":[],"text":"风雨多经志弥坚，关山初度路尤长。"}
+{"t":"node","id":"nuw9cai7y","parentId":"nus55qu75","children":[],"text":"历尽天华成此景，人间万事出艰辛。"}
+{"t":"node","id":"nuxjajf0h","parentId":"nus55qu75","children":[],"text":"扬帆起航正当时，砥砺奋进谱华章。"}
+{"t":"node","id":"nuy1zwicv","parentId":"nus55qu75","children":[],"text":"潮平两岸阔，风正一帆悬。"}
+{"t":"node","id":"nuzo7pu6z","parentId":"nus55qu75","children":[],"text":"沉舟侧畔千帆过，病树前头万木春。"}
+{"t":"node","id":"nv0drehzw","parentId":"nus55qu75","children":[],"text":"天行健，君子以自强不息。"}
+{"t":"node","id":"nv1uiw743","parentId":"nus55qu75","children":[],"text":"路漫漫其修远兮，吾将上下而求索。"}
+{"t":"node","id":"nv250bcpf","parentId":"nus55qu75","children":[],"text":"长风破浪会有时，直挂云帆济沧海。"}
+{"t":"node","id":"nv331ecyi","parentId":"nus55qu75","children":[],"text":"路虽远，行则将至；事难成，做则必成。"}
+{"t":"node","id":"nv4hmbhp6","parentId":"nsxj8p545","children":["nv5pi9zu0","nv62tc6hl"],"text":"总论点（标题）"}
+{"t":"node","id":"nv5pi9zu0","parentId":"nv4hmbhp6","children":[],"text":"唯有以务实举措推动万物奔流畅通，方能激活经济发展内生动力，谱写经济繁荣、普惠万民的时代华章，为高质量发展注入不竭动力。"}
+{"t":"node","id":"nv62tc6hl","parentId":"nv4hmbhp6","children":[],"text":"当前，经济快速发底。社会急剧转型，解决好各类民生问题具有强烈的现实性和紧迫性。"}
+{"t":"node","id":"nv7hohfxy","parentId":"nsu2mbgnw","children":[],"text":"（名言警句）韩非子有言“奉法者强则国强，奉法者弱则国弱。\n（影响）行政执法工作面广量大，同基层和百姓联系最紧密，事关人民群众的根本利益，事关党和政府治理能力和治理水平的提升，事关社会主义法治强国的建设。\n（问题）近年来，各地区、各部门加快推进法治政府建设，行政执法能力和水平有了较大提高，但行政执法不规范不人性不透明等问题仍时有发生。\n（过渡句）古人云“图垂成之功者，如挽上滩之舟，莫少停一樟”，\n（标题）进入新时代， 我们需要以“力”“理”“利”护航提升执法水平，不断加强法治政府建设。"}
+{"t":"node","id":"nv8nexzb6","parentId":"nr2huu3u4","children":["nv985g8rb"],"text":"分论点论证"}
+{"t":"node","id":"nv985g8rb","parentId":"nv8nexzb6","children":["nva4kvnsn","nvtw6mlwf","nwavscibz","nwb856fje","nwek5zspi"],"text":"结构"}
+{"t":"node","id":"nva4kvnsn","parentId":"nv985g8rb","children":["nvbzsc5fi","nvh9uodiw","nvjd4upo6","nvns8siw5","nvoqx3cyq","nvp6sxvhp","nvqg7jiej","nvrxfvgmb","nvsbtl5df"],"text":"分论点润色"}
+{"t":"node","id":"nvbzsc5fi","parentId":"nva4kvnsn","children":["nvcn3ojxx"],"text":"总论点+对策"}
+{"t":"node","id":"nvcn3ojxx","parentId":"nvbzsc5fi","children":["nvdlspa7u"],"text":"推动农业高质量发展，需要在质量兴农上动真格\n推动农业高质量发展，需要在绿色兴农上下功夫\n推动农业高质量发展，需要在品牌兴农上做文章"}
+{"t":"node","id":"nvdlspa7u","parentId":"nvcn3ojxx","children":["nveb1l457"],"text":"谋突破\n求实效\n见真章"}
+{"t":"node","id":"nveb1l457","parentId":"nvdlspa7u","children":["nvfu81b25","nvgnoyftd"],"text":"着眼\n考量\n说话"}
+{"t":"node","id":"nvfu81b25","parentId":"nveb1l457","children":[],"text":"","image":{"asset":"9b51288104ccc5779d2af4f0282963cfac269de54cb61c1077f88cf0b6a2665f.png","w":200,"h":125}}
+{"t":"node","id":"nvgnoyftd","parentId":"nveb1l457","children":[],"text":"","image":{"asset":"7db70610dbfee542f441932a0a66d3c2c460df8853ee5a833ddc83fa5afada00.png","w":200,"h":161}}
+{"t":"node","id":"nvh9uodiw","parentId":"nva4kvnsn","children":["nvixyo68p"],"text":"总论点+影响"}
+{"t":"node","id":"nvixyo68p","parentId":"nvh9uodiw","children":[],"text":"","image":{"asset":"b2cdbf47e989f18f38afbe048c0fb3a684de27a4dae6099b78d1a8f1649575a9.png","w":200,"h":156}}
+{"t":"node","id":"nvjd4upo6","parentId":"nva4kvnsn","children":["nvk6w4g8t","nvl86yg8u"],"text":"总论点+对策+影响"}
+{"t":"node","id":"nvk6w4g8t","parentId":"nvjd4upo6","children":[],"text":"做优做强制造业家底，需推动科技自强，打造创新高地\n做优做强制造业家底，需坚持筑巢引凤，打造人才宝地\n做优做强制造业家底，需优化营商环境，打造政策福地"}
+{"t":"node","id":"nvl86yg8u","parentId":"nvjd4upo6","children":["nvmuw3eq6"],"text":"分论点是实现XXX登山之索\n开山之镐\n寻径之图"}
+{"t":"node","id":"nvmuw3eq6","parentId":"nvl86yg8u","children":[],"text":"","image":{"asset":"ac65583c20080959393750f5e3db216ec7686318f1a3b29af023c172f583b219.png","w":200,"h":97}}
+{"t":"node","id":"nvns8siw5","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"524cd690918ecc9bff46492b3644b27f0ad4733ee5326fd5ea4b0bc2d644c001.png","w":200,"h":92}}
+{"t":"node","id":"nvoqx3cyq","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"839b7224f160896890c80f841911910f32e26232bfcf16d152930247ee812017.png","w":200,"h":97}}
+{"t":"node","id":"nvp6sxvhp","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"5ab3a3ea59afe0a3f8b5a88c5c3860f14effefc3311e10dbe859a0160c7dcaee.png","w":200,"h":104}}
+{"t":"node","id":"nvqg7jiej","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"09b173ec813077bd5cd390c1f9385b77cfb514304363da21a801c91981716448.png","w":200,"h":81}}
+{"t":"node","id":"nvrxfvgmb","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"119a66eedf15a56d6938b46f6d2aef1bdd04acdaf1335f446bc636590b94c38c.png","w":200,"h":80}}
+{"t":"node","id":"nvsbtl5df","parentId":"nva4kvnsn","children":[],"text":"","image":{"asset":"b08def9d29513612a1a11d2a044303fca49ce7b478b26a5a7b2c4dc64a4268f5.png","w":200,"h":82}}
+{"t":"node","id":"nvtw6mlwf","parentId":"nv985g8rb","children":["nvuzpwei0","nw1j70qjg","nw9p68pf4"],"text":"论证方式"}
+{"t":"node","id":"nvuzpwei0","parentId":"nvtw6mlwf","children":["nvv0awgcp","nvwa980uu","nvxqp1do5","nvye8vfsk","nvzw59cno","nw07scddx"],"text":"要素论证\n改写材料"}
+{"t":"node","id":"nvv0awgcp","parentId":"nvuzpwei0","children":[],"text":"背景"}
+{"t":"node","id":"nvwa980uu","parentId":"nvuzpwei0","children":[],"text":"问题"}
+{"t":"node","id":"nvxqp1do5","parentId":"nvuzpwei0","children":[],"text":"影响"}
+{"t":"node","id":"nvye8vfsk","parentId":"nvuzpwei0","children":[],"text":"对策"}
+{"t":"node","id":"nvzw59cno","parentId":"nvuzpwei0","children":[],"text":"以文惠民，点亮百姓新生活\n影响：以文惠民，既是推动经济社会又好又快发展的重要任务，也是改善民生，实现全面、协调、可持续发展的必然选择，更是实现高质量发展的必由之路。\n问题：然而，我国近些年高度重视农村基层文化工作，成绩有目共睹，但后续经营维护却相对薄弱、文化"}
+{"t":"node","id":"nw07scddx","parentId":"nvuzpwei0","children":[],"text":"（分论点）进一步优化营商环境，应拓宽政企沟通渠道。 \n（名言警句）“知屋漏者在宇下，知政失者在草野”。\n（对策影响）对于本省营商环境存在的问题，星营企业最有痛感，也最有发言权。要想营造更好的营商环境各级政府应进一步石宽企沟通渠道，积极帮办面对面协商座谈会，直接与企业家互动反测所最询题、意见和建议，积极回犀诉求和关切，并子实际提们精准的政策支持，促进民营企业更好发展。"}
+{"t":"node","id":"nw1j70qjg","parentId":"nvtw6mlwf","children":["nw2744j7f","nw308fbdd","nw4971gen","nw5qpzenn","nw610usym","nw7shfut6","nw8wspm24"],"text":"实例论证"}
+{"t":"node","id":"nw2744j7f","parentId":"nw1j70qjg","children":[],"text":"1. 屠呦呦｜科研坚守、造福民生事迹：数十年深耕中医药研究，翻阅大量古籍，反复实验，历经上百次失败，成功提取青蒿素，挽救全球数百万疟疾患者，斩获诺贝尔生理学或医学奖。"}
+{"t":"node","id":"nw308fbdd","parentId":"nw1j70qjg","children":[],"text":"2. 黄旭华｜隐姓埋名、大国重器事迹：中国核潜艇之父。为研制核潜艇，隐姓埋名三十载，告别家人，在艰苦条件下攻坚克难，成功造出我国第一艘核潜艇，筑牢国家海防屏障。"}
+{"t":"node","id":"nw4971gen","parentId":"nw1j70qjg","children":[],"text":"1. 黄文秀｜青年扎根乡村、乡村振兴事迹：北师大硕士毕业，放弃大城市优越机会，回到家乡百色驻村帮扶。奔走田间地头，入户走访，带领群众发展产业，把青春生命奉献给脱贫事业。"}
+{"t":"node","id":"nw5qpzenn","parentId":"nw1j70qjg","children":[],"text":"2. 李保国｜太行山上新愚公事迹：35年扎根太行山，把课堂搬进山林，手把手教农民果树种植技术，带领荒山变绿洲，帮助无数山区百姓脱贫增收。"}
+{"t":"node","id":"nw610usym","parentId":"nw1j70qjg","children":[],"text":"1. 樊锦诗｜敦煌女儿，守护文脉\n事迹：半生扎根大漠敦煌，克服艰苦环境，一辈子守护莫高窟，推动数字化敦煌，让千年壁画跨越时光，代代相传。"}
+{"t":"node","id":"nw7shfut6","parentId":"nw1j70qjg","children":[],"text":"1. 江梦南｜身残志坚、自强不息\n事迹：半岁失聪，依靠读唇语艰难求学，凭借超乎常人的毅力一路考上清华博士，立志投身生命科学，帮助更多听障人群。"}
+{"t":"node","id":"nw8wspm24","parentId":"nw1j70qjg","children":[],"text":"1. 徐立平｜火药雕刻师\n事迹：为火箭固体发动机火药进行微整形，工作极度危险，常年与火药为伴，数十年如一日精准操作，以极致匠心保障航天发射安全。"}
+{"t":"node","id":"nw9p68pf4","parentId":"nvtw6mlwf","children":[],"text":"名言警句论证"}
+{"t":"node","id":"nwavscibz","parentId":"nv985g8rb","children":[],"text":"回扣分论点"}
+{"t":"node","id":"nwb856fje","parentId":"nv985g8rb","children":["nwcljulc0"],"text":"","image":{"asset":"76099bfdd576601a64f2174a6cae17a0b890434ee823ce03c0bcb5ee075fe74d.png","w":200,"h":66}}
+{"t":"node","id":"nwcljulc0","parentId":"nwb856fje","children":["nwdn02drn"],"text":"","image":{"asset":"ba1cbcf2c3b47bc804bea8180cdbd1c21ba33da59b7d01134b5af8da1420a28e.png","w":200,"h":110}}
+{"t":"node","id":"nwdn02drn","parentId":"nwcljulc0","children":[],"text":"","image":{"asset":"69de69f4cb43f9764e768d35a64ed06f95deaee86c30b99dad7c08b07847cc67.png","w":200,"h":112}}
+{"t":"node","id":"nwek5zspi","parentId":"nv985g8rb","children":["nwfg88ywn"],"text":"","image":{"asset":"a1715b9719554b8d9d8fc71cdb1e33ee34c2bb495b13b2f24abd8407c9425945.png","w":200,"h":117}}
+{"t":"node","id":"nwfg88ywn","parentId":"nwek5zspi","children":[],"text":"","image":{"asset":"72b72db622c66156215b9985eba65ccb9f606ad42d9171188cf21f293d8e64f1.png","w":200,"h":115}}
