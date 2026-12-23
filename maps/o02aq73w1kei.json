@@ -1,0 +1,61 @@
+{"t":"map","v":3,"meta":{"id":"o02aq73w1kei","title":"资料分析","createdAt":1797990604766,"updatedAt":1797990604766,"nodeCount":60,"tags":[]},"root":"n0tvgclx","layout":"right","edge":"curve","themeId":"mint","bg":"dots"}
+{"t":"node","id":"n0tvgclx","parentId":null,"children":["n1e0qi7n","n13j4sie9","n1nih7ek0"],"text":"资料分析"}
+{"t":"node","id":"n106w358y","parentId":"nwgmtzp5","children":[],"text":"商"}
+{"t":"node","id":"n11dp0zd8","parentId":"n1e0qi7n","children":[],"text":"平均增长率"}
+{"t":"node","id":"n12r438v7","parentId":"n1e0qi7n","children":[],"text":"速算技巧"}
+{"t":"node","id":"n13j4sie9","parentId":"n0tvgclx","children":["n14q6tqd3","n16ouo3d0","n1gqee7g2"],"text":"ABRX","side":"right"}
+{"t":"node","id":"n14q6tqd3","parentId":"n13j4sie9","children":["n15e9mvvw"],"text":"415分数法"}
+{"t":"node","id":"n15e9mvvw","parentId":"n14q6tqd3","children":[],"text":"","image":{"asset":"80fc530f104e7700acd70e4e2775b52d73bea1a043fbac5fb1546c1901fca9a4.png","w":200,"h":137}}
+{"t":"node","id":"n16ouo3d0","parentId":"n13j4sie9","children":["n175cidr0","n1dnuie8e"],"text":"R"}
+{"t":"node","id":"n175cidr0","parentId":"n16ouo3d0","children":["n18wspibt","n1a7fvdxi"],"text":"间隔增长率"}
+{"t":"node","id":"n18wspibt","parentId":"n175cidr0","children":["n19zosq66"],"text":"","image":{"asset":"ec96e54e1c548dde89b2742aaeb48644df21e5d8af7d9d682f64d79cf41f1f33.png","w":200,"h":111}}
+{"t":"node","id":"n19zosq66","parentId":"n18wspibt","children":[],"text":"","image":{"asset":"a32cc94fd70693b6767c28e5b2d156996c5717554dfd8570dc0e808320413e65.png","w":200,"h":115}}
+{"t":"node","id":"n1a7fvdxi","parentId":"n175cidr0","children":["n1b9l1dj8"],"text":"逆运用"}
+{"t":"node","id":"n1b9l1dj8","parentId":"n1a7fvdxi","children":["n1cbrbn6p"],"text":"","image":{"asset":"ff248c9e5ec0495849ddde92909d5e63e8314c795e253307d68cc95d9259d687.png","w":200,"h":125}}
+{"t":"node","id":"n1cbrbn6p","parentId":"n1b9l1dj8","children":[],"text":"","image":{"asset":"46ef99328967011d736791fa0484b50aac0972a724977e6f65be2f3e072f139b.png","w":200,"h":131}}
+{"t":"node","id":"n1dnuie8e","parentId":"n16ouo3d0","children":["n1eu4oglu","n1fpo2218"],"text":"比值增长率\n乘积增长率\n（找不到量，想表达式）"}
+{"t":"node","id":"n1e0qi7n","parentId":"n0tvgclx","children":["n2qyp4xn","n86h55gq","nf87hg7p","nl7knf6i","novub208","nsnmqnvz","n11dp0zd8","n12r438v7"],"text":"资料分析","side":"right"}
+{"t":"node","id":"n1eu4oglu","parentId":"n1dnuie8e","children":[],"text":"","image":{"asset":"b9f5a05c2f941d91f8f318f7ed7dd443fe4de26957e831a8e13a152bb4b56446.png","w":200,"h":110}}
+{"t":"node","id":"n1fpo2218","parentId":"n1dnuie8e","children":[],"text":"","image":{"asset":"316f05098deaf07130448b4e0189941d37c7b216182ba3290a2851513351e497.png","w":200,"h":111}}
+{"t":"node","id":"n1gqee7g2","parentId":"n13j4sie9","children":["n1hc4sl7l","n1i58fqrz","n1khj3ou1"],"text":"比重"}
+{"t":"node","id":"n1hc4sl7l","parentId":"n1gqee7g2","children":[],"text":"基期比重\n现期比重"}
+{"t":"node","id":"n1i58fqrz","parentId":"n1gqee7g2","children":["n1jk03jc5"],"text":"隔级比重"}
+{"t":"node","id":"n1jk03jc5","parentId":"n1i58fqrz","children":[],"text":"","image":{"asset":"5e1fd8f5fd64902af7cce161b8f49714c392825d17612cd3bfb775c9976186bb.png","w":200,"h":86}}
+{"t":"node","id":"n1khj3ou1","parentId":"n1gqee7g2","children":["n1lq1a7w6"],"text":"比重趋势"}
+{"t":"node","id":"n1lq1a7w6","parentId":"n1khj3ou1","children":["n1maoj0v2"],"text":"","image":{"asset":"88a1b730468ad4b885a2cba4f8a070c06e08bbbab5cb08530612c7d6f47a9be2.png","w":200,"h":116}}
+{"t":"node","id":"n1maoj0v2","parentId":"n1lq1a7w6","children":[],"text":"","image":{"asset":"ee4f63de7977efd975150b307ad28844a229e329d0d975cff341346169d7b1e5.png","w":200,"h":114}}
+{"t":"node","id":"n1nih7ek0","parentId":"n0tvgclx","children":[],"text":"速算技巧","side":"right"}
+{"t":"node","id":"n2qyp4xn","parentId":"n1e0qi7n","children":["n3gb6m30","n4js8nxk","n6gddgkw"],"text":"基期量、现期量"}
+{"t":"node","id":"n3gb6m30","parentId":"n2qyp4xn","children":[],"text":"r小于%6 化除为乘 平方差"}
+{"t":"node","id":"n4js8nxk","parentId":"n2qyp4xn","children":["n54b1v1l"],"text":"r大于6% 直接除"}
+{"t":"node","id":"n54b1v1l","parentId":"n4js8nxk","children":[],"text":"看选项，乘法估算"}
+{"t":"node","id":"n6gddgkw","parentId":"n2qyp4xn","children":["n7001ytk"],"text":"间隔基期量"}
+{"t":"node","id":"n7001ytk","parentId":"n6gddgkw","children":[],"text":"（1+r1）(1+r2)"}
+{"t":"node","id":"n86h55gq","parentId":"n1e0qi7n","children":["n9egku4k","na6a423t","nbvgvccq","ndilmon0"],"text":"增长率"}
+{"t":"node","id":"n9egku4k","parentId":"n86h55gq","children":[],"text":"2019 A 2020 B"}
+{"t":"node","id":"na6a423t","parentId":"n86h55gq","children":[],"text":"2020 的增长率r=(B-A)/A"}
+{"t":"node","id":"nbvgvccq","parentId":"n86h55gq","children":["nchyhucb"],"text":"同比 2020.6与2019.6"}
+{"t":"node","id":"nchyhucb","parentId":"nbvgvccq","children":[],"text":"去年同期"}
+{"t":"node","id":"ndilmon0","parentId":"n86h55gq","children":["nea7t8e7"],"text":"环比 2021.9与2019.8"}
+{"t":"node","id":"nea7t8e7","parentId":"ndilmon0","children":[],"text":"同年相邻上期"}
+{"t":"node","id":"nf87hg7p","parentId":"n1e0qi7n","children":["ng4id73h","nh9b4jc9","niq9cx50"],"text":"增长量"}
+{"t":"node","id":"ng4id73h","parentId":"nf87hg7p","children":[],"text":"基期量A 增长率 增长量A*r"}
+{"t":"node","id":"nh9b4jc9","parentId":"nf87hg7p","children":[],"text":"现期量B (B/(1+r))=A"}
+{"t":"node","id":"niq9cx50","parentId":"nf87hg7p","children":["njxxxejn","nkvtjptj"],"text":"增长量的比较"}
+{"t":"node","id":"njxxxejn","parentId":"niq9cx50","children":[],"text":"糖水加糖有点甜"}
+{"t":"node","id":"nkvtjptj","parentId":"niq9cx50","children":[],"text":"比较倍数"}
+{"t":"node","id":"nl7knf6i","parentId":"n1e0qi7n","children":["nmwk25pq","nnmj9ku4"],"text":"现期比重、基期比重"}
+{"t":"node","id":"nmwk25pq","parentId":"nl7knf6i","children":[],"text":"整体*比重=部分"}
+{"t":"node","id":"nnmj9ku4","parentId":"nl7knf6i","children":[],"text":"收入*利润率=利润"}
+{"t":"node","id":"novub208","parentId":"n1e0qi7n","children":["npmwx5hh","nr585teu"],"text":"两期比重"}
+{"t":"node","id":"npmwx5hh","parentId":"novub208","children":["nq69fati"],"text":"比较"}
+{"t":"node","id":"nq69fati","parentId":"npmwx5hh","children":[],"text":"增长率大比重大"}
+{"t":"node","id":"nr585teu","parentId":"novub208","children":[],"text":"差值"}
+{"t":"node","id":"nsnmqnvz","parentId":"n1e0qi7n","children":["ntom3zak","nwgmtzp5"],"text":"混合增长率"}
+{"t":"node","id":"ntom3zak","parentId":"nsnmqnvz","children":["nugyb6sm","nv3fhb7g"],"text":"和增长率介于两者之间\n比例、浓度、平均分"}
+{"t":"node","id":"nugyb6sm","parentId":"ntom3zak","children":[],"text":"若两者基期量相同，则和增长率为二者平均数"}
+{"t":"node","id":"nv3fhb7g","parentId":"ntom3zak","children":[],"text":"混合增长率偏向基期量大的"}
+{"t":"node","id":"nwgmtzp5","parentId":"nsnmqnvz","children":["nx06ep8l","nygxpf19","nz83msxn","n106w358y"],"text":"应用"}
+{"t":"node","id":"nx06ep8l","parentId":"nwgmtzp5","children":[],"text":"和"}
+{"t":"node","id":"nygxpf19","parentId":"nwgmtzp5","children":[],"text":"差"}
+{"t":"node","id":"nz83msxn","parentId":"nwgmtzp5","children":[],"text":"积"}
