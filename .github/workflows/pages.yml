@@ -46,6 +46,23 @@ jobs:
             echo "SITE_URL=https://${GITHUB_REPOSITORY_OWNER}.github.io/${name}" >> "$GITHUB_ENV"
           fi
       - run: pnpm build:web
+      - name: Redirect the home page to the app
+        run: |
+          cat > dist/index.html <<'EOF'
+          <!doctype html>
+          <html lang="zh-CN">
+            <head>
+              <meta charset="UTF-8" />
+              <meta http-equiv="refresh" content="0; url=./app/" />
+              <meta name="viewport" content="width=device-width, initial-scale=1" />
+              <title>Mindroot</title>
+            </head>
+            <body>
+              <script>location.replace('./app/')</script>
+              <p><a href="./app/">打开思维导图</a></p>
+            </body>
+          </html>
+          EOF
       - name: Setup Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
         with:
