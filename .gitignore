@@ -13,4 +13,13 @@ tests/e2e/__shots__/
 *.mm
 *.opml
 *.xmind
+# JSON exports are user data, but project config and manifests must stay tracked.
 *.json
+!package.json
+!tsconfig.json
+!src-tauri/tauri.conf.json
+!src-tauri/capabilities/*.json
+!src-tauri/tests/fixtures/**/*.json
+!plugins/index.json
+!examples/plugins/*/manifest.json
+!server/relay/package.json

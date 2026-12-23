@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "example.word-count",
+      "name": "字数统计",
+      "version": "1.0.0",
+      "description": "显示当前打开的导图有多少字和节点，是一个简单的 Mindroot 插件示例。",
+      "author": "Mindroot",
+      "permissions": [],
+      "url": "https://raw.githubusercontent.com/falhad/mindroot/main/plugins/dist/example.word-count-1.0.0.zip",
+      "sha256": "bdf7a3fee15cc71953ddead2a58f4a2fa6a3a9ea0a5b28547ec73fe901a040a1"
+    }
+  ]
+}

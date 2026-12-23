@@ -1,0 +1,16 @@
+{
+  "name": "mindroot-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Passes live-editing updates between people sharing a Mindroot map.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "lib0": "^0.2.99",
+    "ws": "^8.18.0",
+    "y-protocols": "^1.0.6",
+    "yjs": "^13.6.0"
+  }
+}
