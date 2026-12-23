@@ -268,6 +268,7 @@ export class CloudController {
   private async completeSignIn(res: { token: string | null; user: { id: string; email: string } }) {
     if (res.token) await this.ctx.secrets?.set(tokenKey(useCloud.getState().settings.serverUrl), res.token)
     await disableGitSync() // a vault uses one sync provider
+    await (await import('../github/controller')).disableGitHubSync()
     // The merge bases and the cursor belong to one account. Another account would find the wrong revisions, and the cursor
     // of the old one would skip changes of the new one (maps that never download). The same account again keeps them.
     if (useCloud.getState().settings.accountId !== res.user.id) await (this.opts.clearBase ?? clearSyncBase)()

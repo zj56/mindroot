@@ -6,6 +6,8 @@ name: Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - maps/**
   workflow_dispatch:
 
 permissions:

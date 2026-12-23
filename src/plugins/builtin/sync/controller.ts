@@ -79,8 +79,9 @@ export class SyncController {
     const br = branch.trim() || 'main'
     if (!isValidRemote(clean)) throw new Error('请输入类似 git@github.com:you/vault.git 或 https://github.com/you/vault.git 的 Git 地址')
     if (!/^[\w./-]+$/.test(br) || br.startsWith('-')) throw new Error('分支名称包含 Git 不允许的字符。')
-    // A vault uses one sync provider: cloud sync goes off (its account stays signed in).
+    // A vault uses one sync provider: cloud sync goes off (its account stays signed in), GitHub sync too.
     await (await import('../cloud/controller')).disableCloudSync()
+    await (await import('../github/controller')).disableGitHubSync()
     await this.invoke('git_ensure_repo', { branch: br })
     await connectRemote(await this.deps(), clean)
     await this.saveSettings({ remoteUrl: clean, branch: br, enabled: true })

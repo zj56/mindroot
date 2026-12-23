@@ -410,7 +410,7 @@ function WebNotice() {
     <div role="note" className="flex shrink-0 items-center gap-3 border-b border-line bg-hover px-4 py-2 text-[12.5px] text-muted">
       <div className="flex min-w-0 flex-1 flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-3">
         <p className="min-w-0 flex-1">
-          你的导图仅保存在此浏览器中。可在设置中开启本地 JSON 自动备份，或导出导图以保留备份。Git 同步和快速记录位于{' '}
+          你的导图保存在此浏览器中。可在设置中开启 GitHub 同步，把导图提交到自己的 GitHub 仓库并在设备间同步；也可开启本地 JSON 自动备份，或导出导图以保留备份。快速记录位于{' '}
           <button className="font-medium text-accent hover:underline" onClick={() => ui.setDownload(true)}>桌面端</button>。
         </p>
         <InstallHint />

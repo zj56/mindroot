@@ -23,3 +23,7 @@ tests/e2e/__shots__/
 !plugins/index.json
 !examples/plugins/*/manifest.json
 !server/relay/package.json
+# Maps synced to the repository by the web app's GitHub sync.
+!maps/**
+!maps/*.json
+!maps/assets/**
