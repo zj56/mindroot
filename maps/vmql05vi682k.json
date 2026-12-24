@@ -1,0 +1,148 @@
+{"t":"map","v":3,"meta":{"id":"vmql05vi682k","title":"言语理解","createdAt":1797990604191,"updatedAt":1797990604191,"nodeCount":147,"tags":[]},"root":"nip2kdo84","layout":"right","edge":"curve","themeId":"mint","bg":"dots"}
+{"t":"node","id":"nip2kdo84","parentId":null,"children":["niqpnhwls"],"text":"言语理解"}
+{"t":"node","id":"niqpnhwls","parentId":"nip2kdo84","children":["nirtncqxx"],"text":"言语理解","side":"right"}
+{"t":"node","id":"nirtncqxx","parentId":"niqpnhwls","children":["nisdcpq38","nit09vhw6","niuramxxa","nivvxe365","niw6ss7td","nix045ru9","niywaiz2w","niznydaso","nj0x200hi","nj16or6i6","nj2fwskpj","nj3pekujs","nj4aeau45","nj58r9g6j","nj6vethdb","nj73qraoo","nj85z1j4c","nj9dludpe","njaxg6m8u","njblrme1x","njcvfhywk","njdvdwsjs","njeen4u71","njffks3h8","njgofeedh","njhgjk2du","nji1wzl3h","njjg92b86","njkwhk0mx","njlt80mkp","njmpc29yd","njn5vownm","njoh4dxld","njpydjgtr","njq8rucqa","njrw3xxle","njsx9kh2k","njtrwxp1d","nju8lmvxf","njvhsngv5","njwsk55yl","njxvf88nx","njyl2jxqt","njzkbn7xy","nk0ls1ulg","nk1799rgv","nk2846v6m","nk36t5c3y","nk47evw9l","nk5puygv0","nk6oeqeul","nk7gs4fyr","nk8k8myh8","nk944xjak","nkap29c9y","nkb3p5l4y","nkcqlx0u9","nkdzpfrhc","nkf7tnxso","nkgb1c7b9","nkh1x0l9l","nki54q54g","nkjvs11el","nkkhc43an","nklcctkns","nkmggtag9","nknwg79y6","nkoxhcil7","nkpmabwp1","nkqbh07ff","nkr3l25qx","nks6ry8vd","nktyg12b8","nkuno8kbo","nkvbs3owb","nkw0gomkx","nkxfvcmlr","nky0fyht5","nkz8i1fh5","nl03qek2r","nl1t8mnva","nl2hs1ap9","nl3qwwhu5","nl4792vn0","nl5l1sokd","nl6gm2x8x","nl7xdgpef","nl8smlxlk","nl91jld72","nla05pwwu","nlbffjvkm","nlcdlxkv8","nldgpcp1c","nlelnvt9w","nlfwo9g8c","nlg10hs9g","nlh8ju1rc","nliez9mpc","nljlvcbyp","nlk19d1oc","nll66p1db","nlm3o6q7b","nlnhcmlpz","nlo85udcl","nlpetui3t","nlqxdtidz","nlrazt4l3","nlskg07h8","nltg0o1o2","nlutbles3","nlv1o3ss3","nlwpwzb2e","nlx6a9y1y","nlymxpidp","nlz59u3lm","nm0upl691","nm1eerj95","nm2e4vp9e","nm3wunaai","nm4ythvro","nm5y5o6gd","nm6o8f63t","nm7jn46xu","nm8gdcioy","nm9ggagga","nmaejbr2e","nmb6ysh4y","nmcwdq0ca","nmdlj2k45","nme1xg5fh","nmf9srqow","nmg6rts7q","nmhsq21he","nmipogczb","nmjeyjcp1","nmkrzco35","nmltczyy5","nmmicc654","nmnvdkbi2","nmouk1ano","nmpr8sowy","nmqmnzrbf","nmrneefer"],"text":"成语"}
+{"t":"node","id":"nisdcpq38","parentId":"nirtncqxx","children":[],"text":"不容置疑：不允许有什么怀疑，表示论证严密，无可怀疑。"}
+{"t":"node","id":"nit09vhw6","parentId":"nirtncqxx","children":[],"text":"顺理成章：指写文章或者做事情顺着条理就能做好。客观情况下发展的必然结果"}
+{"t":"node","id":"niuramxxa","parentId":"nirtncqxx","children":[],"text":"水到渠成：水流到的地方自然会形成一条渠。比喻条件成熟，事情自然会成功。"}
+{"t":"node","id":"nivvxe365","parentId":"nirtncqxx","children":[],"text":"理所应当：从道理上来说应当这样。（主管道理，常理，道德规范）"}
+{"t":"node","id":"niw6ss7td","parentId":"nirtncqxx","children":[],"text":"与日俱进：随着时间推移而不断进步。"}
+{"t":"node","id":"nix045ru9","parentId":"nirtncqxx","children":[],"text":"日新月异：每天都在更新，每月都有变化，形容发展迅速，不断出现新事物，新气象。"}
+{"t":"node","id":"niywaiz2w","parentId":"nirtncqxx","children":[],"text":"竿头日上：形容学业或者技艺进步迅速。"}
+{"t":"node","id":"niznydaso","parentId":"nirtncqxx","children":[],"text":"突飞猛进：强调进步的速度极快。"}
+{"t":"node","id":"nj0x200hi","parentId":"nirtncqxx","children":[],"text":"络绎不绝：形容人、马、车、船等等来来往往，连续不断。"}
+{"t":"node","id":"nj16or6i6","parentId":"nirtncqxx","children":[],"text":"源源不断：形容接连不断，连绵不绝。多形容物资、资源、信息、力量。"}
+{"t":"node","id":"nj2fwskpj","parentId":"nirtncqxx","children":[],"text":"纷至沓来：侧重人们因为某种原因纷纷到来。"}
+{"t":"node","id":"nj3pekujs","parentId":"nirtncqxx","children":[],"text":"客似云来：顾客像云一样聚集而来，用于商业场所，形容生意好。"}
+{"t":"node","id":"nj4aeau45","parentId":"nirtncqxx","children":[],"text":"延续和沿袭：生命在延续，香火在延续，精神延续了几千年。沿袭制度、体制、惯例、风格。"}
+{"t":"node","id":"nj58r9g6j","parentId":"nirtncqxx","children":[],"text":"齐头并进：不分先后地一齐前进或者同时进行。"}
+{"t":"node","id":"nj6vethdb","parentId":"nirtncqxx","children":[],"text":"互为表里：比喻相互配合，相互补充。強調一体性和对应性。（里外）\n外交是内政的延续，两者互为表里。"}
+{"t":"node","id":"nj73qraoo","parentId":"nirtncqxx","children":[],"text":"相得益彰：只互相帮助，互相补充、更能显出各自的好处。\n保证改革和法治相互促进、相得益彰。"}
+{"t":"node","id":"nj85z1j4c","parentId":"nirtncqxx","children":[],"text":"珠联璧合：比喻杰出的人才或者美好的事物聚集在一起。"}
+{"t":"node","id":"nj9dludpe","parentId":"nirtncqxx","children":[],"text":"相辅相成：两件事互相配合，互相补充。强调协作和互补。\n学习和思考相辅相成、缺一不可。"}
+{"t":"node","id":"njaxg6m8u","parentId":"nirtncqxx","children":[],"text":"大而化之：做事情疏忽大意、马马虎虎。"}
+{"t":"node","id":"njblrme1x","parentId":"nirtncqxx","children":[],"text":"条分缕析：分析得有条理、很细致。"}
+{"t":"node","id":"njcvfhywk","parentId":"nirtncqxx","children":[],"text":"步步为营：行动谨慎、防备严密。"}
+{"t":"node","id":"njdvdwsjs","parentId":"nirtncqxx","children":[],"text":"一席之地：比喻及小的一块地方或者一定的位置。"}
+{"t":"node","id":"njeen4u71","parentId":"nirtncqxx","children":[],"text":"弹丸之地：土地狭小"}
+{"t":"node","id":"njffks3h8","parentId":"nirtncqxx","children":[],"text":"一隅之地：偏狭的地方。"}
+{"t":"node","id":"njgofeedh","parentId":"nirtncqxx","children":[],"text":"栖身之地：存身，居住的地方。"}
+{"t":"node","id":"njhgjk2du","parentId":"nirtncqxx","children":[],"text":"没精打采：精神不振、提不起劲头。"}
+{"t":"node","id":"nji1wzl3h","parentId":"nirtncqxx","children":[],"text":"垂头丧气：因失败或者不顺利而情绪低落，萎靡不振的样子。"}
+{"t":"node","id":"njjg92b86","parentId":"nirtncqxx","children":[],"text":"奄奄一息：形容气息微弱，临近死亡。"}
+{"t":"node","id":"njkwhk0mx","parentId":"nirtncqxx","children":[],"text":"萎靡不振：精神不振，意志消沉。"}
+{"t":"node","id":"njlt80mkp","parentId":"nirtncqxx","children":[],"text":"积淀、沉淀、积蓄、积聚：\n积淀特指长期积累沉淀。（多指文化、知识、经验、心理等抽象事物。）\n沉淀侧重从溶液中析出固体。也可用于情感沉淀。\n积聚和积蓄侧重于数量的增加和力量的储备。"}
+{"t":"node","id":"njmpc29yd","parentId":"nirtncqxx","children":[],"text":"汇聚、汇集：侧重于人或者物聚集在一起。\n凝聚、凝结：侧重于气体遇冷变成液体或者抽象事物（如：心血、智慧、精神、力量等）聚集在一起。"}
+{"t":"node","id":"njn5vownm","parentId":"nirtncqxx","children":[],"text":"滋养、润泽、滋润、滋补\n滋养：抽象层面上，指精神、文化对心灵的哺育。\n润泽、滋润侧重于水分、使物体表面不干燥。\n滋补品"}
+{"t":"node","id":"njoh4dxld","parentId":"nirtncqxx","children":[],"text":"镌刻：指雕刻，多用于文字、图象等刻在金石等坚硬物体上。\n描绘：指描述、画出、多用于具体的画面或未来的蓝图。\n勾勒：只用线条画出轮廓，或简略的描写。\n铭刻：指在金石上刻字，也比喻深深的记在心里，永志不忘。"}
+{"t":"node","id":"njpydjgtr","parentId":"nirtncqxx","children":[],"text":"刻舟求剑：比喻拘泥成例，不知道跟着情势的变化而改变看法或办法。"}
+{"t":"node","id":"njq8rucqa","parentId":"nirtncqxx","children":[],"text":"按图索骥（千里马）：比喻做事情拘泥于教条、死守成规、不知变通、脱离实际。"}
+{"t":"node","id":"njrw3xxle","parentId":"nirtncqxx","children":[],"text":"掩耳盗铃：比喻自己欺骗自己。"}
+{"t":"node","id":"njsx9kh2k","parentId":"nirtncqxx","children":[],"text":"买椟（木匣、盒子）还珠：比喻没有眼光，取舍不当。"}
+{"t":"node","id":"njtrwxp1d","parentId":"nirtncqxx","children":[],"text":"皮里阳秋：指表面上不作评论，内心却有褒贬。"}
+{"t":"node","id":"nju8lmvxf","parentId":"nirtncqxx","children":[],"text":"令人叹为观止：指赞美的事物好到了极点。"}
+{"t":"node","id":"njvhsngv5","parentId":"nirtncqxx","children":[],"text":"登峰造极：比喻学问、技能等达到最高境界或成就。"}
+{"t":"node","id":"njwsk55yl","parentId":"nirtncqxx","children":[],"text":"无出其右：古人以右为尊。指没有能超过的。"}
+{"t":"node","id":"njxvf88nx","parentId":"nirtncqxx","children":[],"text":"无与伦比：指事物非常完美，没有能相比的。"}
+{"t":"node","id":"njyl2jxqt","parentId":"nirtncqxx","children":[],"text":"相形见绌：指跟另一人或事物比较起来显得远远不如。"}
+{"t":"node","id":"njzkbn7xy","parentId":"nirtncqxx","children":[],"text":"无可比拟：指没有可以相比的。"}
+{"t":"node","id":"nk0ls1ulg","parentId":"nirtncqxx","children":[],"text":"汗牛充栋：藏书多。"}
+{"t":"node","id":"nk1799rgv","parentId":"nirtncqxx","children":[],"text":"如出一辙：形容两件事情非常相似、几乎一模一样。"}
+{"t":"node","id":"nk2846v6m","parentId":"nirtncqxx","children":[],"text":"一脉相承：比喻某种思想、行为或者学说之间有继承关系。\n伟大的抗疫精神，同中华民族长期形成的特质禀赋和文化基因一脉相承。"}
+{"t":"node","id":"nk36t5c3y","parentId":"nirtncqxx","children":[],"text":"一脉相通：事物之间相互关联、互通。侧重“”相通“”"}
+{"t":"node","id":"nk47evw9l","parentId":"nirtncqxx","children":[],"text":"衣钵相传：师徒之间传承技艺或学问。"}
+{"t":"node","id":"nk5puygv0","parentId":"nirtncqxx","children":[],"text":"半斤八两:比喻彼此一样，含贬义。"}
+{"t":"node","id":"nk6oeqeul","parentId":"nirtncqxx","children":[],"text":"三言两语：形容话很少，偏口语。"}
+{"t":"node","id":"nk7gs4fyr","parentId":"nirtncqxx","children":[],"text":"寥寥数语：指非常简括的说，用极少的文字。书面语色彩重。"}
+{"t":"node","id":"nk8k8myh8","parentId":"nirtncqxx","children":[],"text":"只言片语：指个别词句或片段的话，多指零碎、不完整的话语。"}
+{"t":"node","id":"nk944xjak","parentId":"nirtncqxx","children":[],"text":"言简意赅：言语简明而意思完备。"}
+{"t":"node","id":"nkap29c9y","parentId":"nirtncqxx","children":[],"text":"字斟句酌：指写文章或说话时慎重细致，一字一句的推敲琢磨。"}
+{"t":"node","id":"nkb3p5l4y","parentId":"nirtncqxx","children":[],"text":"删繁就简：指去掉繁杂的部分，使他趋于简明。"}
+{"t":"node","id":"nkcqlx0u9","parentId":"nirtncqxx","children":[],"text":"惜墨如金：指爱惜墨就像金子一样。形容不轻易动笔或写作、说话、绘画等不轻易下笔、力求精炼。多用于写作。"}
+{"t":"node","id":"nkdzpfrhc","parentId":"nirtncqxx","children":["nkecpo4rs"],"text":"刺激、应激、激变、激发：\n刺激指外界事物作用于生物体。\n应激指机体对外界刺激的非特异性反应。\n社会、政治等宏观变化。社会激变\n激发活力、潜能、状态。"}
+{"t":"node","id":"nkecpo4rs","parentId":"nkdzpfrhc","children":[],"text":"调理身体、调理神经\n调节情绪、调节体温\n调整作息\n调剂生活、调剂物资"}
+{"t":"node","id":"nkf7tnxso","parentId":"nirtncqxx","children":[],"text":"滥觞：原意指江河发源的地方水很浅。只能浮起酒杯。后指事物的开始或者起源。"}
+{"t":"node","id":"nkgb1c7b9","parentId":"nirtncqxx","children":[],"text":"起源：事物发生的根源。\n溯源：探求本源而追溯。\n发端：指开始、起头。"}
+{"t":"node","id":"nkh1x0l9l","parentId":"nirtncqxx","children":[],"text":"如火如荼：形容旺盛、热烈、激烈。\n革命在如火如荼的开展。"}
+{"t":"node","id":"nki54q54g","parentId":"nirtncqxx","children":[],"text":"风起云涌：事物迅速发展、声势浩大。"}
+{"t":"node","id":"nkjvs11el","parentId":"nirtncqxx","children":[],"text":"方兴未艾：事物正在发展、还没有停止。"}
+{"t":"node","id":"nkkhc43an","parentId":"nirtncqxx","children":[],"text":"俯仰皆是：形容数量多、极容易得到。"}
+{"t":"node","id":"nklcctkns","parentId":"nirtncqxx","children":[],"text":"不计其数：无法计算数目、形容极多。"}
+{"t":"node","id":"nkmggtag9","parentId":"nirtncqxx","children":[],"text":"不胜枚举：形容同一类的人或者事物很多。"}
+{"t":"node","id":"nknwg79y6","parentId":"nirtncqxx","children":[],"text":"举不胜举：形容数量多，举例也举不完。"}
+{"t":"node","id":"nkoxhcil7","parentId":"nirtncqxx","children":[],"text":"开源节流：比喻在财政经济上增加收入，节省开支。"}
+{"t":"node","id":"nkpmabwp1","parentId":"nirtncqxx","children":[],"text":"喧宾夺主：比喻客人占了主人的地位或外来的、次要的事物侵占了原有的、主要的事物的地位。"}
+{"t":"node","id":"nkqbh07ff","parentId":"nirtncqxx","children":[],"text":"照本宣科：指死板的照现成的文章或者稿子读。不能加以创造或发挥。"}
+{"t":"node","id":"nkr3l25qx","parentId":"nirtncqxx","children":[],"text":"削足适履：比喻不合理迁就现成条件。"}
+{"t":"node","id":"nks6ry8vd","parentId":"nirtncqxx","children":[],"text":"敷衍了事：指办事马马虎虎，只求应付过去就算完事。"}
+{"t":"node","id":"nktyg12b8","parentId":"nirtncqxx","children":[],"text":"如芒（芒刺）在背：不安，内心极度惶恐。"}
+{"t":"node","id":"nkuno8kbo","parentId":"nirtncqxx","children":[],"text":"勃勃生机：形容生命力旺盛"}
+{"t":"node","id":"nkvbs3owb","parentId":"nirtncqxx","children":[],"text":"枝繁叶茂：多用于植物、"}
+{"t":"node","id":"nkw0gomkx","parentId":"nirtncqxx","children":[],"text":"历久弥新：指经历长久的时间而更加鲜活。"}
+{"t":"node","id":"nkxfvcmlr","parentId":"nirtncqxx","children":[],"text":"欣欣向荣：形容草木长得茂盛，比喻事业蓬勃发展。"}
+{"t":"node","id":"nky0fyht5","parentId":"nirtncqxx","children":[],"text":"捉襟见肘（拉一下衣襟，胳膊肘就露出来了）：形容衣服破烂，生活贫困。比喻顾此失彼，穷于应付。"}
+{"t":"node","id":"nkz8i1fh5","parentId":"nirtncqxx","children":[],"text":"力不从心：心理想做，可是力量达不到。"}
+{"t":"node","id":"nl03qek2r","parentId":"nirtncqxx","children":[],"text":"顾此失彼：形容忙乱或慌张，顾了这个，丢了那个。"}
+{"t":"node","id":"nl1t8mnva","parentId":"nirtncqxx","children":[],"text":"左支右绌（不够用）：只力量不足，应付了这一方面，那一方面又有了问题。"}
+{"t":"node","id":"nl2hs1ap9","parentId":"nirtncqxx","children":[],"text":"难以为继：指无法继续下去。"}
+{"t":"node","id":"nl3qwwhu5","parentId":"nirtncqxx","children":[],"text":"与众不同：指跟大家不一样"}
+{"t":"node","id":"nl4792vn0","parentId":"nirtncqxx","children":[],"text":"独树一帜：比喻独特新奇，自成一家。"}
+{"t":"node","id":"nl5l1sokd","parentId":"nirtncqxx","children":[],"text":"深入人心：指理论、思想、政策等被人们深切了解和信服。"}
+{"t":"node","id":"nl6gm2x8x","parentId":"nirtncqxx","children":[],"text":"振聋发聩：强调言论唤醒麻木者，侧重\"警醒\""}
+{"t":"node","id":"nl7xdgpef","parentId":"nirtncqxx","children":[],"text":"**高屋建瓴**（gāo wū jiàn líng）：在高屋顶上把盛水的瓶子倒过来，水顺势直下，一泻不可阻。本义是**居高临下、势不可遏**；现代最常用的是**立足点高、视野开阔、能统摄全局**，多用来形容论述、分析、判断有高度。\n高屋建瓴的论述、判断、谋划\n1. 文章开篇那一段把三十年政策变迁压缩进三百字，高屋建瓴，后面的分析因此有了坐标。\n2. 谋划一个县的产业，不能只在乡镇层面打转，得高屋建瓴地看清它在城市群里的位置。"}
+{"t":"node","id":"nl8smlxlk","parentId":"nirtncqxx","children":[],"text":"名不副实：指名声或名义和实际不相符。"}
+{"t":"node","id":"nl91jld72","parentId":"nirtncqxx","children":[],"text":"乘虚而入：指称着对方空虚或没有准备的时候闯入。"}
+{"t":"node","id":"nla05pwwu","parentId":"nirtncqxx","children":[],"text":"急功近利：指急于求成，贪图眼前的成效和利益。"}
+{"t":"node","id":"nlbffjvkm","parentId":"nirtncqxx","children":[],"text":"浑水摸鱼：比喻趁着混乱的时机捞取好处。"}
+{"t":"node","id":"nlcdlxkv8","parentId":"nirtncqxx","children":[],"text":"走马观花：比喻粗略的观察事物，多用于观察。"}
+{"t":"node","id":"nldgpcp1c","parentId":"nirtncqxx","children":[],"text":"囫囵吞枣：比喻对事物不加分析思考、笼统的接受。"}
+{"t":"node","id":"nlelnvt9w","parentId":"nirtncqxx","children":[],"text":"不求甚解：指学习或者研究不认真，不深入。"}
+{"t":"node","id":"nlfwo9g8c","parentId":"nirtncqxx","children":[],"text":"浅尝辄止：略微尝试一下就停下来。指对知识、问题等不作深入研究。"}
+{"t":"node","id":"nlg10hs9g","parentId":"nirtncqxx","children":[],"text":"触目惊心：指看到了某种景象或情况非常严重、惨痛，令人内心受到强烈震撼，产生恐惧、悲痛、或警觉的情绪。"}
+{"t":"node","id":"nlh8ju1rc","parentId":"nirtncqxx","children":[],"text":"肝肠寸断：形容悲痛到了极点、内心极度痛苦，仿佛肝肠都被撕裂了一样。"}
+{"t":"node","id":"nliez9mpc","parentId":"nirtncqxx","children":[],"text":"兔死狐悲：比喻因同类遭到不幸而悲痛伤感。"}
+{"t":"node","id":"nljlvcbyp","parentId":"nirtncqxx","children":[],"text":"幸灾乐祸：指人缺乏善意，在别人遇到灾祸时而感到高兴。"}
+{"t":"node","id":"nlk19d1oc","parentId":"nirtncqxx","children":[],"text":"怨天尤人：形容人遇到不称心的事情一味归咎于客观，埋怨别人。"}
+{"t":"node","id":"nll66p1db","parentId":"nirtncqxx","children":[],"text":"乐天知命：指以听从命运的安排为快乐，并安于现在的处境。"}
+{"t":"node","id":"nlm3o6q7b","parentId":"nirtncqxx","children":[],"text":"望梅止渴：比喻用空想安慰自己"}
+{"t":"node","id":"nlnhcmlpz","parentId":"nirtncqxx","children":[],"text":"彩衣娱亲：老莱子穿儿童彩衣，模仿儿童，博父母一笑。二十四孝成语故事。"}
+{"t":"node","id":"nlo85udcl","parentId":"nirtncqxx","children":[],"text":"完璧归赵：形容把借来或者暂时保管的东西，完好无损的还给原主。"}
+{"t":"node","id":"nlpetui3t","parentId":"nirtncqxx","children":[],"text":"见贤思齐：见到有才德的人就想着与他齐平。"}
+{"t":"node","id":"nlqxdtidz","parentId":"nirtncqxx","children":[],"text":"闻过则喜：指虚心接受意见。"}
+{"t":"node","id":"nlrazt4l3","parentId":"nirtncqxx","children":[],"text":"异曲同工：不同的曲子，却同样精妙。比喻做法、说法不一样，但效果、目的相同。例句：两个人解题思路不一样，却都得出正确答案，真是异曲同工。"}
+{"t":"node","id":"nlskg07h8","parentId":"nirtncqxx","children":[],"text":"同气连枝：本指同胞兄弟姐妹，后泛指**血脉相连、休戚与共，关系紧密，利害一致**。例句：两岸同胞同气连枝，有着割舍不断的文化血脉。"}
+{"t":"node","id":"nltg0o1o2","parentId":"nirtncqxx","children":[],"text":"本源｜渊薮｜桂冠｜文荟\n本源：事物的根源、根本起源；最本质的源头。例句：探寻文化本源，读懂民族精神。\n渊薮：渊是深水（鱼聚集），薮是沼泽草地（兽聚集）；比喻**人或事物聚集的地方**。\n桂冠：原指月桂枝叶编成的冠冕；现比喻**最高荣誉、冠军**.\n文荟:文：文章、文化；荟：荟萃。指**文章、文化精粹汇集之处**.这部古籍文荟收录数十篇名家散文。"}
+{"t":"node","id":"nlutbles3","parentId":"nirtncqxx","children":[],"text":"进退自如：前进、后退都能从容掌控，不受掣肘。适用场景：处事策略、格局、身法、人生选择。例句：手握两套方案，才能在项目里进退自如。\n攻守兼备：进攻和防守两方面的能力都具备，没有明显短板。适用场景：战略、球队、产品、战法、人物能力。例句：这套模型在识别精度与推理速度上攻守兼备。"}
+{"t":"node","id":"nlv1o3ss3","parentId":"nirtncqxx","children":[],"text":"- **壮丽 = 雄壮 + 好看（有气势的美景）**\n- **华丽 = 外表华美（装饰、衣着）**\n- **宏伟 = 规模宏大（建筑、计划，重气魄）**\n- **绮丽 = 柔美绚烂（风光、文采，精致艳丽）**"}
+{"t":"node","id":"nlwpwzb2e","parentId":"nirtncqxx","children":[],"text":"鞭辟入里：形容分析、说理透彻深刻，切中要害。例：这篇评论对问题剖析鞭辟入里。"}
+{"t":"node","id":"nlx6a9y1y","parentId":"nirtncqxx","children":[],"text":"各执一词：各人坚持自己的说法，谁也不肯让步。例：事故双方各执一词，一时难以判定责任。"}
+{"t":"node","id":"nlymxpidp","parentId":"nirtncqxx","children":[],"text":"莫衷一是：大家意见很多，无法得出一致的结论。"}
+{"t":"node","id":"nlz59u3lm","parentId":"nirtncqxx","children":[],"text":"众口难调：很难让所有人都满意。原指饭菜难合众人胃口，现比喻很难满足所有人的需求。"}
+{"t":"node","id":"nm0upl691","parentId":"nirtncqxx","children":[],"text":"直言不讳：坦率地说出心里话，毫不隐瞒、没有顾忌。\n欢迎大家直言不讳，指出方案里存在的问题。"}
+{"t":"node","id":"nm1eerj95","parentId":"nirtncqxx","children":[],"text":"秉笔直评:拿起笔公正、如实进行评论 / 记载，不隐瞒、不歪曲事实，多用来形容史家据实记录。"}
+{"t":"node","id":"nm2e4vp9e","parentId":"nirtncqxx","children":[],"text":"光明正大:言行坦荡，正派无私，没有不可告人的事情。\n例：做事光明正大，不必偷偷摸摸。"}
+{"t":"node","id":"nm3wunaai","parentId":"nirtncqxx","children":[],"text":"见证，描摹，创造，勾勒\n侧重：**目睹、证实已经存在 / 发生的事物**\n例句：这座古桥见证了城市百年变迁。\n侧重：**照着已有对象细致描绘，还原样貌**\n例句：作者用文字描摹江南水乡的烟火。\n侧重：**从无到有，产出全新的**\n例句：劳动可以创造美好的生活。\n侧重：**抓主干，画出 / 写出轮廓，简略不细致**\n例句：几句话就勾勒出人物的性格轮廓。"}
+{"t":"node","id":"nm4ythvro","parentId":"nirtncqxx","children":[],"text":"青出于蓝，后来居上，技高一筹，更胜一筹\n侧重：**学生 / 后辈超过老师、前辈**（有师徒、传承关系）\n例句：这批年轻选手青出于蓝，成绩超过了当年的教练。\n侧重：**后来的人 / 事物，超过原先领先的**，不一定有师徒关系；强调起步晚，但赶超。\n例句：起步较晚的队伍发力追赶，后来居上拿下冠军。\n侧重：**技术、技艺本事高出一点**，专门形容本领、手艺。\n例句：决赛中他的手法技高一筹，险胜对手。\n侧重：**整体更好、更优越**，适用范围更广，可形容品质、方案、景色，不只限于技艺。\n例句：第二款方案的设计思路比第一款更胜一筹。"}
+{"t":"node","id":"nm5y5o6gd","parentId":"nirtncqxx","children":[],"text":"所言不虚、言之有理、当之无愧、名不虚传\n释义：所说的话不是虚假的，**说的是事实**。\n例句：亲眼见到之后，才知传闻所言不虚。\n释义：说的话有道理，合乎逻辑。\n例句：你这个分析言之有理，值得我们采纳。\n释义：承受某种荣誉、称号完全够格，一点不惭愧。\n例句：他是行业标杆，“大师” 这个称号当之无愧。\n释义：名声和实际相符，传出的美名不是假的。\n例句：这家老字号味道果然名不虚传。"}
+{"t":"node","id":"nm6o8f63t","parentId":"nirtncqxx","children":[],"text":"比肩，媲美，鼎峙，扛鼎\n释义：并肩；**地位、水平相当，可以并列**。\n侧重：两者实力差不多，能放在同一层级，不分高下。\n例句：这款新芯片的性能，足以比肩国际顶尖产品。\n释义：美好的程度差不多，**美好的事物互相比较，比美**。\n侧重：侧重 “美好”，多用于优点、品质、景色、成就，常带褒义。\n例句：这里的自然风光足以媲美 5A 景区。\n释义：像鼎的三足一样对峙，**三方势力并立、相持**。\n鼎：三足鼎，所以**必须是三个主体**。\n例句：魏蜀吴三国鼎峙。\n本义：双手举鼎；引申：**分量极重，能力超群；也指有重大影响力**。\n常见词：**扛鼎之作**（分量很重、影响力巨大的作品）\n例句：这部著作是他晚年的扛鼎之作"}
+{"t":"node","id":"nm7jn46xu","parentId":"nirtncqxx","children":[],"text":"吐故纳新、兼收并蓄、推陈出新、融会贯通\n本义：道家养生，呼出浊气，吸入清气。\n引申：**去掉旧的不好的，接纳新的**。\n侧重：新陈代谢，淘汰旧、吸纳新（更新内部）。\n例句：团队需要吐故纳新，不断引进新鲜血液。\n\n释义：把不同种类、不同风格的东西全都吸收、保存下来。\n侧重：**广泛接纳，包容各方，不排斥差异**，不一定改造创新，重在收纳。\n例句：中华文化具有兼收并蓄的特质，吸收各民族文明。\n\n释义：去掉旧事物糟粕，取其精华，创造出新的。\n侧重：**对原有旧事物革新，从旧里面生出新成果**（旧为基础，创新产出）。\n例句：传统非遗要推陈出新，贴合当代人的审美。\n\n释义：把多种知识、道理融合领会，透彻理解，打通联系。\n侧重：**理解层面，整合多种理论 / 知识，打通逻辑**，不是创造新东西。\n例句：学习多门理论，要做到融会贯通，不能死记硬背。"}
+{"t":"node","id":"nm8gdcioy","parentId":"nirtncqxx","children":[],"text":"赓续：继续、接续、继承延续；**庄重书面词**，多用于宏大抽象事物：文脉、精神、血脉、文明、事业、薪火。\n- 赓续红色血脉\n- 赓续中华文脉\n- 赓续奋斗征程"}
+{"t":"node","id":"nm9ggagga","parentId":"nirtncqxx","children":[],"text":"罪魁祸首、幕后黑手、始作俑者\n释义：**犯罪、灾祸的首要元凶**。\n侧重：造成祸患的**首要责任人**，强调是祸事的主犯，本身就是有罪的。\n例句：这场环境灾难的罪魁祸首是违规排污企业。\n\n释义：躲在暗中操纵、策划坏事的人。\n侧重：**在暗地里操控**，不一定亲自出面实施，藏在背后指挥。\n例句：警方顺藤摸瓜，揪出这起诈骗案的幕后黑手。\n\n典故：最初制作俑来殉葬的人。**贬义**\n侧重：**第一个开创不良先例**，坏事是由他最先发起，后面其他人跟着效仿。\n例句：随意抄袭之风泛滥，他便是始作俑者。"}
+{"t":"node","id":"nmaejbr2e","parentId":"nirtncqxx","children":[],"text":"沿用、延绵、延续、沿袭\n沿用\t拿来接着用\t方法、规则、名称\t中性\n延绵\t连绵伸展\t山脉、历史、情感\t偏书面、褒 / 中性\n延续\t时间上不断\t传统、生命、关系\t中性\n沿袭\t照旧例办\t习俗、制度\t偏 \"因循守旧\""}
+{"t":"node","id":"nmb6ysh4y","parentId":"nirtncqxx","children":[],"text":"勾兑、挤兑\n勾兑：指饮酒时把不同级别的酒混合在一起，也指开后门，谋私利，弄虚作假的行为。\n挤兑：指排挤、欺负、用不是很难听的话挖苦人。"}
+{"t":"node","id":"nmcwdq0ca","parentId":"nirtncqxx","children":[],"text":"盈利和营利\n营利指**追求利润**这个**行为 / 目的**本身。\n例：这是一家**营利性**医院，不以公益为目的。| 办学的目的不是为了**营利**。\n盈利指**实际赚到了利润**这个**结果**\n公司今年终于**盈利**了。| 该项目全年**盈利**达到 2000 万。\n\n一句话记：**营利看 \"求\"，盈利看 \"得\"**—— 营利是 \"想赚钱\"，盈利是 \"赚到钱了\"。"}
+{"t":"node","id":"nmdlj2k45","parentId":"nirtncqxx","children":[],"text":"唏嘘 vs 叹息\n**唏嘘**—— 因感慨而叹息，也可指抽泣、啜泣。\n- 感情色彩更**强烈、复杂**：有感叹、感慨、惋惜，甚至悲伤\n- 多用于**旁观者面对大事件**（命运、变故、人生）\n例：看到他一生的际遇，众人无不**唏嘘**。| 英雄落幕，令人**唏嘘**不已。\n\n叹息：指**叹口气**这个动作本身，含义更**单纯、中性**。\n- 用途广，从轻微感叹到无奈都可\n- 例：他望着远方，轻轻**叹息**了一声。"}
+{"t":"node","id":"nme1xg5fh","parentId":"nirtncqxx","children":[],"text":"集思广益：集中众人的智慧，广泛吸收有益的意见"}
+{"t":"node","id":"nmf9srqow","parentId":"nirtncqxx","children":[],"text":"- **浑浑噩噩**：糊涂 —— 脑子不清、日子没方向。\n- **唯唯诺诺**：卑顺 —— 嘴上全答应、心里没主张。\n- **无所事事**：闲着 —— 手头没活、人不干事。\n- **无所作为**：白干 —— 干了也没成绩、在位不出力。\n\n1. 毕业后他**浑浑噩噩**混了两年，连想做什么都没弄明白。（认知糊涂）\n2. 会上讨论方案，他只会**唯唯诺诺**，从不提出反对意见。（态度顺从）\n3. 孩子放暑假在家**无所事事**，天天抱着手机。（行为闲置）\n4. 这个科室三年没办成一件实事，群众说他们**无所作为**。（成绩为零）"}
+{"t":"node","id":"nmg6rts7q","parentId":"nirtncqxx","children":[],"text":"虚怀若谷：胸怀像山谷一样空旷深远，形容**非常谦虚，能够容纳别人的意见**。他已经是院士，却依然**虚怀若谷**，学生的质疑也会一条条回应。"}
+{"t":"node","id":"nmhsq21he","parentId":"nirtncqxx","children":[],"text":"等量齐观：指把有差别的事物同等看待，不分轻重高低。\n**近义词**：一视同仁、相提并论、同日而语\n区别在于 \"一视同仁\" 强调态度上不分厚薄（多指待人），\"等量齐观\" 强调把不同事物放在同一尺度比较；\"相提并论\" 更常用于否定两者可类比。"}
+{"t":"node","id":"nmipogczb","parentId":"nirtncqxx","children":[],"text":"量入为出：根据收入的多少来决定开支的限度，做到收支平衡、不透支。\n- 家庭理财应**量入为出**，避免过度借贷。\n- 地方财政需**量入为出**，把有限的资金用在民生上。"}
+{"t":"node","id":"nmjeyjcp1","parentId":"nirtncqxx","children":[],"text":"**凌空蹈虚**：凌空，指腾身高处、脚不沾地；蹈虚，指踩在虚空上。字面是 “在半空中行走”，实际指**凭空立论、脱离实际、没有落脚点**，含贬义。\n1. 政策的制定若只凭材料上的漂亮数字，不问基层能否落地，就难免凌空蹈虚。\n2. 这篇文章的论证凌空蹈虚，通篇概念推演，没有一处经验材料支撑。"}
+{"t":"node","id":"nmkrzco35","parentId":"nirtncqxx","children":[],"text":"**掷地有声**：扔到地上能发出金石般铿锵的声响。比喻**文辞精美、音节响亮**，引申为**话语、承诺、举措分量重、有底气、经得起检验**—— 说出来就立得住，不是空的。褒义。\n1. 报告结尾那几句 “该改的立即改、能改的马上改”，掷地有声，会场一下安静了。\n2. 一份好的答辩稿，论点不必多，但每一句都要掷地有声。\n3. 政策好不好，不看文件写得漂不漂亮，要看落地时是否掷地有声。"}
+{"t":"node","id":"nmltczyy5","parentId":"nirtncqxx","children":[],"text":"**盘根错节**\n本义是树木根干盘曲、枝节交错。引申后有两层：一是事物纠缠复杂、难以理清；二是旧势力、旧关系根基深厚、不易铲除。关键在 “**深**” 和 “**牢**”\n**错综复杂**\n本义就是交错聚合、繁复。它强调多个线索互相穿插，头绪纷繁，但不含 “根深难除” 的贬义倾向，适用范围最宽。造句：“这起案件的资金流向错综复杂，牵涉多家关联公司。”\n- **盘根**：纠缠**深**，拔不动（消极）\n- **错综**：头绪**多**，理不清（中性）\n**包罗万象**\n“万象” 指一切景象，即内容无所不包。只讲**广度与齐全**，不涉及难易、不乱。造句：“这部地方志包罗万象，从山川物产到方言俗语无所不收。”\n**任重道远**\n出自《论语》，原话是 “士不可以不弘毅，任重而道远”。说的是责任重、路程远，需要长期奋斗，褒义勉励，主体通常是 “人” 或 “事业”。造句：“乡村教育振兴任重道远，非一朝一夕之功。”"}
+{"t":"node","id":"nmmicc654","parentId":"nirtncqxx","children":[],"text":"**不谋而合**：事先没有商量，彼此的见解或行动却完全一致。\n\n- 侧重：**巧合、默契**（没有经过商量这一个环节）\n- 对象：多为人（两人或多方）的意见、主张、行动\n- 色彩：中性偏褒，常用来夸默契\n- 例：我们几个分头设计，方案却**不谋而合**，核心思路都是 “先降噪再检测”。\n\n**一脉相承**：像一条血脉传下来，比喻思想、学说、风格、传统之间的**继承延续**。\n\n- 侧重：**先后传承**（有源有流、有上有下）\n- 对象：抽象事物 —— 思想体系、学术流派、艺术风格、家风、作风\n- 色彩：中性偏褒\n- 例：他这套技术路线与导师十年前的框架**一脉相承**，只是把后端换成了大模型。\n\n**如出一辙**：像从同一条车辙里出来的，形容两件事**极其相似**。\n\n- 侧重：**外在表现雷同**，常暗含 “缺乏新意、如法炮制”\n- 对象：言论、做法、事件、错误（多为可比较的具体行为）\n- 色彩：中性偏贬\n- 例：两份故障报告的说法**如出一辙**，连时间点都没改。\n\n**别无二致**：没有第二样，**完全相同**。\n\n- 侧重：**毫无差别**，纯客观比对\n- 对象：多为具体事物 —— 物品、外观、内容、成色\n- 色彩：中性\n- 例：这块仿制件与原厂件在外观上**别无二致**，只能拆开看内部走线。"}
+{"t":"node","id":"nmnvdkbi2","parentId":"nirtncqxx","children":[],"text":"**捉襟见肘** —— 拉一下衣襟，胳膊肘就露出来。原指衣服破烂，后比喻**短缺窘迫、顾此失彼**。\n\n- 侧重：**资源不够**（钱、人、物、能力），一补这边那边就露怯\n- 对象：预算、人力、物资、论证、家底\n- 色彩：中性偏贬，可自嘲\n- 例：项目预算**捉襟见肘**，连标注人力都排不出来。\n\n**左支右绌** —— “支” 是支撑应付，“绌” 是不足。左边撑住了，右边又不够。\n\n- 侧重：**力量不足、四面应付**，忙于补漏的动态过程\n- 对象：兵力、资金、精力、多头事务\n- 色彩：中性偏贬\n- 例：一边赶交付、一边应付审计，团队**左支右绌**。\n\n**有心无力** —— 有那份心，没那份力。\n\n- 侧重：**意愿与能力的落差**，心有余而力不足\n- 对象：**只能是人**（或拟人的主体），想帮忙、想做好、想改变\n- 色彩：中性，带无奈、惋惜\n- 例：我想帮他改这段代码，但完全不熟他的框架，**有心无力**。\n\n**难以为继** —— 难以继续下去。\n\n- 侧重：**持续性中断**，撑不到下一程了\n- 对象：事业、运营、资金链、局面、传统、生计\n- 色彩：中性偏贬，语气最重\n- 例：靠补贴烧钱换规模的做法**难以为继**。"}
+{"t":"node","id":"nmouk1ano","parentId":"nirtncqxx","children":[],"text":"简单记：**待价而沽是 “我有本事，等你开价”；奇货可居是 “这东西只有我有，我要攥住它赚钱”。**\n**待价而沽**\n\n- 出处：《论语・子罕》：“沽之哉！沽之哉！我待贾者也。”—— 孔子说自己像美玉，等待识货的买主。\n- 本义：等有好价钱才卖。\n- 引申：有才能的人等待时机、等待被赏识才肯出山任职。\n- 色彩：原本偏褒义（自负才华、不苟且），现代用法多含**中性偏贬**，指端着身价观望、不肯轻易答应条件。\n- 主体：多是**人才、卖方**，姿态是 “我有东西，等价来”。\n\n**奇货可居**\n\n- 出处：《史记・吕不韦列传》：“子楚…… 此奇货可居。” 吕不韦把落魄的秦国质子当成稀有商品囤起来，后来扶其为王而获利。\n- 本义：把稀有的货物囤积起来，等高价出售。\n- 引申：凭借独占的稀缺资源、专长或信息**囤积居奇、挟以牟利**。\n- 色彩：**明显贬义**，带投机、垄断、算计的意味。\n- 主体：多是**囤积者、投机者**，姿态是 “这东西稀缺，我先控住它”。"}
+{"t":"node","id":"nmpr8sowy","parentId":"nirtncqxx","children":[],"text":"**不绝于耳**声音在耳边一直响、停不下来中性。多形容掌声、喝彩、议论、蝉鸣等**持续不断****如雷贯耳**像雷声一样震耳朵**多用于形容名声极大**，如 “久仰大名，如雷贯耳”；形容声音时强调**音量极大****甚嚣尘上**人声喧哗、尘土飞扬**贬义**。现多指某种传言、谬论被议论得很热闹、气焰很盛**此起彼伏**这里起来、那里落下中性。强调**交替、接连不断**，可形容声音、事件、浪潮\n- 会场掌声**不绝于耳**。\n- 先生大名**如雷贯耳**，今日得见，幸会。\n- 这类谣言一度**甚嚣尘上**，后被证实为假。\n- 台下的欢呼声**此起彼伏**。"}
+{"t":"node","id":"nmqmnzrbf","parentId":"nirtncqxx","children":[],"text":"一句话区分：**“从容不迫” 说的是心不慌，“慢条斯理” 说的是动作慢。** 心里镇定的人可能动作很快，说话慢的人未必心里镇定。\n\n搭配习惯：\n\n- 从容不迫：应对突发、临危不乱、指挥若定、泰然处之\n- 慢条斯理：慢条斯理地说 / 做 / 整理 / 吃，常与 “不急不躁” 呼应\n\n例句：\n\n- 面对记者的追问，他**从容不迫**，逐一作答。\n- 老人**慢条斯理**地把茶具一件件摆好。"}
+{"t":"node","id":"nmrneefer","parentId":"nirtncqxx","children":[],"text":"## 一、虚怀若谷（褒义）\n\n- **出处**：《老子》第十五章：\"敦兮其若朴，旷兮其若谷。\"\n- **释义**：胸怀像山谷一样空阔深广，能容纳不同意见，形容人十分谦虚、不自满。\n- **结构**：虚（空）怀 / 若（像）谷（山谷）。\n- **近义**：谦虚谨慎、戒骄戒躁、从善如流。\n- **反义**：自命不凡、目空一切。\n\n## 二、矜功伐善（贬义）\n\n- **读音**：jīn gōng fá shàn\n- **释义**：**矜**（自夸）、**伐**（夸耀）；夸耀自己的功劳和长处，形容人骄傲自大、自我标榜。\n- **出处**：《晋书・王濬传》：\"二王争功，各有表奏，自相矜伐。\" 后世凝为 \"矜功伐善\"。\n- **近义**：居功自傲、恃功矜能、自吹自擂。\n- **反义**：功成不居、虚怀若谷。"}
