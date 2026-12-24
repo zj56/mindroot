@@ -1,5 +1,4 @@
-{"t":"map","v":3,"meta":{"id":"pdtyyl2q9a4d","title":"综合素质","createdAt":1797990604860,"updatedAt":1797996589360,"nodeCount":892,"tags":[]},"root":"nwhnavmuj","layout":"right","edge":"curve","themeId":"mint","bg":"dots"}
-{"t":"node","id":"03evgl1opw","parentId":"9y8k2ugc7u","children":[],"text":"材料分析题第3题：14分"}
+{"t":"map","v":3,"meta":{"id":"pdtyyl2q9a4d","title":"综合素质","createdAt":1797990604860,"updatedAt":1798075344205,"nodeCount":870,"tags":[]},"root":"nwhnavmuj","layout":"right","edge":"curve","themeId":"mint","bg":"dots"}
 {"t":"node","id":"03wu9ah0hn","parentId":"5la0f3dyp5","children":["7pfhukb4bt","8c3ca1zzqh"],"text":"生存关注阶段"}
 {"t":"node","id":"041m7pjtw9","parentId":"wsf6trkgry","children":[],"text":"基础教育普及水平和质量稳居世界前列"}
 {"t":"node","id":"04ghey3lle","parentId":"m0fgnphpwm","children":[],"text":"无故夜不归宿、离家出走"}
@@ -118,7 +117,6 @@
 {"t":"node","id":"4ox9w7x7a1","parentId":"62ewih1wvp","children":["g1gfpbr065","zn1j7t0aai","22c9ym8kib","esi81736ee"],"text":"学历要求（PDF所示）"}
 {"t":"node","id":"4u0iuvw8gx","parentId":"9zty2hlqv4","children":["q97iyap71r","ztgcu31p1z","jmpz4ktrnm","7rry9m8gp9","9ywmkxgsbk","55oxht5vye"],"text":"可实施惩戒的情形"}
 {"t":"node","id":"4u1qwmgkpb","parentId":"ltzhe99axe","children":[],"text":"爱岗敬业"}
-{"t":"node","id":"4vx88th0fw","parentId":"mfuzfa0pt1","children":["jhmc2jbpq0"],"text":"速读定位"}
 {"t":"node","id":"4wn4su9jtp","parentId":"yylqgv4mhc","children":["8x231c7qnb","1k81i0w5hu","07euk955wf","gld9pcq4n9","why2sw2i0o","or59e57r6c","2ji7ale6cq"],"text":"2027年发展目标"}
 {"t":"node","id":"4wnld3d1gp","parentId":"rtx1mf5xxj","children":[],"text":"提供必要图书、资料及其他教育教学用品"}
 {"t":"node","id":"4zbygn1nqv","parentId":"o6869qrg74","children":[],"text":"义务教育不收学费、杂费"}
@@ -164,14 +162,12 @@
 {"t":"node","id":"66fztd8ns7","parentId":"inkk9nwy4j","children":["xr07p4awcp","8d05zilwkm"],"text":"专门教育与专门矫治"}
 {"t":"node","id":"678vb4mqlg","parentId":"gdxxlj5nmj","children":[],"text":"论点明确，结构清晰，论据服务中心论点"}
 {"t":"node","id":"67jkntwm8x","parentId":"zpg5gr4dw6","children":[],"text":"最高国家权力机关"}
-{"t":"node","id":"68gkvhdif9","parentId":"998mblbw56","children":[],"text":"结合上下文理解概念和观点"}
 {"t":"node","id":"6fi7b4ko78","parentId":"nrwqv9onmo","children":[],"text":"保护未成年人隐私，不得披露其信件、日记、电子邮件等个人信息"}
-{"t":"node","id":"6fiwi1ps7z","parentId":"6pbmu8nx0w","children":["ltzhe99axe","vmzlclec0g","waafj68m1p"],"text":"97版与08版教师职业道德规范对照"}
+{"t":"node","id":"6fiwi1ps7z","parentId":"6pbmu8nx0w","children":["ltzhe99axe","vmzlclec0g"],"text":"97版与08版教师职业道德规范对照"}
 {"t":"node","id":"6ixta9cems","parentId":"e32sewdbp6","children":[],"text":"常用口诀：三爱两人一终身（爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习）"}
 {"t":"node","id":"6kpeulv04q","parentId":"enjy5mf19g","children":[],"text":"民族区域自治制度"}
 {"t":"node","id":"6kro8dbdzs","parentId":"ac4augyl4q","children":[],"text":"加强学生中华民族共同体意识教育"}
 {"t":"node","id":"6ldishata6","parentId":"jrzvqa6kcf","children":[],"text":"社会力量可依法支持义务教育"}
-{"t":"node","id":"6n6cmixhfi","parentId":"9y8k2ugc7u","children":[],"text":"第1问：概括，4分；理解文章重要概念或句子"}
 {"t":"node","id":"6nufd9wz6l","parentId":"d81k8lk5ff","children":[],"text":"卖淫、嫖娼或进行淫秽表演"}
 {"t":"node","id":"6o92he1xhw","parentId":"gg3b7es0kc","children":[],"text":"家庭、学校、社会和有关部门共同开展预防犯罪教育"}
 {"t":"node","id":"6pbmu8nx0w","parentId":"nwib2x8mn","children":["l5gldkgog9","nqv89sma4o","dbcs1wrc98","9b1fr7u3js","6fiwi1ps7z","e32sewdbp6","ugxfqmp39t"],"text":"职业道德"}
@@ -237,7 +233,6 @@
 {"t":"node","id":"9544yaex63","parentId":"ulc0bao4ol","children":[],"text":"不得参与邪教、迷信活动或接受恐怖主义、分裂主义、极端主义等侵害"}
 {"t":"node","id":"95hxps7v72","parentId":"d8l54c8tlx","children":[],"text":"职业道德修养，依法执教，不从事有偿家教等"}
 {"t":"node","id":"98tb7jdb7e","parentId":"hfrhakmhwv","children":[],"text":"保护校舍活动场所，开展卫生保健和营养指导"}
-{"t":"node","id":"998mblbw56","parentId":"mfuzfa0pt1","children":["ovy44x1x40","68gkvhdif9"],"text":"精读关键信息"}
 {"t":"node","id":"999gihbubs","parentId":"5o5038eo6u","children":[],"text":"法条提示：侵权责任法第32条、第34条、第38条、第39条（PDF图中标注）"}
 {"t":"node","id":"99xyciqarn","parentId":"tzf5a82zrt","children":[],"text":"教育对象的全体性"}
 {"t":"node","id":"9b1fr7u3js","parentId":"6pbmu8nx0w","children":["ua2qtj588m","hy7wxaj02s","5yz5qui7x3"],"text":"教师道德行为选择标准"}
@@ -257,7 +252,6 @@
 {"t":"node","id":"9td0m8qhqb","parentId":"gyf12e6x5i","children":["xlbm8v0p77","rid7b0kgjc"],"text":"人身权"}
 {"t":"node","id":"9u7y65aobm","parentId":"0vuuz7y3ul","children":[],"text":"教育和引导未成年人遵纪守法、勤俭节约，养成良好思想品德和行为习惯"}
 {"t":"node","id":"9xxhxhw4f2","parentId":"t9kv4loqw8","children":["61hnrphspe","5bmy583gfm","4e5kuva5h1"],"text":"终身学习意识"}
-{"t":"node","id":"9y8k2ugc7u","parentId":"o5l8ohcbgt","children":["03evgl1opw","uszodbdh9d","6n6cmixhfi","eib5k0asso","h30lcqapbv"],"text":"题型介绍"}
 {"t":"node","id":"9ywmkxgsbk","parentId":"4u0iuvw8gx","children":[],"text":"打骂同学、老师，欺凌他人或侵害他人合法权益"}
 {"t":"node","id":"9z68gzluqb","parentId":"6yde2yc3lv","children":[],"text":"学生或监护人未告知学校特殊体质、特定疾病等情况"}
 {"t":"node","id":"9zty2hlqv4","parentId":"0o9v8f97ua","children":["4033jtd1y7","4u0iuvw8gx","sb2otm47rl","o3n7wi9ro6","9t5czgdkax"],"text":"中小学教育惩戒规则（试行）"}
@@ -330,7 +324,6 @@
 {"t":"node","id":"dhqy3qss1k","parentId":"ypjyazj9qq","children":[],"text":"反思内容：教育教学观念、课程内容、教学过程、教学方法"}
 {"t":"node","id":"djpwr4wnvq","parentId":"mp976vy26n","children":[],"text":"加强体育、美育、劳动教育，补齐教育短板"}
 {"t":"node","id":"dks4px7krp","parentId":"puc4v3nv6z","children":[],"text":"要求参加特定专题教育"}
-{"t":"node","id":"dog71t9otw","parentId":"saw579t36p","children":[],"text":"语言概括能力较强：用自己的语言高度概括"}
 {"t":"node","id":"dqp3bmvhk1","parentId":"nrwqv9onmo","children":[],"text":"博物馆、纪念馆、科技馆、展览馆、美术馆、文化馆和影院等免费或优惠开放"}
 {"t":"node","id":"drdxlecgiv","parentId":"ydvof2m48w","children":[],"text":"社会力量依法帮助学校改善教师待遇，具体保障由举办者落实"}
 {"t":"node","id":"drnrf36l0g","parentId":"8omnynwzha","children":["wf26u0nlkz","izut98hbhx","08rp9h641g","hs37j9bhww","5y7uf8rvtz","wlim2sabzn"],"text":"教育教学"}
@@ -348,7 +341,6 @@
 {"t":"node","id":"ebly8s9arj","parentId":"49qucpk32v","children":[],"text":"专门教育是国民教育体系的组成部分"}
 {"t":"node","id":"ee2ybii0ry","parentId":"evv7yvvbto","children":[],"text":"推进教育数字化，建设和利用国家智慧教育平台、慕课等资源"}
 {"t":"node","id":"egzv8y1v0z","parentId":"lxdqyqy7z8","children":[],"text":"学校应当开展安全教育、心理健康教育和必要的生活指导"}
-{"t":"node","id":"eib5k0asso","parentId":"9y8k2ugc7u","children":[],"text":"第2问：分析，10分；分析文章中心论点或作者态度等"}
 {"t":"node","id":"eithi96aka","parentId":"pf345y47ws","children":[],"text":"首次任教时应当有试用期"}
 {"t":"node","id":"ej9hf2xir9","parentId":"zeiypp5dk9","children":[],"text":"结尾：做到“一切为了每一个学生的发展”"}
 {"t":"node","id":"eksvd23ta4","parentId":"ahrclaoei5","children":[],"text":"平等沟通，形成良好沟通习惯"}
@@ -414,8 +406,6 @@
 {"t":"node","id":"gze0cd3xo2","parentId":"vuyz49g7l6","children":[],"text":"在对待教学上，新课程强调帮助，引导"}
 {"t":"node","id":"h1zeqr36oz","parentId":"o6869qrg74","children":[],"text":"1986年首次颁布，2006年修订"}
 {"t":"node","id":"h2j9kph0kd","parentId":"7fbosakhs6","children":[],"text":"“全面”是全体学生的素质和各方面素质都应得到提高"}
-{"t":"node","id":"h2zzhd8pvx","parentId":"saw579t36p","children":[],"text":"语言概括能力较弱：依照原文，适当转述"}
-{"t":"node","id":"h30lcqapbv","parentId":"9y8k2ugc7u","children":[],"text":"考查书面语言理解和分析能力、书面语言表达能力"}
 {"t":"node","id":"h3ppwajfbh","parentId":"6uyqm604b1","children":["1mnbnvd2bj","qmglkn9myf"],"text":"义务教育优质均衡发展和城乡一体化"}
 {"t":"node","id":"h3x601aosy","parentId":"zvq2t6siti","children":[],"text":"教师享有法律规定的权利并履行相应义务"}
 {"t":"node","id":"h4b5ecak9e","parentId":"7kbs8htash","children":[],"text":"每个观点配一句解释，并引用材料中的具体行为"}
@@ -478,7 +468,6 @@
 {"t":"node","id":"jbju30kd88","parentId":"tzf5a82zrt","children":[],"text":"教育空间的开放性"}
 {"t":"node","id":"jf6nqpi3z7","parentId":"btsr7uh6x0","children":[],"text":"按时上下课，不迟到、不早退、不旷课、不拖堂"}
 {"t":"node","id":"jfnuevpmyj","parentId":"nrwqv9onmo","children":[],"text":"爱国主义教育基地、图书馆、青少年宫、儿童活动中心等免费开放"}
-{"t":"node","id":"jhmc2jbpq0","parentId":"4vx88th0fw","children":[],"text":"快速浏览文章，定位相关段落"}
 {"t":"node","id":"jmpz4ktrnm","parentId":"4u0iuvw8gx","children":[],"text":"吸烟、饮酒或言行失范，违反学生守则"}
 {"t":"node","id":"jogbrak35e","parentId":"1c509l1isa","children":[],"text":"师范学习和实习期间"}
 {"t":"node","id":"jp1cyhz2p9","parentId":"ra3yc7mlnc","children":[],"text":"关注教学质量、学生成绩及如何教好"}
@@ -538,7 +527,6 @@
 {"t":"node","id":"lyyyl1qu93","parentId":"hfrhakmhwv","children":[],"text":"提供救助保护，国家承担兜底保障责任"}
 {"t":"node","id":"m0fgnphpwm","parentId":"d1agw9t7je","children":["e1kj2pwalt","p5zw1mz5su","04ghey3lle","qlu4jal30k","0xz7vbrro9","smeip0ngbz","hh8tm199ym","8lxyep8cjy","g15fnd1qe4"],"text":"不良行为表现（熊孩子）"}
 {"t":"node","id":"m0oev85ptr","parentId":"1at4jt7nf0","children":[],"text":"责令赔礼道歉、作出检讨"}
-{"t":"node","id":"m2kvb0omry","parentId":"xjygjghvuc","children":[],"text":"先看问题，明确答题任务"}
 {"t":"node","id":"m2lh9l6djv","parentId":"0o9v8f97ua","children":["60av2l2u9k","cw5mv92z6x"],"text":"中小学教师违反职业道德行为处理办法"}
 {"t":"node","id":"m3jdjhebxo","parentId":"itx90fnl9o","children":[],"text":"联系教育实践提出中心论点"}
 {"t":"node","id":"m48nptbhcd","parentId":"rid7b0kgjc","children":[],"text":"名誉权：禁止侮辱诽谤"}
@@ -548,7 +536,6 @@
 {"t":"node","id":"mcvwgt4m82","parentId":"rx9i2bwp9d","children":[],"text":"国旗"}
 {"t":"node","id":"me9jel4b7y","parentId":"apx4xw95q8","children":[],"text":"勤恳敬业、乐于奉献"}
 {"t":"node","id":"mfntx1p73s","parentId":"e28rurg6s9","children":[],"text":"关注自我发展和学生整体发展"}
-{"t":"node","id":"mfuzfa0pt1","parentId":"o5l8ohcbgt","children":["xjygjghvuc","4vx88th0fw","998mblbw56","o2sdlv2mff","saw579t36p"],"text":"解题方法"}
 {"t":"node","id":"mg0fl4mrqv","parentId":"ep9lw0ilpr","children":["qsaenkj469"],"text":"国家性质"}
 {"t":"node","id":"mhsyalxlyk","parentId":"14c1saqw28","children":[],"text":"法院、检察院发挥职能作用"}
 {"t":"node","id":"mj9kchqo5n","parentId":"bwb6h05cef","children":[],"text":"学校、社区、图书馆、文化馆、青少年宫等网络服务设施应设置安全保护措施"}
@@ -582,7 +569,7 @@
 {"t":"node","id":"nrwqv9onmo","parentId":"yuw0yyewul","children":["jfnuevpmyj","dqp3bmvhk1","nfoz1g53x1","qdulnsdwvo","ob3wi3kdn6","s61np1jvb4","6fi7b4ko78","a0s1n50j5c","sj3jyfyg8k"],"text":"社会保护"}
 {"t":"node","id":"nvty3ajc3m","parentId":"t9kv4loqw8","children":["0d5gn67esf","tf4yl3yj3b","n4w1iocq5j","usrwwto04l","g60n17p1wu","gbwrzstez4"],"text":"教师专业发展的途径"}
 {"t":"node","id":"nwhnavmuj","parentId":null,"children":["nwib2x8mn"],"text":"综合素质"}
-{"t":"node","id":"nwib2x8mn","parentId":"nwhnavmuj","children":["nwjayez1t","nx08nh7ml","ny71tfjtl","iaxuijxrnq","6pbmu8nx0w","o5l8ohcbgt","0o9v8f97ua","fy8spynass","4o116fuhis"],"text":"综合素质","side":"right"}
+{"t":"node","id":"nwib2x8mn","parentId":"nwhnavmuj","children":["nwjayez1t","nx08nh7ml","ny71tfjtl","iaxuijxrnq","6pbmu8nx0w","0o9v8f97ua","fy8spynass","4o116fuhis"],"text":"综合素质","side":"right"}
 {"t":"node","id":"nwjayez1t","parentId":"nwib2x8mn","children":["nwks4h6wv","nwude2szi","nwzd1nayz","nmpv90ecqb","7kbs8htash"],"text":"教育观"}
 {"t":"node","id":"nwks4h6wv","parentId":"nwjayez1t","children":["nwl0gbsy3","nwmuvwndq","nwoaou8fw","nwq3ivei3","nwsegsgi7"],"text":"素质教育的基本内涵\n（提素个性创两全）"}
 {"t":"node","id":"nwl0gbsy3","parentId":"nwks4h6wv","children":[],"text":"素质教育是以提高国民素质为根本宗旨的教育"}
@@ -647,11 +634,9 @@
 {"t":"node","id":"ny71tfjtl","parentId":"nwib2x8mn","children":["22mbmqjf22","vuyz49g7l6","t9kv4loqw8","qzjf4rbc3p"],"text":"教师观"}
 {"t":"node","id":"nypki5xusr","parentId":"j6xmrsk0aj","children":[],"text":"核心：创新"}
 {"t":"node","id":"o1eu0yg3ye","parentId":"ulc0bao4ol","children":[],"text":"不得放任未成年人实施违法犯罪行为"}
-{"t":"node","id":"o2sdlv2mff","parentId":"mfuzfa0pt1","children":["ogykc5gs86","wyodaf98dz"],"text":"略读"}
 {"t":"node","id":"o318jmig1h","parentId":"ajal6u9uba","children":["0898ww8c2n","y9l73cki7t","5l19jsimx8"],"text":"考核"}
 {"t":"node","id":"o3n7wi9ro6","parentId":"9zty2hlqv4","children":["rn9gcw3rn4","5g01ls4g18","n00pg81w6p","m6j5z3920f","ukccli7p31","2k6bnelj8d","jzfzq9grej","hwye1bx7n6"],"text":"不得实施的行为"}
 {"t":"node","id":"o4q6maowbd","parentId":"pxlgi7excf","children":[],"text":"有组织机构和章程"}
-{"t":"node","id":"o5l8ohcbgt","parentId":"nwib2x8mn","children":["9y8k2ugc7u","mfuzfa0pt1"],"text":"阅读理解"}
 {"t":"node","id":"o6869qrg74","parentId":"8omnynwzha","children":["h1zeqr36oz","5lwxg378de","4zbygn1nqv","upuvspupcf"],"text":"总则"}
 {"t":"node","id":"o6nangx9ke","parentId":"1kmljkoyjm","children":[],"text":"深化产教融合、校企合作"}
 {"t":"node","id":"o6wo8r4mov","parentId":"c5je3yrt4a","children":[],"text":"尊重家长，与同事合作"}
@@ -664,12 +649,10 @@
 {"t":"node","id":"ob7j2iihu9","parentId":"g5pnk2rek7","children":[],"text":"完善教师队伍建设机制"}
 {"t":"node","id":"of0wtof7bi","parentId":"1at4jt7nf0","children":[],"text":"课后教导"}
 {"t":"node","id":"ofsq9bxpto","parentId":"3e749udwix","children":[],"text":"严慈相济，做学生的良师益友"}
-{"t":"node","id":"ogykc5gs86","parentId":"o2sdlv2mff","children":[],"text":"关注转折词：but、however、但是、然而、可是、不过"}
 {"t":"node","id":"olcd635vvn","parentId":"kyejnfui4n","children":[],"text":"责令具结悔过"}
 {"t":"node","id":"opc8dau800","parentId":"lob1qn100v","children":[],"text":"诫勉谈话"}
 {"t":"node","id":"or53je6bzt","parentId":"c5je3yrt4a","children":[],"text":"以身作则、为人师表，言行雅正"}
 {"t":"node","id":"or59e57r6c","parentId":"4wn4su9jtp","children":[],"text":"拔尖创新人才不断涌现"}
-{"t":"node","id":"ovy44x1x40","parentId":"998mblbw56","children":[],"text":"定位词语或句子前后文"}
 {"t":"node","id":"ow6jwuzzja","parentId":"lsmwd7iyo6","children":[],"text":"残疾儿童、少年接受适合其身心特点的教育"}
 {"t":"node","id":"owrcjx1aw3","parentId":"mp976vy26n","children":[],"text":"中小学生每天综合体育活动时间不低于2小时"}
 {"t":"node","id":"ozs2tm6a77","parentId":"lsmwd7iyo6","children":[],"text":"各级政府保障未成年人受教育权利"}
@@ -736,7 +719,6 @@
 {"t":"node","id":"s7cm2ngajt","parentId":"60av2l2u9k","children":["7zpybk4a3r","4br47olk24","n9yomqsbcn","f9eobbom4a"],"text":"处分"}
 {"t":"node","id":"s93z65mwd9","parentId":"wsf6trkgry","children":[],"text":"教育服务国家战略能力显著跃升"}
 {"t":"node","id":"s9yv1lvzco","parentId":"kyejnfui4n","children":[],"text":"公安机关训诫"}
-{"t":"node","id":"saw579t36p","parentId":"mfuzfa0pt1","children":["dog71t9otw","h2zzhd8pvx"],"text":"根据原文组织答案"}
 {"t":"node","id":"sb2otm47rl","parentId":"9zty2hlqv4","children":["1at4jt7nf0","vwboo8x7rl","stf021rprd"],"text":"惩戒方法"}
 {"t":"node","id":"sbdpo1o1kj","parentId":"dt1jcep97v","children":[],"text":"取得学业成功的机会均等"}
 {"t":"node","id":"sj3jyfyg8k","parentId":"nrwqv9onmo","children":[],"text":"密切接触未成年人行业实行从业人员准入查询制度"}
@@ -782,7 +764,6 @@
 {"t":"node","id":"upuvspupcf","parentId":"o6869qrg74","children":[],"text":"国务院领导，地方人民政府具体负责实施"}
 {"t":"node","id":"usml2d2nxg","parentId":"iaxuijxrnq","children":["k1y6brfv5m"],"text":"作文"}
 {"t":"node","id":"usrwwto04l","parentId":"nvty3ajc3m","children":[],"text":"教师之间的观摩、反馈和经验交流"}
-{"t":"node","id":"uszodbdh9d","parentId":"9y8k2ugc7u","children":[],"text":"文章约600—1300字，基本在1000字左右"}
 {"t":"node","id":"utj24ir4y2","parentId":"8omnynwzha","children":["5wmgdaqmj4","uc0gu1ihq4","9n036nx0c0","wfqjpeiavd","f4eieq8uh7","w8un5oe5ph","za5r193lsx"],"text":"学校"}
 {"t":"node","id":"uxi31rkxd1","parentId":"j2u9p48590","children":[],"text":"正确：促进学生各方面和谐、充分发展，尊重个体差异"}
 {"t":"node","id":"uxuwkozah1","parentId":"qczqkku4qt","children":[],"text":"家、校、社协调一致"}
@@ -808,7 +789,6 @@
 {"t":"node","id":"w71doogajx","parentId":"0o9v8f97ua","children":["wfpjfdx2td","5o5038eo6u","pxt04nsdl0","wjhje5ewsr"],"text":"学生伤害事故处理办法"}
 {"t":"node","id":"w8un5oe5ph","parentId":"utj24ir4y2","children":[],"text":"学校实行校长负责制"}
 {"t":"node","id":"wa7x0rvp5w","parentId":"klo29q8za4","children":[],"text":"体罚学生、经教育不改的，依法给予行政处分或解聘"}
-{"t":"node","id":"waafj68m1p","parentId":"6fiwi1ps7z","children":[],"text":"PDF提示：97版侧重选择题识记，08版为材料分析题重点"}
 {"t":"node","id":"wbbf0rwf2y","parentId":"kyejnfui4n","children":[],"text":"要求遵守特定行为规范，不得实施特定行为"}
 {"t":"node","id":"wf26u0nlkz","parentId":"drnrf36l0g","children":[],"text":"教育目标：全面发展，德智体美劳并重"}
 {"t":"node","id":"wfpjfdx2td","parentId":"w71doogajx","children":[],"text":"总则"}
@@ -827,7 +807,6 @@
 {"t":"node","id":"wv92a60416","parentId":"j5b63ph986","children":[],"text":"符合国家利益；教育与宗教相分离"}
 {"t":"node","id":"wvxk2jz6l2","parentId":"6zyoyx0k5q","children":["8rc43khbya","gwjqfcumyp"],"text":"指导评价权"}
 {"t":"node","id":"wx4mtfyvvx","parentId":"8omnynwzha","children":["jtqhdwbjfn","1r8z0q3drw","78lrxbusuj","5flqx5i5yk"],"text":"法律责任"}
-{"t":"node","id":"wyodaf98dz","parentId":"o2sdlv2mff","children":[],"text":"转折处常提示作者观点或论证重点"}
 {"t":"node","id":"wz49mkr7ak","parentId":"ac4augyl4q","children":[],"text":"打造“大思政课”品牌"}
 {"t":"node","id":"x3im6fckg2","parentId":"vmzlclec0g","children":[],"text":"为人师表"}
 {"t":"node","id":"x78g0bg1at","parentId":"9jp59ekjg7","children":[],"text":"不得公布个人信息、学生成绩"}
@@ -836,7 +815,6 @@
 {"t":"node","id":"xfg4pv93tk","parentId":"lob1qn100v","children":[],"text":"批评教育"}
 {"t":"node","id":"xhvscsupjj","parentId":"xio99hduq5","children":[],"text":"对学生：爱心、耐心、尊重，不急不躁、不偏不倚"}
 {"t":"node","id":"xio99hduq5","parentId":"nqv89sma4o","children":["xhvscsupjj","j9i14mowvs","i8rlg30r8b","pvycbm1lit"],"text":"教师人际关系规范"}
-{"t":"node","id":"xjygjghvuc","parentId":"mfuzfa0pt1","children":["m2kvb0omry"],"text":"带问题读文章"}
 {"t":"node","id":"xlbm8v0p77","parentId":"9td0m8qhqb","children":["pkl5s6su4b"],"text":"人身权概念"}
 {"t":"node","id":"xm0om3gc6t","parentId":"ac4augyl4q","children":[],"text":"将学校思想政治教育贯穿各学科"}
 {"t":"node","id":"xorsuno8vm","parentId":"pxlgi7excf","children":[],"text":"法人资格：批准或登记之日起具有法人资格"}
